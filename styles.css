@@ -275,7 +275,7 @@ html:has(.photo-viewer[open]) { overflow: hidden; }
   .tool-columns { grid-template-columns: 1fr; }
   .tool-columns p { max-width: 65ch; }
 }
-@media (max-width: 470px) {
+@media (max-width: 500px) {
   .menu {
     display: grid;
     grid-template-columns: minmax(0,1fr) minmax(0,1.45fr) auto;
@@ -285,6 +285,10 @@ html:has(.photo-viewer[open]) { overflow: hidden; }
   }
   .menu a { min-height: 44px; font-size: 16px; }
   .social-links { grid-column: 3; grid-row: 1 / 3; align-self: center; }
+}
+@media (max-width: 360px) {
+  .menu > a { padding-inline: 0; }
+  .social-links { display: grid; grid-template-columns: repeat(2, 44px); gap: 0; }
 }
 
 /* Keep the menu lettering and reading type in proportion on large displays. */
