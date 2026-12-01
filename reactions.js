@@ -22,11 +22,13 @@
     reading = true;
     const started = revision;
     try {
-      const response = await fetch(endpoint);
+      let id;
+      try { id = localStorage.getItem("sh4se:visitor"); } catch {}
+      const response = await fetch(endpoint, {headers: id ? { "X-Reaction-Visitor": id } : {}});
       if (!response.ok) return;
       const rows = await response.json();
       if (revision !== started) return;
-      const counts = new Map(rows.map(row => [row.feature + ":" + row.emoji, row.total]));
+      const counts = new Map(rows.map(row => [row.feature + ":" + row.emoji, row]));
       for (const sync of sections.values()) sync(counts);
     } catch {
       // Keep the last confirmed totals until the next refresh.
@@ -68,8 +70,11 @@
     trigger.popoverTargetElement = picker;
     trigger.setAttribute("aria-controls", picker.id);
     const chips = new Map();
+    const mine = new Set();
+    const limitMessage = "Two reactions per feature. Remove one to choose another.";
     const storageKey = emoji => live ? "sh4se:vote:" + feature + ":" + emoji : "reaction-preview:" + name + ":" + emoji;
     const selected = emoji => {
+      if (live) return mine.has(emoji);
       try { return localStorage.getItem(storageKey(emoji)) === "1"; } catch { return false; }
     };
     const status = document.createElement("span");
@@ -108,6 +113,10 @@
       status.textContent = "";
       const adding = !selected(emoji);
       try {
+        if (adding && Array.from(choices.keys()).filter(selected).length >= 2) {
+          status.textContent = limitMessage;
+          return;
+        }
         let total = Number(adding);
         if (live) {
           const response = await fetch(endpoint, {
@@ -115,10 +124,15 @@
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ feature, emoji, visitor: visitorId(), active: adding })
           });
+          if (response.status === 409) {
+            status.textContent = limitMessage;
+            return;
+          }
           if (!response.ok) throw new Error();
           total = (await response.json()).total;
-        }
-        if (adding) localStorage.setItem(storageKey(emoji), "1");
+          if (adding) mine.add(emoji);
+          else mine.delete(emoji);
+        } else if (adding) localStorage.setItem(storageKey(emoji), "1");
         else localStorage.removeItem(storageKey(emoji));
         renderCount(emoji, total, true);
       } catch {
@@ -126,6 +140,7 @@
       } finally {
         saving = false;
         revision++;
+        if (status.textContent) refresh();
       }
     }
 
@@ -162,7 +177,13 @@
       }
     });
     sections.set(feature, counts => {
-      if (!saving) for (const emoji of choices.keys()) renderCount(emoji, counts.get(feature + ":" + emoji) || 0);
+      if (saving) return;
+      mine.clear();
+      for (const emoji of choices.keys()) {
+        const row = counts.get(feature + ":" + emoji);
+        if (row?.mine) mine.add(emoji);
+        renderCount(emoji, row?.total || 0);
+      }
     });
     if (!live) for (const emoji of choices.keys()) renderCount(emoji, Number(selected(emoji)));
     tools.append(trigger, picker);
