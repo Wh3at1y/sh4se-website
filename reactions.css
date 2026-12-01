@@ -78,7 +78,7 @@
     100% { transform: scale(1); }
   }
 }
-.reaction-picker:popover-open { display: grid; grid-template-columns: repeat(3, auto); gap: 2px; }
+.reaction-picker:popover-open { display: grid; grid-template-columns: repeat(4, auto); gap: 2px; }
 .reaction-picker button { width: 32px; height: 32px; font-size: 17px; }
 @media (pointer: coarse) {
   .reaction-strip button { min-width: 32px; height: 32px; }

@@ -4,7 +4,8 @@
   const choices = new Map([
     ["🕯️", "Light a candle"], ["❤️", "Love"], ["🎉", "Celebrate"],
     ["😢", "Sad"], ["👍", "Thumbs up"], ["👎", "Thumbs down"],
-    ["😄", "Happy"], ["😱", "Scared"], ["👀", "Interested"]
+    ["😄", "Happy"], ["😱", "Scared"], ["👀", "Interested"],
+    ["🔥", "Fire"], ["👻", "Haunted"], ["🤯", "Exploding head"]
   ]);
   const sections = new Map();
   let revision = 0;
