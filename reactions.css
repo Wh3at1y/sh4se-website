@@ -1,0 +1,87 @@
+.reaction-strip, .reaction-tools, .reaction-counts {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+.reaction-strip {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  margin: .65rem 0 .15rem;
+}
+.reaction-counts { flex-wrap: wrap; margin-right: auto; }
+.reaction-strip button {
+  appearance: none;
+  box-sizing: border-box;
+  min-width: 26px;
+  height: 26px;
+  margin: 0;
+  padding: 0 4px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  color: #c5b9ad;
+  font: 14px/1 system-ui, sans-serif;
+  cursor: pointer;
+}
+.reaction-strip .reaction-add {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  padding: 0;
+  color: #c1b2a5;
+}
+.reaction-add::before {
+  content: "";
+  width: 18px;
+  height: 18px;
+  background: currentColor;
+  mask: url("assets/reaction-smile.svg") center / contain no-repeat;
+}
+.reaction-strip button:hover, .reaction-strip button:focus-visible,
+.reaction-tools:has(:popover-open) .reaction-add { background: #383030; color: white; }
+.reaction-strip button[aria-pressed="true"] { background: #3b2326; border-color: #835055; }
+.reaction-strip button:focus-visible { outline: 2px solid #e5c7b7; outline-offset: 1px; }
+.reaction-picker {
+  position: fixed;
+  inset: auto;
+  margin: 0;
+  padding: 6px;
+  overflow: visible;
+  visibility: hidden;
+  border: 1px solid #695654;
+  border-radius: 14px;
+  background: #211d1d;
+  box-shadow: 0 6px 18px #0007;
+  transform-origin: var(--tail-x) calc(100% + 6px);
+}
+.reaction-picker::after {
+  content: "";
+  position: absolute;
+  left: var(--tail-x);
+  bottom: -5px;
+  width: 8px;
+  height: 8px;
+  background: inherit;
+  border: solid #695654;
+  border-width: 0 1px 1px 0;
+  transform: translateX(-50%) rotate(45deg);
+  pointer-events: none;
+}
+.reaction-picker.positioned { visibility: visible; }
+@media (prefers-reduced-motion: no-preference) {
+  .reaction-picker.positioned:popover-open {
+    animation: reaction-pop 170ms ease-out;
+  }
+  @keyframes reaction-pop {
+    0% { opacity: 0; transform: translateY(4px) scale(.85); }
+    70% { opacity: 1; transform: scale(1.025); }
+    100% { transform: scale(1); }
+  }
+}
+.reaction-picker:popover-open { display: grid; grid-template-columns: repeat(3, auto); gap: 2px; }
+.reaction-picker button { width: 32px; height: 32px; font-size: 17px; }
+@media (pointer: coarse) {
+  .reaction-strip button { min-width: 32px; height: 32px; }
+  .reaction-picker button { width: 40px; height: 40px; }
+}
+.reaction-strip [role="status"]:empty { display: none; }

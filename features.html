@@ -16,6 +16,7 @@
   <title>New features — Silent Hill 4 Sacrament Edition</title>
   <link rel="icon" href="assets/icon.png" type="image/png">
   <link rel="preload" href="assets/sh4-menu.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="reactions.css">
   <link rel="stylesheet" href="styles.css?v=5937c69">
 </head>
 <body class="inner-page">
@@ -67,7 +68,7 @@
         <h2 id="classic-heading">Classic Silent Hill, Restored</h2>
         <div class="feature-lead">
           <div class="feature-item" id="flashlight">
-            <h3>Flashlight addition</h3>
+            <h3 data-reaction="flashlight">Flashlight addition</h3>
             <p>I always imagined Silent Hill 4 would be one of the scariest games to play with a flashlight. I was sad to see it never got one. That was the starting point for my project. I wanted to add the flashlight and lighting the way I think Team Silent envisioned it.</p>
             <figure class="shot">
               <a class="enlarge" href="assets/flashlight-subway.webp" title="Open larger image"><img src="assets/flashlight-subway.webp" alt="Henry lights the passage beneath the South Ashfield sign with his flashlight." decoding="async" width="2282" height="1080"></a>
@@ -75,22 +76,22 @@
           </div>
           <div class="lead-copy">
             <div class="feature-item">
-              <h3>Silent Hill 3 camera</h3>
+              <h3 data-reaction="sh3-camera">Silent Hill 3 camera</h3>
               <p>Sacrament Edition uses the camera mechanics from Silent Hill 3. I studied, tested and recreated them to fit Silent Hill 4’s camera system, or lack thereof. I placed the new camera in every room in the game and matched it to fit each environment.</p>
             </div>
             <section id="cutscene-cameras" aria-labelledby="cutscene-cameras-heading" class="feature-item">
-              <h3 id="cutscene-cameras-heading">New cutscene camera angles</h3>
+              <h3 id="cutscene-cameras-heading" data-reaction="cutscene-cameras">New cutscene camera angles</h3>
               <p>I reworked the camera angles in every in-game cutscene. I wanted the shots to catch your eye and pull you further into each scene. Even if you know The Room by heart, you’ll see familiar moments from angles you’ve never seen in the original game.</p>
             </section>
           </div>
         </div>
         <div class="feature-entries">
           <div class="feature-item">
-            <h3>Classic tank controls</h3>
+            <h3 data-reaction="tank-controls">Classic tank controls</h3>
             <p>Henry’s movement in the original felt unfinished and rushed. Using Heather’s movement and tank controls brings back that original Silent Hill vibe. I tuned the controls to fit Henry’s own animations.</p>
           </div>
           <div class="feature-item">
-            <h3>Radio</h3>
+            <h3 data-reaction="radio">Radio</h3>
             <figure class="feature-quote">
               <blockquote><p>“Radio… What’s going on with that radio?”</p></blockquote>
               <figcaption>— Harry goddamn Mason</figcaption>
@@ -98,12 +99,12 @@
             <p>Silent Hill 4 never had a portable radio for some reason. I’m not sure if that was intentional or if they didn’t have time to put it in the game, but I still believe Team Silent wanted to include the radio in Silent Hill 4: The Room.</p>
           </div>
           <div class="feature-item">
-            <h3>Classic inventory</h3>
+            <h3 data-reaction="inventory">Classic inventory</h3>
             <p>A lot of people were frustrated with having to go back to the apartment just to grab a key or a drink like the chocolate milk. The classic Silent Hill inventory is on by default to bring back the old feel. With this setting on, Henry can carry everything in his back pocket, just like the other protagonists.</p>
             <figure class="shot"><a class="enlarge" href="assets/inventory.webp" title="Open larger image"><img src="assets/inventory.webp" alt="The Shabby Doll selected in the classic inventory." loading="lazy" decoding="async" width="1600" height="865"></a></figure>
           </div>
           <div class="feature-item">
-            <h3>Over-the-shoulder camera</h3>
+            <h3 data-reaction="ots-camera">Over-the-shoulder camera</h3>
             <p>If you like a more modern way to play, you can switch to an over-the-shoulder camera and aim down sights. I love how different those familiar rooms feel with the camera right behind Henry.</p>
           </div>
         </div>
@@ -113,12 +114,12 @@
         <h2 id="combat-heading">Combat</h2>
         <div class="feature-entries">
           <div class="feature-item">
-            <h3>Blocking and dodging</h3>
+            <h3 data-reaction="blocking">Blocking and dodging</h3>
             <p>It seemed like Silent Hill 4 was leaning more into melee combat. Some of those mechanics never felt fully fleshed out, and I don’t think we got to experience them the way Team Silent wanted us to. I think the mechanics behind the melee weapons are pretty cool and fun to play with, but the clunkiness and time constraints got in the way.</p>
             <p>Now Henry can block, dodge, lock on to enemies, and swing his weapons while moving.</p>
           </div>
           <div class="feature-item" id="weapon-upgrades">
-            <h3>Weapon upgrades</h3>
+            <h3 data-reaction="weapon-upgrades">Weapon upgrades</h3>
             <p>Look for Crimson Stones as you explore. Combine one with the Steel Pipe or any other melee weapon in your inventory. Normal weapons no longer have a charge attack. You need to upgrade them to get it back. Once you do, Henry gets a special animation and new sounds while he charges that weapon. Eventually, each upgraded weapon will have its own effect.</p>
             <figure class="shot">
               <a class="enlarge" href="assets/charged-steel-pipe.webp" title="Open larger image"><img src="assets/charged-steel-pipe.webp" width="2560" height="1384" loading="lazy" decoding="async" alt="Red sparks glow around Henry's upgraded steel pipe as he charges it in front of a Sniffer Dog."></a>
@@ -133,11 +134,11 @@
             </figure>
           </div>
           <div class="feature-item" id="shotgun">
-            <h3>Added shotgun</h3>
+            <h3 data-reaction="shotgun">Added shotgun</h3>
             <p>You can find the shotgun throughout the game, with shotgun shells scattered around the map. The gun models in that apartment room were the exact same ones from Silent Hill 3. They just never got used as weapons. Maybe you should revisit that room and take a closer look.</p>
           </div>
           <div class="feature-item">
-            <h3>Finishing blows</h3>
+            <h3 data-reaction="finishing-blows">Finishing blows</h3>
             <p>I wanted you to feel the impact when Henry lands the final hit on the last enemy in a fight, especially after you’ve upgraded your weapon. That ties in with <a href="https://www.silenthillmemories.net/sh4/post_mortem_en.htm#:~:text=TOO%20MUCH%20DEPENDENCE%20ON%20MELEE%20WEAPONS" target="_blank" rel="noopener">Team Silent’s focus on melee combat</a>. When Henry lands the final blow, you get some neat impact frames. They give it a nice punch, make the end of each fight feel satisfying, and give Henry a little bit of that anime vibe, which, he totally has…</p>
             <figure class="shot"><a class="enlarge" href="assets/impact-frame.webp" title="Open larger image"><img src="assets/impact-frame.webp" alt="An impact frame catches Henry landing the final blow." loading="lazy" decoding="async" width="1600" height="865"></a></figure>
           </div>
@@ -148,16 +149,16 @@
         <h2 id="enemies-heading">Enemies</h2>
         <div class="feature-entries">
           <div class="feature-item" id="sniffer-dogs">
-            <h3>Sniffer Dogs</h3>
+            <h3 data-reaction="sniffer-dogs">Sniffer Dogs</h3>
             <p>I completely overhauled the Sniffer Dogs’ AI. I found moves in the code that they never used and restored them. They no longer wait forever for you to drop your combat stance. Those moves give them more variety when they come at you.</p>
             <p>The horrible stock cougar sound effect is gone. Thank God.</p>
           </div>
           <div class="feature-item" id="twin-victims">
-            <h3>Twin Victims</h3>
+            <h3 data-reaction="twin-victims">Twin Victims</h3>
             <p>The Twin Victims now stalk you from farther away. They point at you, then charge with a baby squeal that went unused in the original game. I think it fits them perfectly. I’ve updated some of their other sounds and mechanics, too. I hope that makes fighting them more engaging.</p>
           </div>
           <div class="feature-item" id="ghosts">
-            <h3>Ghosts</h3>
+            <h3 data-reaction="ghosts">Ghosts</h3>
             <p>Ghosts have had a major overhaul. When Henry shines his flashlight on them, they fade in and out of reality. Knock one down and it can crawl and slither across the floor, get back up, and grab Henry. I want them to not only feel like ghosts, but look like them too.</p>
           </div>
         </div>
@@ -169,7 +170,7 @@
           <h3 id="mini-bosses-heading">Mini-bosses</h3>
           <div class="feature-entries">
             <div class="feature-item" id="jasper">
-              <h4>Jasper Gein (ghost form)</h4>
+              <h4 data-reaction="jasper">Jasper Gein (ghost form)</h4>
               <p>Jasper finally met the Red Devil at Wish House, where he burned to death. I believe Team Silent had a vision for a ghost mini-boss at the end of every level, with each of these ghosts getting a fight of their own.</p>
               <p>Now Jasper has a fight of his own in the courtyard outside Wish House. He has new phases, abilities, and sound effects. I want each of Walter’s victims to fight in a way that feels like them, and Jasper is where I started.</p>
               <figure class="feature-quote">
@@ -180,13 +181,13 @@
             <div class="upcoming-fights" id="upcoming-mini-bosses">
               <p>I’m working on the mechanics for these next three mini-boss fights.</p>
               <section class="planned-fight" id="cynthia-velasquez">
-                <h4>Cynthia Velasquez</h4><p>Coming soon</p>
+                <h4 data-reaction="cynthia">Cynthia Velasquez</h4><p>Coming soon</p>
               </section>
               <section class="planned-fight" id="andrew-desalvo">
-                <h4>Andrew DeSalvo</h4><p>Coming soon</p>
+                <h4 data-reaction="andrew">Andrew DeSalvo</h4><p>Coming soon</p>
               </section>
               <section class="planned-fight" id="richard-braintree">
-                <h4>Richard Braintree</h4><p>Coming soon</p>
+                <h4 data-reaction="richard">Richard Braintree</h4><p>Coming soon</p>
               </section>
               <div class="discord-callout">
                 <p>Have any cool ideas for these boss fights? I’d love to hear them on Discord.</p>
@@ -199,7 +200,7 @@
           <h3 id="main-bosses-heading">Main bosses</h3>
           <div class="feature-entries">
             <div class="feature-item" id="one-truth">
-              <h4>The revamped One Truth boss fight</h4>
+              <h4 data-reaction="one-truth">The revamped One Truth boss fight</h4>
               <p>The One Truth can be one of the most frustrating fights in the game, especially after that long stretch just to get there. I’ve added new levels and mechanics to build up to the moment you finally meet the One Truth.</p>
               <p>There’s a new item you can equip, a special Holy Candle. Use it to help you find the One Truth during the boss fight. I hope experimenting with the candle draws you deeper into the story and makes an old fight feel fresh.</p>
               <figure class="feature-quote">
@@ -212,7 +213,7 @@
               </figure>
             </div>
             <div class="feature-item" id="final-boss">
-              <h4>The final fight with Walter Sullivan</h4>
+              <h4 data-reaction="walter">The final fight with Walter Sullivan</h4>
               <p>There’s so much more going on behind the scenes during Walter’s final fight than the game tells you. The Crimson Tome tells Henry how to stop Walter from completing the 21 Sacraments, but in the middle of that fight it’s hard to tell what’s happening or why. With the new mechanics, I wanted you to feel the part each spirit plays as you follow the Tome and try to stop the ritual.</p>
               <p>I’ve ironed out Walter’s moves and given him some new ones, too. He can break into a headlong charge or open fire across the arena. I wanted enough variety that taking him down would take more than keeping him in a stunlock. I really hope you enjoy the atmosphere and the attention to detail that went into bringing the story behind this fight to life.</p>
               <p class="feature-source"><a href="https://www.silenthillmemories.net/sh4/memos_en.htm#crimson_tome" target="_blank" rel="noopener">Read the Crimson Tome from the game.</a></p>
@@ -227,7 +228,7 @@
         <p class="chapter-intro">Silent Hill 4 had a lot of tools and environmental effects that went unused. The Water Prison barely used fog, the water effects were barely there, and the Forest paths never got rain. I wanted to bring those effects to life with Team Silent’s vision in mind. I still think this could have been the best-looking Silent Hill game, maybe even the scariest, if the team had more time to decorate and flesh out these environments.</p>
         <div class="feature-lead">
           <div class="feature-item" id="forest-world">
-            <h3>The Forest World</h3>
+            <h3 data-reaction="forest">The Forest World</h3>
             <p>I rebuilt the Forest with longer walking paths. Henry can walk straight from one stretch of woods into the next without a door or gate breaking up the trail. On the first visit, rain falls through the trees and a thick fog covers the woods. I want it to feel like one long walk through a dense, dark forest.</p>
             <p>On the second visit, things change. Jasper has burned down Wish House and set the forest around it on fire. I hope you enjoy exploring this new environment I created to give the second visit more atmosphere.</p>
           </div>
@@ -237,14 +238,14 @@
         </div>
         <div class="feature-entries world-pair">
           <div class="feature-item" id="subway-second-visit">
-            <h3>Subway on the second visit</h3>
+            <h3 data-reaction="subway">Subway on the second visit</h3>
             <figure class="shot">
             <a class="enlarge" href="assets/subway-hell.webp" title="Open larger image"><img src="assets/subway-hell.webp" alt="Henry faces a creature in the red haze of the Subway on his second visit." width="2560" height="1384" loading="lazy" decoding="async"></a>
           </figure>
             <p>In the original game, Henry went back through the same Subway with barely any changes. Now he returns to a hellish version of the Subway, with a different atmosphere and that classic Silent Hill look.</p>
           </div>
           <div class="feature-item" id="hellish-water-prison">
-            <h3>Hellish Water Prison</h3>
+            <h3 data-reaction="water-prison">Hellish Water Prison</h3>
             <figure class="shot"><a class="enlarge" href="assets/hell-water-prison.webp" title="Open larger image"><img src="assets/hell-water-prison.webp" alt="Henry stands on the tower walkway above the blood-red lake." loading="lazy" decoding="async" width="1600" height="865"></a></figure>
             <p>When Henry returns to the Water Prison, the lake is red with blood and the water has risen up the sides of the tower. Lightning flashes over the lake and thunder rolls in the distance. Inside, the walls are covered in blood and rust. I wanted to bring new life to that second visit.</p>
           </div>
@@ -255,7 +256,7 @@
         <h2 id="story-heading">Story</h2>
         <div class="feature-entries">
           <div class="feature-item" id="joseph">
-            <h3>Joseph’s opening</h3>
+            <h3 data-reaction="joseph">Joseph’s opening</h3>
             <figure class="shot">
               <a class="enlarge" href="assets/joseph-apartment-hallway.webp" title="Open larger image"><img src="assets/joseph-apartment-hallway.webp" alt="Dark handprints line the apartment hallway beneath a row of ceiling lights." width="2470" height="1227" loading="lazy" decoding="async"></a>
             </figure>
@@ -264,7 +265,7 @@
             <p>That’s my personal take on how those red notes ended up scattered throughout the Apartment World. Joseph is one of the coolest characters in the game, and for someone who left Henry so much to go off of, he doesn’t get nearly enough love.</p>
           </div>
           <div class="feature-item" id="eileen">
-            <h3>Eileen escort mission</h3>
+            <h3 data-reaction="eileen">Eileen escort mission</h3>
             <figure class="shot">
               <a class="enlarge" href="assets/eileen-sleeping-peacefully.webp" title="Open larger image"><img src="assets/eileen-sleeping-peacefully.webp" alt="Eileen sleeps beside Robbie the Rabbit as warm light fills her bedroom." loading="lazy" decoding="async" width="1600" height="680"></a>
             </figure>
@@ -275,7 +276,7 @@
         </div>
         <div class="feature-entries" id="tomb-inscriptions">
           <div class="feature-item">
-            <h3>Tomb inscriptions</h3>
+            <h3 data-reaction="tomb-inscriptions">Tomb inscriptions</h3>
             <p>When Henry climbs into the hole beneath where Walter’s body once hung, he finds himself curled up in the fetal position, surrounded by tombs and figures. The game never really explains who they are. I think they represent Walter’s previous victims. When I counted them, the numbers lined up.</p>
             <p>I’ve expanded this area so you can stop and read the inscriptions. Each one tells you something about a victim whose story the game barely touched on. I wanted you to learn more about those people, about Walter himself, and how the ritual led everyone to these final moments.</p>
           </div>
@@ -289,11 +290,11 @@
         <h2 id="henry-heading">Henry</h2>
         <div class="feature-entries">
           <div class="feature-item">
-            <h3>Signs of possession</h3>
+            <h3 data-reaction="possession">Signs of possession</h3>
             <p>As Henry loses health, you can see the possession taking hold of his body. The more damage he takes, the more possessed he looks. That’s your cue to heal up. It’s also how I picture Walter’s world corrupting him. If Henry dies in Walter’s world, the possession takes him and he dies in the real world, too.</p>
           </div>
           <div class="feature-item">
-            <h3>New movement and weapon animations</h3>
+            <h3 data-reaction="movement">New movement and weapon animations</h3>
             <p>Henry has new animations for walking and turning, including the way he carries his weapons when he walks or runs. You’ll see them when he strafes, makes a quick turn, or swings his weapon while moving in combat.</p>
             <figure class="shot"><a class="enlarge" href="assets/henry-holding-pipe.webp" title="Open larger image"><img src="assets/henry-holding-pipe.webp" alt="Henry holds the steel pipe with his flashlight on." loading="lazy" decoding="async" width="1600" height="865"></a></figure>
           </div>
@@ -304,7 +305,7 @@
         <h2 id="menus-and-hud-heading">Menus and HUD</h2>
         <div class="feature-lead">
           <div class="feature-item">
-            <h3>Overhauled main menu</h3>
+            <h3 data-reaction="main-menu">Overhauled main menu</h3>
             <p>The main menu now has a fully 3D-rendered view that changes with the world you last visited. Keep an eye out for the little details. I carefully crafted each scene the way I pictured it because I wanted even the menus to feel alive.</p>
           </div>
           <figure class="shot">
@@ -312,7 +313,7 @@
             
           </figure>
           <div class="feature-item" id="new-settings">
-            <h3>New settings</h3>
+            <h3 data-reaction="settings">New settings</h3>
             <p>I want you, the player, to choose how you experience Silent Hill 4: The Room – Sacrament Edition. That’s why I’ve made so many of the settings customizable.</p>
             <div class="discord-callout">
               <p>Is there a setting you’d like to change while you play? Let me know on Discord.</p>
@@ -322,7 +323,7 @@
         </div>
         <div class="feature-entries">
           <div class="feature-item" id="letterboxing">
-            <h3>Optional letterboxing</h3>
+            <h3 data-reaction="letterboxing">Optional letterboxing</h3>
             <p>I wanted to add letterboxing to make the game feel more immersive, like watching a movie. The black bars are on by default. You can turn them off if you prefer the full screen.</p>
             <figure class="feature-quote">
               <p>Team Silent tried putting the gauges and item icons in the black bars so the play area stayed clear. The producers dropped the bars because moving Henry around felt “cramped.”</p>
@@ -331,11 +332,11 @@
           </div>
           <div class="lead-copy">
             <div class="feature-item">
-              <h3>Low-health film effects</h3>
+              <h3 data-reaction="low-health">Low-health film effects</h3>
               <p>When Henry takes damage, the screen starts to flicker. The lower his health gets, the stronger the film grain becomes. It’s another way to tell how badly he’s hurt.</p>
             </div>
             <div class="feature-item">
-              <h3>HD inventory pictures</h3>
+              <h3 data-reaction="hd-inventory">HD inventory pictures</h3>
               <p>Item pictures appear at higher resolution in the inventory.</p>
             </div>
           </div>
@@ -346,16 +347,16 @@
         <h2 id="restored-content-heading">Restored and Unused Content</h2>
         <div class="feature-entries">
           <div class="feature-item">
-            <h3>Restored mechanics</h3>
+            <h3 data-reaction="restored-mechanics">Restored mechanics</h3>
             <p>Sacrament Edition builds on work left in the original game. A big one for me was the enemy AI. I restored unused moves and animations, then changed how each enemy uses them to give the fights a better flow and bring out what makes that enemy different.</p>
           </div>
           <div class="lead-copy">
             <div class="feature-item">
-              <h3>Unused animations</h3>
+              <h3 data-reaction="unused-animations">Unused animations</h3>
               <p>Animations left in the original game files now play in Sacrament Edition.</p>
             </div>
             <div class="feature-item">
-              <h3>Unreleased audio</h3>
+              <h3 data-reaction="unreleased-audio">Unreleased audio</h3>
               <p>You can hear sound effects, ambience and music recorded for Silent Hill 4 that went unused in the original release.</p>
             </div>
           </div>
@@ -366,7 +367,7 @@
         <h2 id="quality-of-life-heading">Quality of Life</h2>
         <div class="feature-entries">
           <div class="feature-item" id="ghost-knockdowns">
-            <h3>Ghosts stay down longer</h3>
+            <h3 data-reaction="downed-ghosts">Ghosts stay down longer</h3>
             <p>Ordinary ghosts are easier to knock down and can stay down for up to 90 seconds. That gives you time to search a room before the ghost gets back on Henry’s trail.</p>
             <figure class="feature-quote">
               <p>Team Silent felt the ghosts got in the way of exploring. In the original game they got back up in 3–10 seconds. The producers suggested 15–60 seconds depending on difficulty to give players some “respite.”</p>
@@ -375,11 +376,11 @@
           </div>
           <div class="lead-copy">
             <div class="feature-item">
-              <h3>Automatic confirmations</h3>
+              <h3 data-reaction="confirmations">Automatic confirmations</h3>
               <p>Another frustrating part of the original game was every prompt defaulting to No. Now they all default to Yes, so you can button mash your way through the prompts and still get where you need to go.</p>
             </div>
             <div class="feature-item">
-              <h3>Annoying enemies, not so much</h3>
+              <h3 data-reaction="enemy-behavior">Annoying enemies, not so much</h3>
               <p>I’ve drastically cut down the number of flyers and slugs. Pretty much all of them… I’ve also removed some of the Wall Men, especially during that godforsaken escalator sequence. Horrible.</p>
             </div>
           </div>
@@ -409,5 +410,6 @@
     <img alt="">
   </dialog>
   <script src="photo-viewer.js"></script>
+  <script src="reactions.js" defer></script>
 </body>
 </html>
