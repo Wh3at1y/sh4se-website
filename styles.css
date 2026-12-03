@@ -55,6 +55,16 @@ img { display: block; max-width: 100%; }
 .identity { display: block; width: 100%; line-height: 0; }
 .trailer-button { background: #d4d4d2; color: #171819; border: 1px solid #ececea; border-radius: 0; padding: 10px 22px; font: 18px/1.25 var(--menu); text-decoration: none; }
 .trailer-button:hover, .trailer-button:focus-visible { background: #f3f3f0; color: #101112; }
+.trailer-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; }
+.trailer-actions a { text-align: center; }
+.trailer-list { display: grid; gap: clamp(24px, 3.2vw, 44px); }
+.trailer-player, .trailer-poster { width: 100%; aspect-ratio: 16/9; display: block; border: 0; }
+.trailer-poster { position: relative; background: var(--black); }
+.trailer-poster img { width: 100%; height: auto; }
+.trailer-play { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); display: grid; place-items: center; width: 56px; height: 44px; background: #111e; color: #fff; border: 1px solid #dfdfdf; }
+.trailer-play::before { content: ""; border-block: 8px solid transparent; border-left: 13px solid currentColor; margin-left: 3px; }
+.trailer-poster:hover .trailer-play, .trailer-poster:focus-visible .trailer-play { background: #eee; color: #111; }
+#wish-house-woods { scroll-margin-top: 24px; }
 .social-links { display: flex; align-items: stretch; gap: 2px; }
 .title-logo { width: 100%; height: auto; opacity: .94; filter: drop-shadow(0 2px 7px #000); }
 .top-nav { background: #0a0b0c; border-block: 1px solid #303236; }

@@ -17,7 +17,7 @@
   <link rel="canonical" href="https://sh4se.com/">
   <link rel="icon" href="assets/icon.png" type="image/png">
   <link rel="preload" href="assets/sh4-menu.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=5937c69">
+  <link rel="stylesheet" href="styles.css?v=wish-house-woods">
 </head>
 <body class="home">
   <a class="skip" href="#main">Skip to content</a>
@@ -25,7 +25,10 @@
     <div class="banner"><div class="banner-photo" aria-hidden="true"><img src="assets/door-source.webp" alt="" width="1920" height="1080" fetchpriority="high"></div>
       <div class="banner-links">
         <h1 class="identity"><img class="title-logo" src="assets/title.webp" alt="Silent Hill 4 Sacrament Edition" width="1300" height="269"></h1>
-        <a class="trailer-button" href="https://youtu.be/lB1ih4x9q1Q" target="_blank" rel="noopener">Watch the Trailer</a>
+        <div class="trailer-actions">
+          <a class="trailer-button" href="https://youtu.be/lB1ih4x9q1Q" target="_blank" rel="noopener">Watch the Trailer</a>
+          <a class="trailer-button" href="#wish-house-woods">Watch the Wish House Reveal</a>
+        </div>
       </div>
     </div>
     <nav class="top-nav" aria-label="Main navigation"><div class="wrap menu">
@@ -51,11 +54,24 @@
       <p>I’ve been working on this passion project for a long time. My goal is to bring that world back to life and make The Room feel like the polished, fleshed-out Silent Hill title I always thought it could be. When you play it, I hope you, the fans of Silent Hill, can see Team Silent’s vision through my eyes.</p>
       <div class="page-links"><a href="/features">Explore the new features</a><a href="/about">About the project</a><a href="https://www.silenthillmemories.net/sh4/post_mortem_en.htm#:~:text=ABSENCE%20OF%20MID-LEVEL%20BOSSES" target="_blank" rel="noopener">Team Silent on the missing bosses</a></div>
     </div>
-    <section id="trailer" aria-labelledby="trailer-title">
-      <h2 id="trailer-title">Watch the Trailer</h2>
-      <iframe src="https://www.youtube-nocookie.com/embed/lB1ih4x9q1Q" title="Silent Hill 4: The Room – Sacrament Edition reveal trailer" style="display:block;width:100%;aspect-ratio:16/9;border:0" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
-      <p class="link-status"><a href="https://youtu.be/lB1ih4x9q1Q" target="_blank" rel="noopener">Watch on YouTube</a></p>
-    </section>
+    <div class="trailer-list">
+      <section id="wish-house-woods" aria-labelledby="wish-house-woods-title" tabindex="-1">
+        <h2 id="wish-house-woods-title">Wish House Reveal</h2>
+        <a class="trailer-poster" href="https://youtu.be/jRpalcIgmeI" aria-label="Play the Wish House Reveal">
+          <img src="assets/wish-house-woods-trailer.webp" width="1280" height="720" loading="lazy" alt="">
+          <span class="trailer-play" aria-hidden="true"></span>
+        </a>
+        <div class="page-links">
+          <a href="https://youtu.be/jRpalcIgmeI" target="_blank" rel="noopener">Watch the Wish House Reveal on YouTube</a>
+          <a href="/features#jasper">See Jasper Gein on New Features</a>
+        </div>
+      </section>
+      <section id="trailer" aria-labelledby="trailer-title">
+        <h2 id="trailer-title">Watch the Trailer</h2>
+        <iframe class="trailer-player" src="https://www.youtube-nocookie.com/embed/lB1ih4x9q1Q" title="Silent Hill 4: The Room – Sacrament Edition reveal trailer" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+        <p class="link-status"><a href="https://youtu.be/lB1ih4x9q1Q" target="_blank" rel="noopener">Watch on YouTube</a></p>
+      </section>
+    </div>
   </section>
   <section class="home-index" aria-labelledby="inside-title"><h2 id="inside-title">Inside the edition</h2>
     <div class="thumbnails"><a href="/features#bosses"><img src="assets/boss-encounters.webp" width="1024" height="472" loading="lazy" alt="Henry faces a suspended figure in the candlelit arena."><span>Boss encounters</span></a><a href="/features#one-truth"><img src="assets/truth.webp" width="480" height="254" loading="lazy" alt="Heavy curtains surround the altar at the end of a hall."><span>The One Truth</span></a><a href="/features#eileen"><img src="assets/eileen-bedroom.webp" width="480" height="254" loading="lazy" alt="Eileen rests in bed in Room 303."><span>Eileen’s bedroom</span></a></div>
@@ -80,5 +96,6 @@
     <img alt="">
   </dialog>
   <script src="photo-viewer.js"></script>
+  <script src="wish-house-player.js"></script>
 </body>
 </html>
