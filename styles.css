@@ -112,6 +112,7 @@ figcaption { color: var(--muted); font-size: 14px; line-height: 1.4; padding-top
 .feature-lead { margin-bottom: 22px; }
 .lead-copy .feature-item + .feature-item { margin-top: 20px; }
 .feature-item h3, .feature-item h4 { margin-bottom: 6px; font-size: 19px; line-height: 1.35; }
+#cynthia-velasquez { grid-column: 1 / -1; max-width: 760px; width: 100%; }
 .boss-group > h3 { margin-bottom: 14px; }
 .boss-group + .boss-group { margin-top: 26px; }
 .upcoming-fights > p { margin-bottom: 8px; font-size: 17px; }
@@ -257,6 +258,7 @@ details p { max-width: 75ch; margin-top: 0; margin-bottom: 15px; }
 .photo-viewer { position: fixed; inset: 0; margin: auto; padding: 0; border: 0; background: transparent; color: #eee; max-width: 96vw; max-height: 96vh; }
 .photo-viewer::backdrop { background: rgba(3, 4, 5, .94); }
 .photo-viewer img { display: block; width: auto; height: auto; max-width: 94vw; max-height: calc(92vh - 48px); object-fit: contain; }
+.photo-viewer img[src$=".gif"] { width: min(94vw, calc((92vh - 48px) * 426 / 240)); }
 .photo-viewer form { display: flex; justify-content: flex-end; margin: 0; }
 .photo-viewer button { cursor: pointer; background: #141517; color: #eee; font: inherit; padding: 8px 16px; border: 1px solid #747478; min-height: 44px; }
 html:has(.photo-viewer[open]) { overflow: hidden; }
