@@ -42,8 +42,18 @@
 .reaction-strip button[aria-pressed="true"] { background: #3b2326; border-color: #835055; }
 .reaction-strip button:focus-visible { outline: 2px solid #e5c7b7; outline-offset: 1px; }
 .reaction-picker {
+  --reaction-cell-size: 32px;
+  box-sizing: border-box;
   position: fixed;
   inset: auto;
+  width: calc(4 * var(--reaction-cell-size) + 20px);
+  height: calc(3 * var(--reaction-cell-size) + 18px);
+  min-width: 0;
+  min-height: 0;
+  max-width: calc(100vw - 16px);
+  max-height: calc(100vh - 16px);
+  align-content: flex-start;
+  justify-content: flex-start;
   margin: 0;
   padding: 6px;
   overflow: visible;
@@ -78,10 +88,19 @@
     100% { transform: scale(1); }
   }
 }
-.reaction-picker:popover-open { display: grid; grid-template-columns: repeat(4, auto); gap: 2px; }
-.reaction-picker button { width: 32px; height: 32px; font-size: 17px; }
+.reaction-picker:popover-open {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+}
+.reaction-strip .reaction-picker > button {
+  flex: 0 0 var(--reaction-cell-size);
+  width: var(--reaction-cell-size);
+  height: var(--reaction-cell-size);
+  font-size: 17px;
+}
 @media (pointer: coarse) {
   .reaction-strip button { min-width: 32px; height: 32px; }
-  .reaction-picker button { width: 40px; height: 40px; }
+  .reaction-picker { --reaction-cell-size: 40px; }
 }
 .reaction-strip [role="status"]:empty { display: none; }
