@@ -105,6 +105,93 @@ figcaption { color: var(--muted); font-size: 14px; line-height: 1.4; padding-top
 .chapter-nav a:hover { color: white; }
 .feature-chapter + .feature-chapter { margin-top: 33px; padding-top: 30px; border-top: 1px solid var(--line); }
 .feature-chapter h2 { margin-bottom: 20px; }
+.update-candle { font-size: .76em; vertical-align: .06em; }
+.update-feature + .update-feature { margin-top: clamp(26px, 4vw, 44px); padding-top: clamp(21px, 3vw, 34px); border-top: 1px solid var(--line); }
+.latest-update .update-feature h4 { margin-top: 20px; font-size: clamp(19px, 1.2vw, 23px); }
+.update-feature .update-copy h4:first-child { margin-top: 0; }
+.hole-update { max-width: 68ch; }
+.hole-update > section { margin-top: 20px; }
+.update-pair { margin-top: 18px; }
+.update-feature .shot img { aspect-ratio: auto; }
+.update-comparison {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+.update-feature .update-comparison .shot { position: relative; margin: 0; align-self: start; }
+.comparison-label {
+  position: absolute;
+  inset: auto auto 8px 8px;
+  max-inline-size: calc(100% - 16px);
+  padding: 3px 8px;
+  background: #121011e8;
+  color: #f0e1d9;
+  font-size: 15px;
+  line-height: 1.35;
+  pointer-events: none;
+}
+.photo-spoiler {
+  position: relative;
+  border: 0;
+}
+.photo-spoiler > summary {
+  position: relative;
+  display: grid;
+  place-content: center;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border: 1px solid #46494d;
+  padding: 0;
+}
+.photo-spoiler > summary::after { content: none; }
+.photo-spoiler > summary img {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  border: 0;
+  filter: blur(12px) brightness(.62);
+  transform: scale(1.08);
+}
+.spoiler-control {
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding-inline: 12px;
+  color: var(--white);
+  background: #121011ee;
+  border: 1px solid #8f655b;
+}
+.photo-spoiler > summary:hover .spoiler-control { background: #332522; }
+.spoiler-eye {
+  position: relative;
+  flex: none;
+  width: 13px;
+  height: 13px;
+  border: 1px solid currentColor;
+  border-radius: 70% 0;
+  transform: rotate(45deg);
+}
+.spoiler-eye::after {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.spoiler-hide, .photo-spoiler[open] .spoiler-show, .photo-spoiler[open] > summary img { display: none; }
+.photo-spoiler[open] .spoiler-hide { display: inline; }
+.photo-spoiler[open] > summary {
+  position: absolute;
+  z-index: 1;
+  inset: 8px 8px auto auto;
+  border: 0;
+  aspect-ratio: auto;
+}
+.update-details { margin-top: 16px; border-bottom: 1px solid var(--line); }
 #worlds .chapter-intro { max-width: none; margin-bottom: clamp(22px, 3vw, 38px); }
 #worlds .feature-lead { margin-bottom: clamp(24px, 3vw, 40px); }
 .feature-entries + .feature-entries { margin-top: 22px; }
@@ -112,13 +199,15 @@ figcaption { color: var(--muted); font-size: 14px; line-height: 1.4; padding-top
 .feature-lead { margin-bottom: 22px; }
 .lead-copy .feature-item + .feature-item { margin-top: 20px; }
 .feature-item h3, .feature-item h4 { margin-bottom: 6px; font-size: 19px; line-height: 1.35; }
-#cynthia-velasquez { grid-column: 1 / -1; max-width: 760px; width: 100%; }
 .boss-group > h3 { margin-bottom: 14px; }
+#bosses-update-heading { margin-bottom: 18px; }
+@media (min-width: 961px) {
+  #bosses-update .feature-entries { grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); }
+}
 .boss-group + .boss-group { margin-top: 26px; }
+.boss-group .upcoming-fights { grid-column: 1 / -1; }
+#mini-bosses .shot img { aspect-ratio: auto; }
 .upcoming-fights > p { margin-bottom: 8px; font-size: 17px; }
-.planned-fight { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 12px; border-top: 1px solid var(--line); padding-block: 6px; }
-.planned-fight h4 { font-size: 18px; line-height: 1.35; }
-.planned-fight p { color: var(--muted); font-size: 15px; }
 .discord-callout { max-width: 56ch; margin-top: 14px; padding: 14px 16px; background: #17191c; border-block: 1px solid var(--line); }
 .discord-callout p { font-size: 17px; }
 .discord-callout a { display: inline-flex; gap: 9px; align-items: center; min-height: 44px; font: 18px/1.3 var(--menu); }
@@ -371,4 +460,113 @@ html:has(.photo-viewer[open]) { overflow: hidden; }
 }
 @media (min-width: 1200px) {
   #enemies .feature-entries { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+.features-page .banner-light {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 39% 47%, #bf796326, transparent 57%);
+}
+.features-page .banner-light::before {
+  content: "";
+  position: absolute;
+  inset: -15% 0;
+  opacity: 0;
+  background: linear-gradient(108deg, transparent 33%, #c08b7030 49%, #e7ceb023 53%, transparent 68%);
+}
+.features-page .identity:is(:hover, :focus-visible) .title-logo {
+  opacity: 1;
+  filter: drop-shadow(0 0 10px #dca08a8c) drop-shadow(0 2px 7px #000);
+}
+.features-page .page-heading {
+  border-bottom-color: #65504d;
+  margin-bottom: clamp(23px, 3.4vw, 42px);
+  padding-bottom: clamp(24px, 3vw, 40px);
+}
+.features-page .page-heading h1 { text-wrap: pretty; }
+.features-page .page-heading p { max-width: 63ch; }
+.features-page .chapter-nav a { text-decoration-color: #777279; }
+.features-page .chapter-nav a:is(:hover, :focus-visible) {
+  color: var(--white);
+  text-decoration-color: var(--ritual);
+}
+.features-page .chapter-nav a[href="#latest-update"] {
+  border-inline-start: 2px solid var(--ritual);
+  padding-inline-start: 9px;
+  color: #f0d4c7;
+  background: linear-gradient(90deg, #ba72641c, transparent 93%);
+}
+.features-page #latest-update-heading { color: #f0e1d9; }
+.features-page .update-candle {
+  display: inline-block;
+  filter: drop-shadow(0 0 7px #d8884f94);
+}
+.features-page .update-feature + .update-feature {
+  border-top-color: #564341;
+}
+.features-page .update-details summary {
+  min-height: 44px;
+  padding-inline: 12px;
+}
+.features-page .update-details summary::after { color: #dfab98; }
+.features-page .update-details[open] > summary,
+.features-page .update-details summary:is(:hover, :focus-visible) {
+  background: linear-gradient(90deg, #ba72641a, transparent);
+}
+.features-page .update-details[open] > p { padding-inline: 12px; }
+@media (min-width: 961px) {
+  .features-page .page-heading {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    gap: clamp(28px, 4vw, 64px);
+    align-items: center;
+  }
+  .features-page .page-heading p { margin-top: 0; }
+}
+@media (max-width: 700px) {
+  .features-page .banner-light {
+    background: radial-gradient(ellipse at 50% 68%, #bf79662b, transparent 63%);
+  }
+  .features-page .chapter-nav a {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    min-height: 44px;
+  }
+}
+
+@keyframes feature-lantern-sweep {
+  0% { opacity: 0; transform: translateX(-34%); }
+  38% { opacity: .82; }
+  100% { opacity: 0; transform: translateX(34%); }
+}
+@keyframes feature-hallway-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .84; }
+}
+@keyframes feature-scratch-in {
+  from { opacity: .35; transform: scaleX(.25); }
+  to { opacity: 1; transform: scaleX(1); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .features-page .banner-light::before {
+    animation: feature-lantern-sweep 2.8s .18s ease-out;
+  }
+  .features-page .banner-photo {
+    animation: feature-hallway-pulse 9s 3s ease-in-out infinite;
+  }
+  .features-page .title-logo { transition: filter .28s, opacity .28s; }
+  .features-page .page-heading > *,
+  .features-page .feature-arrived,
+  .features-page .update-details[open] > p {
+    animation: print-emerges .42s ease-out backwards;
+  }
+  .features-page .page-heading > p { animation-delay: .1s; }
+  .features-page .page-heading h1::after,
+  .features-page h2.feature-arrived::after {
+    transform-origin: left;
+    animation: feature-scratch-in .58s .08s ease-out backwards;
+  }
 }

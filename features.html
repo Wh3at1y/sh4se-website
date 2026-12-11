@@ -18,12 +18,13 @@
   <link rel="icon" href="assets/icon.png" type="image/png">
   <link rel="preload" href="assets/sh4-menu.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="reactions.css">
-  <link rel="stylesheet" href="styles.css?v=5937c69">
+  <link rel="stylesheet" href="styles.css?v=bosses-update">
 </head>
-<body class="inner-page">
+<body class="inner-page features-page">
   <a class="skip" href="#main">Skip to content</a>
   <header class="mast">
     <div class="banner"><div class="banner-photo" aria-hidden="true"><img src="assets/door-source.webp" alt="" width="1920" height="1080" fetchpriority="high"></div>
+      <span class="banner-light" aria-hidden="true"></span>
       <div class="banner-links">
         <a class="identity" href="/" aria-label="Silent Hill 4 Sacrament Edition home"><img class="title-logo" src="assets/title.webp" alt="Silent Hill 4 Sacrament Edition" width="1300" height="269"></a>
         <a class="trailer-button" href="https://youtu.be/lB1ih4x9q1Q" target="_blank" rel="noopener">Watch the Trailer</a>
@@ -51,6 +52,8 @@
     <aside>
       <nav class="chapter-nav" aria-label="Feature sections">
         <p class="menu-heading">On this page</p>
+        <a href="#latest-update"><span aria-hidden="true">🕯️</span> Latest updates</a>
+        <a href="#bosses-update">Bosses Update</a>
         <a href="#classic">Classic Silent Hill, Restored</a>
         <a href="#combat">Combat</a>
         <a href="#enemies">Enemies</a>
@@ -65,6 +68,200 @@
       </nav>
     </aside>
     <div class="chapters">
+      <section class="feature-chapter latest-update" id="latest-update" aria-labelledby="latest-update-heading">
+        <h2 id="latest-update-heading"><span class="update-candle" aria-hidden="true">🕯️</span> Latest updates</h2>
+
+        <article class="feature-item update-feature" id="eileen">
+          <div class="feature-entries">
+            <div class="update-copy">
+              <h3 data-reaction="eileen">Eileen escort mission</h3>
+              <p>I heard your feedback. Eileen is a big part of <i>Silent Hill 4: The Room</i>, and I get why people wanted her to stay. So I went back and worked on the parts of the escort that frustrated me. I wanted you to be able to bring her along because you want her there, and have a way to send her back when things get rough.</p>
+            </div>
+            <div class="update-copy">
+              <h4 data-reaction="eileen-keeping-up">Keeping up with Henry</h4>
+              <p>Eileen moves faster now. When Henry tries to leave through a door, she books it over to him so you can get out together. I also made the area around the door where she counts as close enough a little bigger. It gives you some wiggle room when you’re trying to get out of there. I’ve updated her combat AI too, including how she attacks when she’s fighting alongside you.</p>
+            </div>
+          </div>
+          <div class="feature-entries update-pair">
+            <div class="update-copy">
+              <h4 data-reaction="eileen-portal">Sending her back</h4>
+              <p>If you’re about to go somewhere you’d rather Eileen sit out, you can interact with her at a portal and send her back to her resting place. I added an animation for it, so you’ll see her go through the portal herself.</p>
+              <p>The cutscene where Eileen says she can’t see the portal is still in the works. I want this to line up with what she says in the original game and stay lore-accurate, so stay tuned.</p>
+              <figure class="shot">
+                <a class="enlarge" href="assets/eileen-portal.webp" title="Open larger image"><img src="assets/eileen-portal.webp" alt="Eileen climbs into the glowing red portal while Henry watches." width="2560" height="1440" loading="lazy" decoding="async"></a>
+              </figure>
+            </div>
+            <div class="update-copy">
+              <h4 data-reaction="eileen-check-in">Checking on Eileen</h4>
+              <p>Back in Room 302, you can look through the peephole to check on Eileen and see how far her possession has progressed. You can give her a Holy Candle while she’s resting, too. If you want her to come with you on your next visit, you can ask her directly or call her from Henry’s phone.</p>
+              <figure class="shot">
+                <a class="enlarge" href="assets/eileen-resting-place.webp" title="Open larger image"><img src="assets/eileen-resting-place.webp" alt="Eileen lies on her side on a bed in her resting place." width="2560" height="1440" loading="lazy" decoding="async"></a>
+              </figure>
+            </div>
+          </div>
+          <div class="update-pair">
+            <h4 data-reaction="eileen-tradeoff">Do you bring her with you?</h4>
+            <p>If you send Eileen back, she’s away from the enemies, but her possession can still get worse while she’s alone in her resting place. If you bring her with you, she can help fight, but taking hits can make her possession get worse faster. Maybe you want her with you most of the time and only send her back for one particularly nasty stretch (like the 10 Twin Victims... yikes).</p>
+            <p>Either way, I wanted you to have a reason to go back to Room 302 and see how she’s doing.</p>
+          </div>
+        </article>
+
+        <article class="feature-item update-feature" id="well-being">
+          <div class="feature-entries">
+            <div class="update-copy">
+              <h3 data-reaction="well-being">Henry’s well-being</h3>
+              <p>I added a new mechanic called <strong>Well-Being</strong> that can influence Henry’s ending. As you explore the worlds, Room 302 slowly gets dirtier and more corrupted. You might come back from a trip and notice stains on the counter or cabinets that weren’t there before. The state of the apartment reflects how Henry’s doing.</p>
+              <figure class="shot">
+                <a class="enlarge" href="assets/henry-resting-sofa.webp" title="Open larger image"><img src="assets/henry-resting-sofa.webp" alt="Henry sits on the sofa in Room 302 to regain health." width="2560" height="1440" loading="lazy" decoding="async"></a>
+              </figure>
+            </div>
+            <div class="update-copy">
+              <h4 data-reaction="well-being-why">Why I gave Henry this mechanic</h4>
+              <p>I think Walter was counting on Henry to keep to himself and let things happen around him. I wanted to give Henry room to change over the course of the game, and I thought his apartment would be the best place to show it.</p>
+              <p>Each time you come home, you can notice little changes around Room 302, from stains on the counter to what Henry says when you inspect things. As he learns to look after Eileen, he can start to take better care of himself, too.</p>
+              <p>Cleaning is optional. If you let things pile up, Henry starts to say less about the room. I wanted you to hear him slowly stop caring about the place and himself.</p>
+              <details class="update-details">
+                <summary>Explain more about this mechanic</summary>
+                <p>I’ve always liked the idea that Henry is the <strong>Receiver of Wisdom</strong> because he’s the kind of person who watches and listens. Joseph leaves him what he’s learned about Walter, and Henry pieces it together as he goes. I think Walter was counting on Henry to keep to himself and let things happen around him. To show Henry’s personal progress, I wanted to give him room to change over the course of the game. And I thought his apartment would be the best place to show it.</p>
+                <p>Henry can take the time to look around Room 302 and notice the little things that change each time he comes home. A stain on the counter. A cabinet that looks a little worse than he remembers. Even what Henry says when you inspect things around the apartment can change from one visit to the next. The room is slowly slipping away from him, and you can hear a little of that in his own words.</p>
+                <p>I wanted noticing those changes to be the beginning of Henry’s growth. He starts to see how much he’s been withdrawing into himself and what that means for the people around him, especially Eileen. As he learns to look after her, he starts to face some of his own anxiety and isolation and take better care of himself, too. Henry is still a quiet person. I wanted to show that he can be quiet and still reach out, let someone in, and begin to change.</p>
+                <p>You can let Henry cave in, too. Cleaning the apartment is completely optional. If you let things pile up, you’ll hear that change in his dialogue over the course of the game. He starts to say less when you inspect things. The stuff he used to comment on barely gets a reaction out of him anymore. I wanted you to see him care less about the room and about himself.</p>
+              </details>
+            </div>
+          </div>
+          <div class="feature-entries">
+            <div class="update-copy">
+              <h4 data-reaction="room-302-life">Giving Room 302 more life</h4>
+              <p>In the original game, I spent a lot of my time in Room 302 looking around and inspecting things. I wanted to give you more reasons to come back, check what’s changed, and actually do things around the apartment. I figured it was about time the washer and dryer had a purpose.</p>
+              <figure class="shot">
+                <a class="enlarge" href="assets/room-302-laundry-towels.webp" title="Open larger image"><img src="assets/room-302-laundry-towels.webp" alt="Two towels hang above the washer and dryer in Room 302." width="2560" height="1440" loading="lazy" decoding="async"></a>
+              </figure>
+            </div>
+            <div class="update-copy">
+              <h4 data-reaction="room-302-care">Taking care of Room 302</h4>
+              <p>You’ll find towels in the laundry room that you can use to wipe down the kitchen. Once they’re dirty, toss them in the washer and go sit on the couch for a minute. When you hear the washer buzz, move the towels to the dryer. Once they’re dry, hang them up so they’re ready for next time. You can also toss dirty towels in the hamper and wash them later.</p>
+              <div class="update-comparison" role="group" aria-label="Room 302 kitchen comparison">
+                <figure class="shot">
+                  <a class="enlarge" href="assets/room-302-kitchen-clean.webp" title="Open larger image"><img src="assets/room-302-kitchen-clean.webp" alt="Room 302’s kitchen with clean cabinets and counters." width="2560" height="1440" loading="lazy" decoding="async"></a>
+                  <figcaption class="comparison-label">Clean kitchen</figcaption>
+                </figure>
+                <figure class="shot">
+                  <details class="photo-spoiler">
+                    <summary>
+                      <img src="assets/room-302-kitchen-stained.webp" alt="" width="2560" height="1440" loading="lazy" decoding="async">
+                      <span class="spoiler-control">
+                        <span class="spoiler-eye" aria-hidden="true"></span>
+                        <span class="spoiler-show">Show spoiler</span>
+                        <span class="spoiler-hide">Hide spoiler</span>
+                      </span>
+                    </summary>
+                    <a class="enlarge" href="assets/room-302-kitchen-stained.webp" title="Open larger image"><img src="assets/room-302-kitchen-stained.webp" alt="Stained kitchen, first sighting. Stains appear across the cabinets." width="2560" height="1440" loading="lazy" decoding="async"></a>
+                  </details>
+                  <figcaption class="comparison-label">Stained kitchen — First sighting</figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+          <div class="update-copy update-pair">
+            <h4 data-reaction="well-being-rest">Resting and healing</h4>
+            <p>In the first half of the original game, Henry heals just by being in his apartment. It’s his safe space. I wanted to mix that up a little. In Sacrament Edition, he still heals while he’s there during the first half, but it happens much more slowly. He heals faster when he’s doing things around the apartment, like relaxing on the couch, sitting at his desk clipping newspaper articles, or lying on his bed thinking about life.</p>
+            <p>If the apartment gets dirty, Henry heals more slowly even when he rests. How you take care of Henry and Room 302 can help shape the ending you get.</p>
+          </div>
+        </article>
+
+        <article class="feature-item update-feature" id="hole-inventory" aria-labelledby="hole-update-heading">
+          <div class="hole-update">
+            <h3 id="hole-update-heading">A Hole Update</h3>
+            <p>I added a “hole” new way to manage your inventory (pun intended).</p>
+
+            <section class="update-copy">
+              <h4 data-reaction="inventory">Stacking items</h4>
+              <p>Henry still has ten inventory slots, but ammo, Health Drinks, and Holy Candles now stack. You can carry a few Health Drinks in one slot and save the space for something else.</p>
+            </section>
+
+            <section class="update-copy">
+              <h4 data-reaction="inventory-using-holes">Using the holes</h4>
+              <p>If you try to pick something up and it won’t fit, Henry still tells you he can’t carry any more. This time, he’ll also say he needs to find a hole nearby.</p>
+              <p>At a hole, you can send items back to the chest in Room 302 or pull out something you left there. Low on health? If you’ve got Health Drinks in the chest, you can yoink a few through the hole and keep going. You can pull certain story items out, too, but you can’t send them back through a hole.</p>
+              <p>You’ll still need to head back to your apartment for key items or certain story events. The rest of the time, it’s up to you. Do you climb through and sort out your chest at home, or just grab what you need and continue on?</p>
+              <figure class="shot">
+                <a class="enlarge" href="assets/room-302-hole-inventory.webp" title="Open larger image"><img src="assets/room-302-hole-inventory.webp" alt="A Health Drink floats inside the glowing red portal as Henry manages his inventory." width="2300" height="1292" loading="lazy" decoding="async"></a>
+              </figure>
+            </section>
+          </div>
+        </article>
+
+        <section class="feature-item update-feature" id="bosses-update" aria-labelledby="bosses-update-heading">
+          <h3 id="bosses-update-heading">Bosses Update</h3>
+          <div class="feature-entries">
+            <article class="update-copy" id="one-truth">
+              <h4 data-reaction="one-truth">The revamped One Truth boss fight</h4>
+              <p>The One Truth can be one of the most frustrating fights in the game, especially after that long stretch just to get there.</p>
+              <p>The Wall Men work together now. Something connects them. Figure out how to sever that connection, and you can take them on one by one. Pay attention to which one you go after next. There’s an order to this.</p>
+              <p>When the last Wall Man falls, you’ll finally come face to face with the Ultimate Truth.</p>
+              <figure class="shot">
+                <a class="enlarge" href="assets/one-truth-encounter.webp" title="Open larger image"><img src="assets/one-truth-encounter.webp" alt="Henry faces a Wall Man beneath the chandeliers." width="2560" height="1440" loading="lazy" decoding="async"></a>
+              </figure>
+              <figure class="shot">
+                <details class="photo-spoiler">
+                  <summary>
+                    <img src="assets/one-truth-spoiler.webp" alt="" width="2560" height="1440" loading="lazy" decoding="async">
+                    <span class="spoiler-control">
+                      <span class="spoiler-eye" aria-hidden="true"></span>
+                      <span class="spoiler-show">Show spoiler</span>
+                      <span class="spoiler-hide">Hide spoiler</span>
+                    </span>
+                  </summary>
+                  <a class="enlarge" href="assets/one-truth-spoiler.webp" title="Open larger image"><img src="assets/one-truth-spoiler.webp" alt="A lone figure rises from a brightly lit panel in front of Henry." width="2560" height="1440" loading="lazy" decoding="async"></a>
+                </details>
+              </figure>
+            </article>
+            <article class="update-copy" id="richard-braintree">
+              <h4 data-reaction="richard-braintree">Richard Braintree</h4>
+              <p>Richard Braintree still haunts the Building World. When you run into him again, watch out for a shock. That current has a way of bringing the objects in the street around him to life.</p>
+              <p>Watch out for the big red letters.</p>
+              <figure class="shot">
+                <a class="enlarge" href="assets/richard-encounter.webp" title="Open larger image"><img src="assets/richard-encounter.webp" alt="Richard Braintree stands in front of the rooftop sign in the Building World." width="2560" height="1440" loading="lazy" decoding="async"></a>
+              </figure>
+              <figure class="shot">
+                <details class="photo-spoiler">
+                  <summary>
+                    <img src="assets/richard-spoiler.webp" alt="" width="2560" height="1440" loading="lazy" decoding="async">
+                    <span class="spoiler-control">
+                      <span class="spoiler-eye" aria-hidden="true"></span>
+                      <span class="spoiler-show">Show spoiler</span>
+                      <span class="spoiler-hide">Hide spoiler</span>
+                    </span>
+                  </summary>
+                  <a class="enlarge" href="assets/richard-spoiler.webp" title="Open larger image"><img src="assets/richard-spoiler.webp" alt="Henry looks up at Richard suspended between two cars with their headlights on." width="2560" height="1440" loading="lazy" decoding="async"></a>
+                </details>
+              </figure>
+            </article>
+            <article class="update-copy" id="andrew-desalvo">
+              <h4 data-reaction="andrew-desalvo">Andrew DeSalvo</h4>
+              <p>I’m working on updating Andrew DeSalvo’s fight in the Water Prison. He used to be a guard here, and he’s still keeping watch. His spotlight sweeps the room looking for intruders like Henry.</p>
+              <p>Andrew controls the waterwheel, too. When you hear the water start rushing through the prison, try your best to keep your head above that murky water.</p>
+              <figure class="shot">
+                <a class="enlarge" href="assets/andrew-encounter.webp" title="Open larger image"><img src="assets/andrew-encounter.webp" alt="Henry faces Andrew beside the rusted waterwheel in the Water Prison." width="2560" height="1440" loading="lazy" decoding="async"></a>
+              </figure>
+              <figure class="shot">
+                <details class="photo-spoiler">
+                  <summary>
+                    <img src="assets/andrew-spoiler.webp" alt="" width="2560" height="1440" loading="lazy" decoding="async">
+                    <span class="spoiler-control">
+                      <span class="spoiler-eye" aria-hidden="true"></span>
+                      <span class="spoiler-show">Show spoiler</span>
+                      <span class="spoiler-hide">Hide spoiler</span>
+                    </span>
+                  </summary>
+                  <a class="enlarge" href="assets/andrew-spoiler.webp" title="Open larger image"><img src="assets/andrew-spoiler.webp" alt="A bright spotlight cuts across the waterwheel and lands beside Henry." width="2560" height="1440" loading="lazy" decoding="async"></a>
+                </details>
+              </figure>
+            </article>
+          </div>
+        </section>
+      </section>
+
       <section class="feature-chapter" id="classic" aria-labelledby="classic-heading">
         <h2 id="classic-heading">Classic Silent Hill, Restored</h2>
         <div class="feature-lead">
@@ -98,11 +295,6 @@
               <figcaption>— Harry goddamn Mason</figcaption>
             </figure>
             <p>Silent Hill 4 never had a portable radio for some reason. I’m not sure if that was intentional or if they didn’t have time to put it in the game, but I still believe Team Silent wanted to include the radio in Silent Hill 4: The Room.</p>
-          </div>
-          <div class="feature-item">
-            <h3 data-reaction="inventory">Classic inventory</h3>
-            <p>A lot of people were frustrated with having to go back to the apartment just to grab a key or a drink like the chocolate milk. The classic Silent Hill inventory is on by default to bring back the old feel. With this setting on, Henry can carry everything in his back pocket, just like the other protagonists.</p>
-            <figure class="shot"><a class="enlarge" href="assets/inventory.webp" title="Open larger image"><img src="assets/inventory.webp" alt="The Shabby Doll selected in the classic inventory." loading="lazy" decoding="async" width="1600" height="865"></a></figure>
           </div>
           <div class="feature-item">
             <h3 data-reaction="ots-camera">Over-the-shoulder camera</h3>
@@ -171,9 +363,9 @@
           <h3 id="mini-bosses-heading">Mini-bosses</h3>
           <div class="feature-entries">
             <section class="feature-item" id="cynthia-velasquez">
-              <h4>Cynthia Velasquez</h4>
+              <h4 data-reaction="cynthia-velasquez">Cynthia Velasquez</h4>
               <p>Cynthia never got to do that special favor for you. During your return on the Subway, Cynthia has a fight of her own. She has all-new mechanics, special moves, and scary jump scares. Be careful of the slither...</p>
-              <figure>
+              <figure class="shot">
                 <a class="enlarge" href="assets/cynthia-encounter.gif" title="Open larger GIF"><img src="assets/cynthia-encounter.gif" width="426" height="240" loading="lazy" alt="Gameplay preview of the Cynthia Velasquez mini-boss encounter."></a>
               </figure>
             </section>
@@ -181,7 +373,7 @@
               <h4 data-reaction="jasper">Jasper Gein (ghost form)</h4>
               <p>Jasper finally met the Red Devil at Wish House, where he burned to death. I believe Team Silent had a vision for a ghost mini-boss at the end of every level, with each of these ghosts getting a fight of their own.</p>
               <p>Now Jasper has a fight of his own in the courtyard outside Wish House. He has new phases, abilities, and sound effects. I want each of Walter’s victims to fight in a way that feels like them, and Jasper is where I started.</p>
-              <figure>
+              <figure class="shot">
                 <a class="enlarge" href="assets/wish-house-woods-jasper.webp"><img src="assets/wish-house-woods-jasper.webp" width="1800" height="899" loading="lazy" alt="Henry faces pillars of flame rising from red sigils on the floor at Wish House."></a>
               </figure>
               <p class="feature-source"><a href="/#wish-house-woods">Watch the Wish House Reveal</a></p>
@@ -191,13 +383,7 @@
               </figure>
             </div>
             <div class="upcoming-fights" id="upcoming-mini-bosses">
-              <p>I’m working on the mechanics for these next two mini-boss fights.</p>
-              <section class="planned-fight" id="andrew-desalvo">
-                <h4>Andrew DeSalvo</h4><p>Coming soon</p>
-              </section>
-              <section class="planned-fight" id="richard-braintree">
-                <h4>Richard Braintree</h4><p>Coming soon</p>
-              </section>
+              <p>Read the latest fight updates for <a href="#richard-braintree">Richard Braintree in the Building World</a> and <a href="#andrew-desalvo">Andrew DeSalvo in the Water Prison</a>.</p>
               <div class="discord-callout">
                 <p>Have any cool ideas for these boss fights? I’d love to hear them on Discord.</p>
                 <a href="https://discord.gg/ubzuQQMsM7" target="_blank" rel="noopener"><img src="assets/discord.svg" alt="" width="22" height="22">Join Discord<span aria-hidden="true">→</span></a>
@@ -208,17 +394,15 @@
         <section class="boss-group" id="main-bosses" aria-labelledby="main-bosses-heading">
           <h3 id="main-bosses-heading">Main bosses</h3>
           <div class="feature-entries">
-            <div class="feature-item" id="one-truth">
-              <h4 data-reaction="one-truth">The revamped One Truth boss fight</h4>
-              <p>The One Truth can be one of the most frustrating fights in the game, especially after that long stretch just to get there. I’ve added new levels and mechanics to build up to the moment you finally meet the One Truth.</p>
-              <p>There’s a new item you can equip, a special Holy Candle. Use it to help you find the One Truth during the boss fight. I hope experimenting with the candle draws you deeper into the story and makes an old fight feel fresh.</p>
+            <div class="feature-item">
+              <h4>The One Truth</h4>
+              <p class="feature-source"><a href="#one-truth">Read the revamped One Truth boss fight update</a></p>
               <figure class="feature-quote">
                 <blockquote cite="https://www.silenthillmemories.net/sh4/post_mortem_en.htm"><p>“a sense of achievement and exhilaration”</p></blockquote>
                 <figcaption>Imamura and Yamaoka on what beating a mid-level boss gives players · <a href="https://www.silenthillmemories.net/sh4/post_mortem_en.htm#:~:text=ABSENCE%20OF%20MID-LEVEL%20BOSSES" target="_blank" rel="noopener">2005 postmortem</a></figcaption>
               </figure>
               <figure class="shot">
-                <a class="enlarge" href="assets/truth.webp" title="Open larger image"><img src="assets/truth.webp" alt="Dark curtains line the path toward a lone doorway." loading="lazy" decoding="async" width="800" height="500"></a>
-                
+                <a class="enlarge" href="assets/one-truth-encounter.webp" title="Open larger image"><img src="assets/one-truth-encounter.webp" alt="Henry faces a Wall Man beneath the chandeliers." loading="lazy" decoding="async" width="2560" height="1440"></a>
               </figure>
             </div>
             <div class="feature-item" id="final-boss">
@@ -272,22 +456,13 @@
         <div class="feature-entries">
           <div class="feature-item" id="joseph">
             <h3 data-reaction="joseph">Joseph’s opening</h3>
-            <figure class="shot">
-              <a class="enlarge" href="assets/joseph-apartment-hallway.webp" title="Open larger image"><img src="assets/joseph-apartment-hallway.webp" alt="Dark handprints line the apartment hallway beneath a row of ceiling lights." width="2470" height="1227" loading="lazy" decoding="async"></a>
-            </figure>
             <p>Fans have wondered for years if you’re playing as Joseph Schreiber in the original opening. I believe you are. It’s the way he reacts to the walls and the notes, and how confused he sounds in his own apartment. Joseph lived in Room 302 before Henry, and I wanted to show a little more of his life before he was locked in for good.</p>
             <p>In the new intro, you look around Joseph’s apartment and step into the hallway to get ink for his typewriter. Then you sit down and write notes for whoever comes after you, hoping they’ll understand what’s happening in this apartment and believe what you’ve found out about Silent Hill.</p>
             <p>That’s my personal take on how those red notes ended up scattered throughout the Apartment World. Joseph is one of the coolest characters in the game, and for someone who left Henry so much to go off of, he doesn’t get nearly enough love.</p>
           </div>
-          <div class="feature-item" id="eileen">
-            <h3 data-reaction="eileen">Eileen escort mission</h3>
-            <figure class="shot">
-              <a class="enlarge" href="assets/eileen-sleeping-peacefully.webp" title="Open larger image"><img src="assets/eileen-sleeping-peacefully.webp" alt="Eileen sleeps beside Robbie the Rabbit as warm light fills her bedroom." loading="lazy" decoding="async" width="1600" height="680"></a>
-            </figure>
-            <p><del>No one likes an escort mission, especially the one in Silent Hill 4: The Room.</del></p>
-            <h4 class="construction-heading">Under construction</h4>
-            <p><strong>*NEW*</strong> I’ve heard your feedback. I understand that Eileen plays a big part in Silent Hill 4: The Room, and you don’t want to see that gone. I’m currently working on something new to enhance Eileen’s presence in the game rather than cutting her out completely. I hope you look forward to these upcoming changes. More details soon.</p>
-          </div>
+          <figure class="shot">
+            <a class="enlarge" href="assets/joseph-apartment-hallway.webp" title="Open larger image"><img src="assets/joseph-apartment-hallway.webp" alt="Dark handprints line the apartment hallway beneath a row of ceiling lights." width="2470" height="1227" loading="lazy" decoding="async"></a>
+          </figure>
         </div>
         <div class="feature-entries" id="tomb-inscriptions">
           <div class="feature-item">
@@ -407,7 +582,6 @@
         <ul class="upcoming-list">
           <li><strong>New weapons</strong> · The Uzi and the rifle.</li>
           <li><strong>Special weapon abilities</strong> · Each upgraded weapon gets its own ability.</li>
-          <li><a href="#upcoming-mini-bosses">Upcoming mini-boss fights</a></li>
           <li id="weapon-synergies"><strong>Weapon synergies</strong> · I want to experiment with upgraded weapons that work well together. For example, bug spray might freeze an enemy long enough for an upgraded axe to one-shot it. I want you to be able to pick which weapons you upgrade and use them together to get more out of combat in Silent Hill 4: The Room.
             <div class="discord-callout">
               <p>Got suggestions?</p>
@@ -426,5 +600,6 @@
   </dialog>
   <script src="photo-viewer.js"></script>
   <script src="reactions.js" defer></script>
+  <script src="feature-motion.js?v=update-headings" defer></script>
 </body>
 </html>
