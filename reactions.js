@@ -8,8 +8,9 @@
     ["🔥", "Fire"], ["👻", "Haunted"], ["🤯", "Exploding head"]
   ]);
   const sections = new Map();
-  let revision = 0;
-  let reading = false;
+  const refreshCooldown = 5 * 60 * 1000;
+  let refreshAfter = 0;
+  let editsDuringRead;
   let visitor;
   function visitorId() {
     if (!visitor) {
@@ -19,22 +20,23 @@
     return visitor;
   }
   async function refresh() {
-    if (!live || reading || document.hidden) return;
-    reading = true;
-    const started = revision;
+    if (!live || editsDuringRead || document.hidden || Date.now() < refreshAfter) return;
+    refreshAfter = Date.now() + refreshCooldown;
+    // A slow read must not overwrite votes made while it was in flight.
+    editsDuringRead = new Set();
     try {
       let id;
       try { id = localStorage.getItem("sh4se:visitor"); } catch {}
       const response = await fetch(endpoint, {headers: id ? { "X-Reaction-Visitor": id } : {}});
       if (!response.ok) return;
       const rows = await response.json();
-      if (revision !== started) return;
       const counts = new Map(rows.map(row => [row.feature + ":" + row.emoji, row]));
-      for (const sync of sections.values()) sync(counts);
+      for (const sync of sections.values()) sync(counts, editsDuringRead);
     } catch {
       // Keep the last confirmed totals until the next refresh.
     } finally {
-      reading = false;
+      editsDuringRead = null;
+      if (!refreshAfter) refresh(); // A conflicting vote requested a fresh read.
     }
   }
 
@@ -74,6 +76,7 @@
     trigger.popoverTargetElement = picker;
     trigger.setAttribute("aria-controls", picker.id);
     const chips = new Map();
+    const displayed = new Map();
     const mine = new Set();
     const limitMessage = "Two reactions per feature. Remove one to choose another.";
     const storageKey = emoji => live ? "sh4se:vote:" + feature + ":" + emoji : "reaction-preview:" + name + ":" + emoji;
@@ -83,8 +86,9 @@
     };
     const status = document.createElement("span");
     status.setAttribute("role", "status");
-    let saving = false;
+    let saving;
     function renderCount(emoji, total, animate = false) {
+      displayed.set(emoji, total);
       let chip = chips.get(emoji);
       if (!total && !chip) return;
       if (!total) {
@@ -108,43 +112,54 @@
       ], { duration: 190, easing: "ease-out" });
     }
 
+    function setVote(emoji, active, total, animate = false) {
+      if (active) mine.add(emoji);
+      else mine.delete(emoji);
+      renderCount(emoji, total, animate);
+    }
+
     async function toggle(emoji) {
       if (saving) return;
-      saving = true;
-      revision++;
       picker.hidePopover();
       trigger.focus({preventScroll: true});
       status.textContent = "";
       const adding = !selected(emoji);
+      if (adding && Array.from(choices.keys()).filter(selected).length >= 2) {
+        status.textContent = limitMessage;
+        return;
+      }
+      saving = emoji;
+      const previous = displayed.get(emoji) || 0;
+      let conflict = false;
       try {
-        if (adding && Array.from(choices.keys()).filter(selected).length >= 2) {
-          status.textContent = limitMessage;
-          return;
-        }
-        let total = Number(adding);
         if (live) {
+          setVote(emoji, adding, previous + (adding ? 1 : -1), true);
           const response = await fetch(endpoint, {
             method: "PUT",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ feature, emoji, visitor: visitorId(), active: adding })
           });
-          if (response.status === 409) {
-            status.textContent = limitMessage;
-            return;
-          }
+          conflict = response.status === 409;
           if (!response.ok) throw new Error();
-          total = (await response.json()).total;
-          if (adding) mine.add(emoji);
-          else mine.delete(emoji);
-        } else if (adding) localStorage.setItem(storageKey(emoji), "1");
-        else localStorage.removeItem(storageKey(emoji));
-        renderCount(emoji, total, true);
+          const {total} = await response.json();
+          if (!Number.isSafeInteger(total) || total < 0) throw new Error();
+          renderCount(emoji, total);
+        } else {
+          if (adding) localStorage.setItem(storageKey(emoji), "1");
+          else localStorage.removeItem(storageKey(emoji));
+          renderCount(emoji, Number(adding), true);
+        }
       } catch {
-        status.textContent = "Couldn’t save your reaction. Try again.";
+        if (live) setVote(emoji, !adding, previous);
+        status.textContent = conflict ? limitMessage : "Couldn’t save your reaction. Try again.";
       } finally {
-        saving = false;
-        revision++;
-        if (status.textContent) refresh();
+        saving = null;
+        editsDuringRead?.add(feature + ":" + emoji);
+        if (conflict) {
+          // Another tab may have changed the visitor’s selections.
+          refreshAfter = 0;
+          refresh();
+        }
       }
     }
 
@@ -180,13 +195,12 @@
         window.removeEventListener("scroll", positionPicker, true);
       }
     });
-    sections.set(feature, counts => {
-      if (saving) return;
-      mine.clear();
+    sections.set(feature, (counts, edited) => {
       for (const emoji of choices.keys()) {
-        const row = counts.get(feature + ":" + emoji);
-        if (row?.mine) mine.add(emoji);
-        renderCount(emoji, row?.total || 0);
+        const key = feature + ":" + emoji;
+        if (saving === emoji || edited.has(key)) continue;
+        const row = counts.get(key);
+        setVote(emoji, row?.mine, row?.total || 0);
       }
     });
     if (!live) for (const emoji of choices.keys()) renderCount(emoji, Number(selected(emoji)));
@@ -196,8 +210,7 @@
   }
   if (live) {
     refresh();
-    window.addEventListener("focus", refresh);
     document.addEventListener("visibilitychange", refresh);
-    window.setInterval(refresh, 60000);
+    window.addEventListener("pageshow", refresh);
   }
 })();
