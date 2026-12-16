@@ -1,658 +1,679 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GV2HJY738E"></script>
-  <script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-GV2HJY738E"></script>
+<script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-GV2HJY738E');
   </script>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#090a0c">
-  <meta name="description" content="Explore what the Sacrament Edition mod adds to Silent Hill 4: The Room, including new boss encounters, reworked combat, and expanded worlds.">
-  <title>Silent Hill 4 Mod Features | Sacrament Edition</title>
-  <link rel="canonical" href="https://sh4se.com/features">
-  <link rel="icon" href="assets/icon.png" type="image/png">
-  <link rel="preload" href="assets/sh4-menu.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="reactions.css?v=safari-compact-picker-20261211">
-  <link rel="stylesheet" href="styles.css?v=scroll-reveals-20261211">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="dark" name="color-scheme"/>
+<meta content="#090a0c" name="theme-color"/>
+<meta content="Explore what the Sacrament Edition mod adds to Silent Hill 4: The Room, including new boss encounters, reworked combat, and expanded worlds." name="description"/>
+<title>Silent Hill 4 Mod Features | Sacrament Edition</title>
+<link href="https://sh4se.com/features" rel="canonical"/>
+<link href="assets/icon.png" rel="icon" type="image/png"/>
+<link as="font" crossorigin="" href="assets/sh4-menu.woff2" rel="preload" type="font/woff2"/>
+<link href="reactions.css?v=safari-compact-picker-20261211" rel="stylesheet"/>
+<link href="frost.css?v=1216" rel="stylesheet"/>
+
+<link href="features-frost.css" rel="stylesheet"/>
 </head>
-<body class="inner-page features-page">
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="mast" id="top">
-    <div class="banner"><div class="banner-photo" aria-hidden="true"><img src="assets/door-source.webp" alt="" width="1920" height="1080" fetchpriority="high"></div>
-      <span class="banner-light" aria-hidden="true"></span>
-      <div class="banner-links">
-        <a class="identity" href="/" aria-label="Silent Hill 4 Sacrament Edition home"><img class="title-logo" src="assets/title.webp" alt="Silent Hill 4 Sacrament Edition" width="1300" height="269"></a>
-        <a class="trailer-button" href="https://youtu.be/lB1ih4x9q1Q" target="_blank" rel="noopener">Watch the Trailer</a>
-      </div>
-    </div>
-    <nav class="top-nav" aria-label="Main navigation"><div class="wrap menu">
-        <a href="/">Home</a>
-        <a href="/features" aria-current="page">New features</a>
-        <a href="/about">About<span class="optional">&nbsp;the project</span></a>
-        <a href="/download">Download</a>
-        <div class="social-links">
-          <a class="discord-shortcut" href="https://discord.gg/ubzuQQMsM7" aria-label="Join Discord" title="Join Discord" target="_blank" rel="noopener"><img src="assets/discord.svg" alt="" width="22" height="22"></a>
-          <a class="discord-shortcut" href="https://youtu.be/lB1ih4x9q1Q" aria-label="Watch on YouTube" title="Watch on YouTube" target="_blank" rel="noopener"><svg width="22" height="22" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><rect x="1" y="4" width="22" height="16" rx="4" fill="#d9dade"/><path d="M10 8.5v7l6-3.5z" fill="#101113"/></svg></a>
-          <a class="discord-shortcut" href="https://buymeacoffee.com/sh4se" aria-label="Gift me a Holy Candle" title="Gift me a Holy Candle" target="_blank" rel="noopener"><img src="assets/coffee.svg" alt="" width="22" height="22"></a>
-          <a class="discord-shortcut" href="https://www.patreon.com/cw/sh4se" aria-label="Support me on Patreon" title="Support me on Patreon" target="_blank" rel="noopener"><img src="assets/patreon.svg" alt="" width="22" height="22"></a>
-        </div>
-    </div></nav>
-  </header>
-<main class="content wrap" id="main" tabindex="-1">
-  <header class="page-heading">
-    <h1>New features</h1>
-    <p>Some of the work Team Silent left behind is still in the game files. You can find traces of it deep in the code, along with unused animations, sounds, and music in the archives. Sacrament Edition puts that material back into the game and gives Henry new mechanics, encounters, and ways to play throughout his journey in Silent Hill 4: The Room.</p>
-  </header>
-  <div class="archive-layout">
-    <aside>
-      <nav class="chapter-nav" aria-label="Feature sections">
-        <div class="chapter-tools">
-          <p class="menu-heading">On this page</p>
-          <button class="chapter-toggle" type="button" aria-expanded="false" aria-controls="chapter-links">
-            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.5"><path d="M1 4h16M1 9h12M1 14h16"/></svg>
-            <span>On this page</span>
-          </button>
-          <a class="chapter-top" href="#top" aria-label="Back to top" title="Back to top">
-            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l6-6 6 6M9 3v13"/></svg>
-          </a>
-        </div>
-        <div id="chapter-links" class="chapter-links">
-          <a href="#latest-update"><span aria-hidden="true">🕯️</span> Latest updates</a>
-          <a href="#hole-inventory">A Hole Update</a>
-          <a href="#bosses-update">Bosses Update</a>
-          <a href="#classic">Classic Silent Hill, Restored</a>
-          <a href="#combat">Combat</a>
-          <a href="#enemies">Enemies</a>
-          <a href="#bosses">Bosses</a>
-          <a href="#worlds">Worlds and Environments</a>
-          <a href="#story">Story</a>
-          <a href="#henry">Henry</a>
-          <a href="#menus-and-hud">Menus and HUD</a>
-          <a href="#restored-content">Restored and Unused Content</a>
-          <a href="#quality-of-life">Quality of Life</a>
-          <a href="#upcoming">Upcoming</a>
-        </div>
-      </nav>
-    </aside>
-    <div class="chapters">
-      <section class="feature-chapter latest-update" id="latest-update" aria-labelledby="latest-update-heading">
-        <h2 id="latest-update-heading"><span class="update-candle" aria-hidden="true">🕯️</span> Latest updates <span class="update-date">— <time datetime="2026-12-11">12/11/26</time></span></h2>
-
-        <article class="feature-item update-feature" id="eileen">
-          <div class="feature-entries">
-            <div class="update-copy">
-              <h3 data-reaction="eileen">Eileen escort mission</h3>
-              <p>I heard your feedback. Eileen is a big part of <i>Silent Hill 4: The Room</i>, and I get why people wanted her to stay. So I went back and worked on the parts of the escort that frustrated me. I wanted you to be able to bring her along because you want her there, and have a way to send her back when things get rough.</p>
-            </div>
-            <div class="update-copy">
-              <h4 data-reaction="eileen-keeping-up">Keeping up with Henry</h4>
-              <p>Eileen moves faster now. When Henry tries to leave through a door, she books it over to him so you can get out together. I also made the area around the door where she counts as close enough a little bigger. It gives you some wiggle room when you’re trying to get out of there. I’ve updated her combat AI too, including how she attacks when she’s fighting alongside you.</p>
-            </div>
-          </div>
-          <div class="feature-entries update-pair">
-            <div class="update-copy">
-              <h4 data-reaction="eileen-portal">Sending her back</h4>
-              <p>If you’re about to go somewhere you’d rather Eileen sit out, you can interact with her at a portal and send her back to her resting place. I added an animation for it, so you’ll see her go through the portal herself. This is my alternative to leaving Eileen all alone in a room while you go off and explore.</p>
-              <p>The cutscene where Eileen says she can’t see the portal is still in the works. I want this to line up with what she says in the original game and stay lore-accurate, so stay tuned.</p>
-              <figure class="shot">
-                <a class="enlarge" href="assets/eileen-portal.webp" title="Open larger image"><img src="assets/eileen-portal.webp" alt="Eileen climbs into the glowing red portal while Henry watches." width="2560" height="1440" loading="lazy" decoding="async"></a>
-              </figure>
-            </div>
-            <div class="update-copy">
-              <h4 data-reaction="eileen-check-in">Checking on Eileen</h4>
-              <p>Back in Room 302, you can look through the peephole to check on Eileen and see how far her possession has progressed. You can give her a Holy Candle while she’s resting, too. If you want her to come with you on your next visit, you can interact with her or call her from Henry’s phone.</p>
-              <figure class="shot">
-                <a class="enlarge" href="assets/eileen-resting-place.webp" title="Open larger image"><img src="assets/eileen-resting-place.webp" alt="Eileen lies on her side on a bed in her resting place." width="2560" height="1440" loading="lazy" decoding="async"></a>
-              </figure>
-            </div>
-          </div>
-          <div class="update-pair" id="eileen-choice">
-            <h4 data-reaction="eileen-tradeoff">Do you bring her with you?</h4>
-            <p>If you send Eileen back, she’s away from the enemies, but her possession can still get worse while she’s alone in her resting place. If you bring her with you, she can help fight, but taking hits can make her possession get worse faster. Maybe you want her with you most of the time and only send her back for one particularly nasty stretch (like the 10 Twin Victims... yikes).</p>
-            <p>Either way, I wanted you to have a reason to go back to Room 302 and see how she’s doing.</p>
-          </div>
-        </article>
-
-        <article class="feature-item update-feature" id="well-being">
-          <div class="feature-entries well-being-opening">
-            <div class="well-being-overview">
-              <div class="update-copy">
-                <h3 data-reaction="well-being">Henry’s well-being</h3>
-                <p>I added a new mechanic called <strong>Well-Being</strong> that can influence Henry’s ending. As you explore the worlds, Room 302 slowly gets dirtier and more corrupted. You might come back from a trip and notice stains on the counter or cabinets that weren’t there before. The state of the apartment reflects how Henry’s doing.</p>
-              </div>
-              <div class="update-copy">
-                <h4 data-reaction="room-302-life">Giving Room 302 more life</h4>
-                <p>In the original game, I spent a lot of my time in Room 302 looking around and inspecting things. I wanted to give you more reasons to come back, check what’s changed, and actually do things around the apartment. I figured it was about time the washer and dryer had a purpose.</p>
-                <figure class="shot">
-                  <a class="enlarge" href="assets/room-302-laundry-towels.webp" title="Open larger image"><img src="assets/room-302-laundry-towels.webp" alt="Two towels hang above the washer and dryer in Room 302." width="2560" height="1440" loading="lazy" decoding="async"></a>
-                </figure>
-              </div>
-            </div>
-            <div class="well-being-overview">
-              <div class="update-copy">
-                <h4 data-reaction="well-being-why">Why I gave Henry well-being</h4>
-                <p>I think Walter was counting on Henry to keep to himself and let things happen around him. I wanted to give Henry room to change over the course of the game, and I thought the kitchen in his apartment would be the best place to show it.</p>
-                <p>Each time you come home, you can notice little changes around Room 302, from stains on the counter to what Henry says when you inspect things.</p>
-                <p>Cleaning is optional. If you let things pile up, Henry starts to say less about the room. I wanted you to experience him slowly stop caring for the place and himself if you forget to keep things clean.</p>
-              </div>
-              <div class="update-copy">
-                <h4 data-reaction="room-302-care">Taking care of Room 302</h4>
-                <p>You’ll find towels in the laundry room that you can use to wipe down the kitchen. Once they’re dirty, toss them in the washer and go sit on the couch for a minute. When you hear the washer buzz, move the towels to the dryer. Once they’re dry, hang them up so they’re ready for next time. You can also toss dirty towels in the hamper and wash them later.</p>
-                <div class="update-comparison" role="group" aria-label="Room 302 kitchen comparison">
-                  <figure class="shot">
-                    <a class="enlarge" href="assets/room-302-kitchen-clean.webp" title="Open larger image"><img src="assets/room-302-kitchen-clean.webp" alt="Room 302’s kitchen with clean cabinets and counters." width="2560" height="1440" loading="lazy" decoding="async"></a>
-                    <figcaption class="comparison-label">Clean kitchen</figcaption>
-                  </figure>
-                  <figure class="shot">
-                    <details class="photo-spoiler">
-                      <summary>
-                        <img src="assets/room-302-kitchen-stained.webp" alt="" width="2560" height="1440" loading="lazy" decoding="async">
-                        <span class="spoiler-control">
-                          <span class="spoiler-eye" aria-hidden="true"></span>
-                          <span class="spoiler-show">Show spoiler</span>
-                          <span class="spoiler-hide">Hide spoiler</span>
-                        </span>
-                      </summary>
-                      <a class="enlarge" href="assets/room-302-kitchen-stained.webp" title="Open larger image"><img src="assets/room-302-kitchen-stained.webp" alt="Stained kitchen, first sighting. Stains appear across the cabinets." width="2560" height="1440" loading="lazy" decoding="async"></a>
-                    </details>
-                    <figcaption class="comparison-label">Stained kitchen — First sighting</figcaption>
-                  </figure>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="feature-entries resting-and-healing">
-            <div class="update-copy">
-              <h4 data-reaction="well-being-rest">Resting and healing</h4>
-              <p>In the first half of the original game, Henry heals just by being in his apartment. It’s his safe space. I wanted to mix that up a little. In Sacrament Edition, he still heals while he’s there during the first half, but it happens much more slowly. He heals faster when he’s doing things around the apartment, like relaxing on the couch, sitting at his desk clipping newspaper articles, or lying on his bed thinking about life.</p>
-              <p>If the apartment gets dirty, Henry heals more slowly even when he rests. How you take care of Henry and Room 302 can help shape the ending you get.</p>
-            </div>
-            <figure class="shot">
-              <a class="enlarge" href="assets/henry-resting-sofa.webp" title="Open larger image"><img src="assets/henry-resting-sofa.webp" alt="Henry sits on the sofa in Room 302 to regain health." width="2560" height="1440" loading="lazy" decoding="async"></a>
-            </figure>
-          </div>
-          <details class="update-details">
-            <summary>Explain more about this mechanic</summary>
-            <p>I’ve always liked the idea that Henry is the <strong>Receiver of Wisdom</strong> because he’s the kind of person who watches and listens. Joseph leaves him what he’s learned about Walter, and Henry pieces it together as he goes. I think Walter was counting on Henry to keep to himself and let things happen around him. To show Henry’s personal progress, I wanted to give him room to change over the course of the game, and I thought the kitchen in his apartment would be the best place to show it.</p>
-            <p>Henry can take the time to look around his kitchen and notice things that change each time he returns home. A stain on the counter. A cabinet that looks a little worse than he remembers. Even what Henry says when you inspect things around the apartment can change from one visit to the next. The room is slowly slipping away from him, and you can sense a little of that in his own words.</p>
-            <p>I wanted noticing those changes to be the beginning of Henry’s growth. He starts to see how much he’s been withdrawing into himself and what that means for the people around him, especially Eileen. As he learns to look after her, he starts to face some of his own anxiety and isolation and take better care of himself, too. Henry is still a quiet person. I wanted to show that he can be quiet and still reach out, let someone in, and begin to change.</p>
-            <p>You can let Henry cave in, too. Cleaning the apartment is completely optional. If you let things pile up, you’ll notice that change in his dialogue over the course of the game. He starts to say less when you inspect things. The stuff he used to comment on barely gets a reaction out of him anymore. I wanted you to experience him slowly stop caring for the place and himself.</p>
-          </details>
-        </article>
-
-      </section>
-
-      <section class="feature-chapter" id="hole-inventory" aria-labelledby="hole-update-heading">
-        <h2 id="hole-update-heading">A Hole Update</h2>
-        <p class="chapter-caption">— Added a “hole” new way to manage your inventory (pun intended).</p>
-        <div class="feature-entries">
-          <section class="feature-item">
-            <h3 data-reaction="inventory">Stacking items</h3>
-            <p>Henry still has ten inventory slots, but ammo, Health Drinks, and Holy Candles now stack. You can carry a few Health Drinks in one slot and save the space for something else.</p>
-            <p>If you try to pick something up and it won’t fit, Henry still tells you he can’t carry any more. This time, he’ll also say he needs to find a hole nearby.</p>
-          </section>
-
-          <section class="feature-item">
-            <h3 data-reaction="inventory-using-holes">Using the holes</h3>
-            <div class="hole-usage-layout">
-              <div class="hole-usage-copy">
-                <p>At a hole, you can send items back to the chest in Room 302 or pull out something you left there. Low on health? If you’ve got Health Drinks in the chest, you can yoink a few through the hole and keep going. You can pull certain story items out, too, but you can’t send them back through a hole.</p>
-                <p>You’ll still need to head back to your apartment for key items or certain story events. The rest of the time, it’s up to you. Do you climb through and sort out your chest at home, or just grab what you need and continue on?</p>
-              </div>
-              <figure class="shot hole-inventory-shot">
-                <a class="enlarge" href="assets/room-302-hole-inventory.webp" title="Open larger image"><img src="assets/room-302-hole-inventory.webp" alt="A Health Drink floats inside the glowing red portal as Henry manages his inventory." width="2300" height="1292" loading="lazy" decoding="async"></a>
-              </figure>
-            </div>
-          </section>
-        </div>
-      </section>
-
-      <section class="feature-chapter" id="bosses-update" aria-labelledby="bosses-update-heading">
-        <h2 id="bosses-update-heading">Bosses Update</h2>
-        <div class="feature-entries boss-update-grid">
-          <article class="feature-item" id="one-truth">
-            <h3 data-reaction="one-truth">The One Truth</h3>
-            <div>
-              <p>The One Truth can be one of the most frustrating fights in the game, especially after that long stretch just to get there.</p>
-              <p>The Wall Men work together now. Something connects them. There’s an order to this.</p>
-              <p>When the last Wall Man falls, you’ll finally come face to face with the Ultimate Truth.</p>
-            </div>
-            <figure class="shot">
-              <a class="enlarge" href="assets/features/one-truth-encounter.webp" title="Open larger image"><img src="assets/features/one-truth-encounter.webp" alt="Henry faces a Wall Man beneath the chandeliers." width="2560" height="1440" loading="lazy" decoding="async"></a>
-            </figure>
-            <figure class="shot">
-              <details class="boss-spoiler">
-                <summary>
-                  <span class="spoiler-eye" aria-hidden="true"></span>
-                  <span class="spoiler-show">Show spoiler image</span>
-                  <span class="spoiler-hide">Hide spoiler image</span>
-                </summary>
-                <details class="photo-spoiler boss-spoiler-confirm">
-                  <summary>
-                    <img src="assets/features/one-truth-spoiler.webp" alt="" width="2560" height="1440" loading="lazy" decoding="async">
-                    <span class="spoiler-control">
-                      <span class="spoiler-show">Are you sure you want to view this?</span>
-                      <span class="spoiler-hide">Hide spoiler</span>
-                    </span>
-                  </summary>
-                  <a class="enlarge" href="assets/features/one-truth-spoiler.webp" title="Open larger image"><img src="assets/features/one-truth-spoiler.webp" alt="A lone figure rises from a brightly lit panel in front of Henry." width="2560" height="1440" loading="lazy" decoding="async"></a>
-                </details>
-              </details>
-            </figure>
-          </article>
-          <article class="feature-item" id="richard-braintree">
-            <h3 data-reaction="richard-braintree">Richard Braintree</h3>
-            <div>
-              <p>Richard Braintree still haunts the Building World. When you run into him again, watch out for a shock. That current has a way of bringing the objects in the street around him to life.</p>
-              <p>Watch out for the big red letters, and I hope you brought your car keys.</p>
-            </div>
-            <figure class="shot">
-              <a class="enlarge" href="assets/features/richard-encounter.webp" title="Open larger image"><img src="assets/features/richard-encounter.webp" alt="Richard Braintree stands in front of the rooftop sign in the Building World." width="2560" height="1440" loading="lazy" decoding="async"></a>
-            </figure>
-            <figure class="shot">
-              <details class="boss-spoiler">
-                <summary>
-                  <span class="spoiler-eye" aria-hidden="true"></span>
-                  <span class="spoiler-show">Show spoiler image</span>
-                  <span class="spoiler-hide">Hide spoiler image</span>
-                </summary>
-                <details class="photo-spoiler boss-spoiler-confirm">
-                  <summary>
-                    <img src="assets/features/richard-spoiler.webp" alt="" width="2560" height="1440" loading="lazy" decoding="async">
-                    <span class="spoiler-control">
-                      <span class="spoiler-show">Are you sure you want to view this?</span>
-                      <span class="spoiler-hide">Hide spoiler</span>
-                    </span>
-                  </summary>
-                  <a class="enlarge" href="assets/features/richard-spoiler.webp" title="Open larger image"><img src="assets/features/richard-spoiler.webp" alt="Henry looks up at Richard suspended between two cars with their headlights on." width="2560" height="1440" loading="lazy" decoding="async"></a>
-                </details>
-              </details>
-            </figure>
-          </article>
-          <article class="feature-item" id="andrew-desalvo">
-            <h3 data-reaction="andrew-desalvo">Andrew DeSalvo</h3>
-            <div>
-              <p>I’m working on updating Andrew DeSalvo’s fight in the Water Prison. He used to be a guard here, and he’s still keeping watch. His spotlight sweeps the room looking for intruders like Henry.</p>
-              <p>Andrew controls the waterwheel, too. When you hear the water start rushing through the prison, try your best to keep your head above that murky water.</p>
-            </div>
-            <figure class="shot">
-              <a class="enlarge" href="assets/features/andrew-encounter.webp" title="Open larger image"><img src="assets/features/andrew-encounter.webp" alt="Henry faces Andrew beside the rusted waterwheel in the Water Prison." width="2560" height="1440" loading="lazy" decoding="async"></a>
-            </figure>
-            <figure class="shot">
-              <details class="boss-spoiler">
-                <summary>
-                  <span class="spoiler-eye" aria-hidden="true"></span>
-                  <span class="spoiler-show">Show spoiler image</span>
-                  <span class="spoiler-hide">Hide spoiler image</span>
-                </summary>
-                <details class="photo-spoiler boss-spoiler-confirm">
-                  <summary>
-                    <img src="assets/features/andrew-spoiler.webp" alt="" width="2560" height="1440" loading="lazy" decoding="async">
-                    <span class="spoiler-control">
-                      <span class="spoiler-show">Are you sure you want to view this?</span>
-                      <span class="spoiler-hide">Hide spoiler</span>
-                    </span>
-                  </summary>
-                  <a class="enlarge" href="assets/features/andrew-spoiler.webp" title="Open larger image"><img src="assets/features/andrew-spoiler.webp" alt="A bright spotlight cuts across the waterwheel and lands beside Henry." width="2560" height="1440" loading="lazy" decoding="async"></a>
-                </details>
-              </details>
-            </figure>
-          </article>
-        </div>
-      </section>
-
-      <section class="feature-chapter" id="classic" aria-labelledby="classic-heading">
-        <h2 id="classic-heading">Classic Silent Hill, Restored</h2>
-        <div class="feature-lead">
-          <div class="feature-item" id="flashlight">
-            <h3 data-reaction="flashlight">Flashlight addition</h3>
-            <p>I always imagined Silent Hill 4 would be one of the scariest games to play with a flashlight. I was sad to see it never got one. That was the starting point for my project. I wanted to add the flashlight and lighting the way I think Team Silent envisioned it.</p>
-            <figure class="shot">
-              <a class="enlarge" href="assets/flashlight-subway.webp" title="Open larger image"><img src="assets/flashlight-subway.webp" alt="Henry lights the passage beneath the South Ashfield sign with his flashlight." decoding="async" width="2282" height="1080"></a>
-            </figure>
-          </div>
-          <div class="lead-copy">
-            <div class="feature-item">
-              <h3 data-reaction="sh3-camera">Silent Hill 3 camera</h3>
-              <p>Sacrament Edition uses the camera mechanics from Silent Hill 3. I studied, tested and recreated them to fit Silent Hill 4’s camera system, or lack thereof. I placed the new camera in every room in the game and matched it to fit each environment.</p>
-            </div>
-            <section id="cutscene-cameras" aria-labelledby="cutscene-cameras-heading" class="feature-item">
-              <h3 id="cutscene-cameras-heading" data-reaction="cutscene-cameras">New cutscene camera angles</h3>
-              <p>I reworked the camera angles in every in-game cutscene. I wanted the shots to catch your eye and pull you further into each scene. Even if you know The Room by heart, you’ll see familiar moments from angles you’ve never seen in the original game.</p>
-            </section>
-          </div>
-        </div>
-        <div class="feature-entries">
-          <div class="feature-item">
-            <h3 data-reaction="tank-controls">Classic tank controls</h3>
-            <p>Henry’s movement in the original felt unfinished and rushed. Using Heather’s movement and tank controls brings back that original Silent Hill vibe. I tuned the controls to fit Henry’s own animations.</p>
-          </div>
-          <div class="feature-item">
-            <h3 data-reaction="radio">Radio</h3>
-            <figure class="feature-quote">
-              <blockquote><p>“Radio… What’s going on with that radio?”</p></blockquote>
-              <figcaption>— Harry goddamn Mason</figcaption>
-            </figure>
-            <p>Silent Hill 4 never had a portable radio for some reason. I’m not sure if that was intentional or if they didn’t have time to put it in the game, but I still believe Team Silent wanted to include the radio in Silent Hill 4: The Room.</p>
-          </div>
-          <div class="feature-item">
-            <h3 data-reaction="ots-camera">Over-the-shoulder camera</h3>
-            <p>If you like a more modern way to play, you can switch to an over-the-shoulder camera and aim down sights. I love how different those familiar rooms feel with the camera right behind Henry.</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="feature-chapter" id="combat" aria-labelledby="combat-heading">
-        <h2 id="combat-heading">Combat</h2>
-        <div class="feature-entries">
-          <div class="feature-item">
-            <h3 data-reaction="blocking">Blocking and dodging</h3>
-            <p>It seemed like Silent Hill 4 was leaning more into melee combat. Some of those mechanics never felt fully fleshed out, and I don’t think we got to experience them the way Team Silent wanted us to. I think the mechanics behind the melee weapons are pretty cool and fun to play with, but the clunkiness and time constraints got in the way.</p>
-            <p>Now Henry can block, dodge, lock on to enemies, and swing his weapons while moving.</p>
-          </div>
-          <div class="feature-item" id="weapon-upgrades">
-            <h3 data-reaction="weapon-upgrades">Weapon upgrades</h3>
-            <p>Look for Crimson Stones as you explore. Combine one with the Steel Pipe or any other melee weapon in your inventory. Normal weapons no longer have a charge attack. You need to upgrade them to get it back. Once you do, Henry gets a special animation and new sounds while he charges that weapon. Eventually, each upgraded weapon will have its own effect.</p>
-            <figure class="shot">
-              <a class="enlarge" href="assets/charged-steel-pipe.webp" title="Open larger image"><img src="assets/charged-steel-pipe.webp" width="2560" height="1384" loading="lazy" decoding="async" alt="Red sparks glow around Henry's upgraded steel pipe as he charges it in front of a Sniffer Dog."></a>
-            </figure>
-            <details>
-              <summary>Spoiler: Rusty Axe upgrade ability</summary>
-              <p>The Rusty Axe unlocks a fully charged swing that can one-shot any normal enemy in the game. It’s a long wind-up, though, and a hit will interrupt Henry before he can finish the swing. Time it just right and you get that satisfying insta-kill.</p>
-            </details>
-            <figure class="feature-quote">
-              <p>Charged attacks go back to the original game. Team Silent wanted Henry to rely on pipes and clubs for most fights.</p>
-              <figcaption>Imamura and Yamaoka on melee weapons · <a href="https://www.silenthillmemories.net/sh4/post_mortem_en.htm#:~:text=TOO%20MUCH%20DEPENDENCE%20ON%20MELEE%20WEAPONS" target="_blank" rel="noopener">2005 postmortem</a></figcaption>
-            </figure>
-          </div>
-          <div class="feature-item" id="shotgun">
-            <h3 data-reaction="shotgun">Added shotgun</h3>
-            <p>You can find the shotgun throughout the game, with shotgun shells scattered around the map. The gun models in that apartment room were the exact same ones from Silent Hill 3. They just never got used as weapons. Maybe you should revisit that room and take a closer look.</p>
-          </div>
-          <div class="feature-item">
-            <h3 data-reaction="finishing-blows">Finishing blows</h3>
-            <p>I wanted you to feel the impact when Henry lands the final hit on the last enemy in a fight, especially after you’ve upgraded your weapon. That ties in with <a href="https://www.silenthillmemories.net/sh4/post_mortem_en.htm#:~:text=TOO%20MUCH%20DEPENDENCE%20ON%20MELEE%20WEAPONS" target="_blank" rel="noopener">Team Silent’s focus on melee combat</a>. When Henry lands the final blow, you get some neat impact frames. They give it a nice punch, make the end of each fight feel satisfying, and give Henry a little bit of that anime vibe, which, he totally has…</p>
-            <figure class="shot"><a class="enlarge" href="assets/impact-frame.webp" title="Open larger image"><img src="assets/impact-frame.webp" alt="An impact frame catches Henry landing the final blow." loading="lazy" decoding="async" width="1600" height="865"></a></figure>
-          </div>
-        </div>
-      </section>
-
-      <section class="feature-chapter" id="enemies" aria-labelledby="enemies-heading">
-        <h2 id="enemies-heading">Enemies</h2>
-        <div class="feature-entries">
-          <div class="feature-item" id="sniffer-dogs">
-            <h3 data-reaction="sniffer-dogs">Sniffer Dogs</h3>
-            <p>I completely overhauled the Sniffer Dogs’ AI. I found moves in the code that they never used and restored them. They no longer wait forever for you to drop your combat stance. Those moves give them more variety when they come at you.</p>
-            <p>The horrible stock cougar sound effect is gone. Thank God.</p>
-          </div>
-          <div class="feature-item" id="twin-victims">
-            <h3 data-reaction="twin-victims">Twin Victims</h3>
-            <p>The Twin Victims now stalk you from farther away. They point at you, then charge with a baby squeal that went unused in the original game. I think it fits them perfectly. I’ve updated some of their other sounds and mechanics, too. I hope that makes fighting them more engaging.</p>
-          </div>
-          <div class="feature-item" id="ghosts">
-            <h3 data-reaction="ghosts">Ghosts</h3>
-            <p>Ghosts have had a major overhaul. When Henry shines his flashlight on them, they fade in and out of reality. Knock one down and it can crawl and slither across the floor, get back up, and grab Henry. I want them to not only feel like ghosts, but look like them too.</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="feature-chapter" id="bosses" aria-labelledby="bosses-heading">
-        <h2 id="bosses-heading">Bosses</h2>
-        <section class="boss-group" id="mini-bosses" aria-labelledby="mini-bosses-heading">
-          <h3 id="mini-bosses-heading">Mini-bosses</h3>
-          <div class="feature-entries">
-            <section class="feature-item" id="cynthia-velasquez">
-              <h4 data-reaction="cynthia-velasquez">Cynthia Velasquez</h4>
-              <p>Cynthia never got to do that special favor for you. During your return on the Subway, Cynthia has a fight of her own. She has all-new mechanics, special moves, and scary jump scares. Be careful of the slither...</p>
-              <figure class="shot">
-                <a class="enlarge" href="assets/cynthia-encounter.gif" title="Open larger GIF"><img src="assets/cynthia-encounter.gif" width="426" height="240" loading="lazy" alt="Gameplay preview of the Cynthia Velasquez mini-boss encounter."></a>
-              </figure>
-            </section>
-            <div class="feature-item" id="jasper">
-              <h4 data-reaction="jasper">Jasper Gein (ghost form)</h4>
-              <p>Jasper finally met the Red Devil at Wish House, where he burned to death. I believe Team Silent had a vision for a ghost mini-boss at the end of every level, with each of these ghosts getting a fight of their own.</p>
-              <p>Now Jasper has a fight of his own in the courtyard outside Wish House. He has new phases, abilities, and sound effects. I want each of Walter’s victims to fight in a way that feels like them, and Jasper is where I started.</p>
-              <figure class="shot">
-                <a class="enlarge" href="assets/wish-house-woods-jasper.webp"><img src="assets/wish-house-woods-jasper.webp" width="1800" height="899" loading="lazy" alt="Henry faces pillars of flame rising from red sigils on the floor at Wish House."></a>
-              </figure>
-              <p class="feature-source"><a href="/#wish-house-woods">Watch the Wish House Reveal</a></p>
-              <figure class="feature-quote">
-                <blockquote cite="https://www.silenthillmemories.net/sh4/post_mortem_en.htm"><p>“…we weren’t able to budget the time for our programming staff to make even one mid-level boss.”</p></blockquote>
-                <figcaption>Akihiro Imamura and Akira Yamaoka · <a href="https://www.silenthillmemories.net/sh4/post_mortem_en.htm#:~:text=ABSENCE%20OF%20MID-LEVEL%20BOSSES" target="_blank" rel="noopener">2005 postmortem</a></figcaption>
-              </figure>
-            </div>
-            <div class="upcoming-fights" id="upcoming-mini-bosses">
-              <p>Read the latest fight updates for <a href="#richard-braintree">Richard Braintree in the Building World</a> and <a href="#andrew-desalvo">Andrew DeSalvo in the Water Prison</a>.</p>
-              <div class="discord-callout">
-                <p>Have any cool ideas for these boss fights? I’d love to hear them on Discord.</p>
-                <a href="https://discord.gg/ubzuQQMsM7" target="_blank" rel="noopener"><img src="assets/discord.svg" alt="" width="22" height="22">Join Discord<span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </div>
-        </section>
-        <section class="boss-group" id="main-bosses" aria-labelledby="main-bosses-heading">
-          <h3 id="main-bosses-heading">Main bosses</h3>
-          <div class="feature-entries">
-            <div class="feature-item">
-              <h4>The One Truth</h4>
-              <p class="feature-source"><a href="#one-truth">Read the One Truth update</a></p>
-              <figure class="feature-quote">
-                <blockquote cite="https://www.silenthillmemories.net/sh4/post_mortem_en.htm"><p>“a sense of achievement and exhilaration”</p></blockquote>
-                <figcaption>Imamura and Yamaoka on what beating a mid-level boss gives players · <a href="https://www.silenthillmemories.net/sh4/post_mortem_en.htm#:~:text=ABSENCE%20OF%20MID-LEVEL%20BOSSES" target="_blank" rel="noopener">2005 postmortem</a></figcaption>
-              </figure>
-              <figure class="shot">
-                <a class="enlarge" href="assets/features/one-truth-encounter.webp" title="Open larger image"><img src="assets/features/one-truth-encounter.webp" alt="Henry faces a Wall Man beneath the chandeliers." loading="lazy" decoding="async" width="2560" height="1440"></a>
-              </figure>
-            </div>
-            <div class="feature-item" id="final-boss">
-              <h4 data-reaction="walter">The final fight with Walter Sullivan</h4>
-              <p>There’s so much more going on behind the scenes during Walter’s final fight than the game tells you. The Crimson Tome tells Henry how to stop Walter from completing the 21 Sacraments, but in the middle of that fight it’s hard to tell what’s happening or why. With the new mechanics, I wanted you to feel the part each spirit plays as you follow the Tome and try to stop the ritual.</p>
-              <p>I’ve ironed out Walter’s moves and given him some new ones, too. He can break into a headlong charge or open fire across the arena. I wanted enough variety that taking him down would take more than keeping him in a stunlock. I really hope you enjoy the atmosphere and the attention to detail that went into bringing the story behind this fight to life.</p>
-              <p class="feature-source"><a href="https://www.silenthillmemories.net/sh4/memos_en.htm#crimson_tome" target="_blank" rel="noopener">Read the Crimson Tome from the game.</a></p>
-              <div class="arena-gallery"><figure class="shot"><a class="enlarge" href="assets/walter-confrontation.webp" title="Open larger image"><img src="assets/walter-confrontation.webp" loading="lazy" alt="Walter and Henry face each other across the ritual pool." width="2560" height="1384"></a></figure><figure class="shot"><a class="enlarge" href="assets/ritual-chamber.webp" title="Open larger image"><img src="assets/ritual-chamber.webp" loading="lazy" alt="A suspended figure hangs above the final arena." width="2560" height="1384"></a></figure><figure class="shot"><a class="enlarge" href="assets/ritual-pool.webp" title="Open larger image"><img src="assets/ritual-pool.webp" loading="lazy" alt="Henry stands beside the spiked rings at the edge of the pool." width="2560" height="1384"></a></figure></div>
-            </div>
-          </div>
-        </section>
-      </section>
-
-      <section class="feature-chapter" id="worlds" aria-labelledby="worlds-heading">
-        <h2 id="worlds-heading">Worlds and Environments</h2>
-        <p class="chapter-intro">Silent Hill 4 had a lot of tools and environmental effects that went unused. The Water Prison barely used fog, the water effects were barely there, and the Forest paths never got rain. I wanted to bring those effects to life with Team Silent’s vision in mind. I still think this could have been the best-looking Silent Hill game, maybe even the scariest, if the team had more time to decorate and flesh out these environments.</p>
-        <div class="feature-entries world-pair">
-          <div class="feature-item" id="forest-world">
-            <h3 data-reaction="forest">The Forest World</h3>
-            <figure class="shot">
-              <a class="enlarge" href="assets/forest-fire.webp" title="Open larger image"><img src="assets/forest-fire.webp" alt="Henry follows a trail through the burning Forest." loading="lazy" decoding="async" width="1600" height="865"></a>
-            </figure>
-            <p>I rebuilt the Forest with longer walking paths. Henry can walk straight from one stretch of woods into the next without a door or gate breaking up the trail. On the first visit, rain falls through the trees and a thick fog covers the woods. I want it to feel like one long walk through a dense, dark forest.</p>
-            <p>On the second visit, things change. Jasper has burned down Wish House and set the forest around it on fire. I hope you enjoy exploring this new environment I created to give the second visit more atmosphere.</p>
-          </div>
-          <div class="feature-item" id="building-world">
-            <h3 data-reaction="building-world">The Building World</h3>
-            <figure class="shot">
-              <a class="enlarge" href="assets/building-world-snow.webp" title="Open larger image"><img src="assets/building-world-snow.webp" alt="Henry stands in a snow-covered alley as flakes drift past him and a creature lurks to his left." width="2478" height="1050" loading="lazy" decoding="async"></a>
-            </figure>
-            <p>Explore the new Building World. The place is freezing and covered in snow. The wind is heavy, and newspapers are flying by.</p>
-            <p>On the second visit, ashes and smoke will fill the alleyways. I hope you love the addition of the snow and ash from previous installments and the movie!</p>
-          </div>
-          <div class="feature-item" id="subway-second-visit">
-            <h3 data-reaction="subway">Subway on the second visit</h3>
-            <figure class="shot">
-            <a class="enlarge" href="assets/subway-hell.webp" title="Open larger image"><img src="assets/subway-hell.webp" alt="Henry faces a creature in the red haze of the Subway on his second visit." width="2560" height="1384" loading="lazy" decoding="async"></a>
-          </figure>
-            <p>In the original game, Henry went back through the same Subway with barely any changes. Now he returns to a hellish version of the Subway, with a different atmosphere and that classic Silent Hill look.</p>
-          </div>
-          <div class="feature-item" id="hellish-water-prison">
-            <h3 data-reaction="water-prison">Hellish Water Prison</h3>
-            <figure class="shot"><a class="enlarge" href="assets/hell-water-prison.webp" title="Open larger image"><img src="assets/hell-water-prison.webp" alt="Henry stands on the tower walkway above the blood-red lake." loading="lazy" decoding="async" width="1600" height="865"></a></figure>
-            <p>When Henry returns to the Water Prison, the lake is red with blood and the water has risen up the sides of the tower. Lightning flashes over the lake and thunder rolls in the distance. Inside, the walls are covered in blood and rust. I wanted to bring new life to that second visit.</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="feature-chapter" id="story" aria-labelledby="story-heading">
-        <h2 id="story-heading">Story</h2>
-        <div class="feature-entries">
-          <div class="feature-item" id="joseph">
-            <h3 data-reaction="joseph">Joseph’s opening</h3>
-            <p>Fans have wondered for years if you’re playing as Joseph Schreiber in the original opening. I believe you are. It’s the way he reacts to the walls and the notes, and how confused he sounds in his own apartment. Joseph lived in Room 302 before Henry, and I wanted to show a little more of his life before he was locked in for good.</p>
-            <p>In the new intro, you look around Joseph’s apartment and step into the hallway to get ink for his typewriter. Then you sit down and write notes for whoever comes after you, hoping they’ll understand what’s happening in this apartment and believe what you’ve found out about Silent Hill.</p>
-            <p>That’s my personal take on how those red notes ended up scattered throughout the Apartment World. Joseph is one of the coolest characters in the game, and for someone who left Henry so much to go off of, he doesn’t get nearly enough love.</p>
-          </div>
-          <figure class="shot">
-            <a class="enlarge" href="assets/joseph-apartment-hallway.webp" title="Open larger image"><img src="assets/joseph-apartment-hallway.webp" alt="Dark handprints line the apartment hallway beneath a row of ceiling lights." width="2470" height="1227" loading="lazy" decoding="async"></a>
-          </figure>
-        </div>
-        <div class="feature-entries" id="tomb-inscriptions">
-          <div class="feature-item">
-            <h3 data-reaction="tomb-inscriptions">Tomb inscriptions</h3>
-            <p>When Henry climbs into the hole beneath where Walter’s body once hung, he finds himself curled up in the fetal position, surrounded by tombs and figures. The game never really explains who they are. I think they represent Walter’s previous victims. When I counted them, the numbers lined up.</p>
-            <p>I’ve expanded this area so you can stop and read the inscriptions. Each one tells you something about a victim whose story the game barely touched on. I wanted you to learn more about those people, about Walter himself, and how the ritual led everyone to these final moments.</p>
-          </div>
-          <figure class="shot">
-            <a class="enlarge" href="assets/tomb-chamber.webp" title="Open larger image"><img src="assets/tomb-chamber.webp" alt="Henry faces two illuminated tombs flanking a dark passage." loading="lazy" decoding="async" width="2560" height="1384"></a>
-          </figure>
-        </div>
-      </section>
-
-      <section class="feature-chapter" id="henry" aria-labelledby="henry-heading">
-        <h2 id="henry-heading">Henry</h2>
-        <div class="feature-entries">
-          <div class="feature-item">
-            <h3 data-reaction="possession">Signs of possession</h3>
-            <p>As Henry loses health, you can see the possession taking hold of his body. The more damage he takes, the more possessed he looks. That’s your cue to heal up. It’s also how I picture Walter’s world corrupting him. If Henry dies in Walter’s world, the possession takes him and he dies in the real world, too.</p>
-          </div>
-          <div class="feature-item">
-            <h3 data-reaction="movement">New movement and weapon animations</h3>
-            <p>Henry has new animations for walking and turning, including the way he carries his weapons when he walks or runs. You’ll see them when he strafes, makes a quick turn, or swings his weapon while moving in combat.</p>
-            <figure class="shot"><a class="enlarge" href="assets/henry-holding-pipe.webp" title="Open larger image"><img src="assets/henry-holding-pipe.webp" alt="Henry holds the steel pipe with his flashlight on." loading="lazy" decoding="async" width="1600" height="865"></a></figure>
-          </div>
-        </div>
-      </section>
-
-      <section class="feature-chapter" id="menus-and-hud" aria-labelledby="menus-and-hud-heading">
-        <h2 id="menus-and-hud-heading">Menus and HUD</h2>
-        <div class="feature-lead">
-          <div class="feature-item">
-            <h3 data-reaction="main-menu">Overhauled main menu</h3>
-            <p>The main menu now has a fully 3D-rendered view that changes with the world you last visited. Keep an eye out for the little details. I carefully crafted each scene the way I pictured it because I wanted even the menus to feel alive.</p>
-          </div>
-          <figure class="shot">
-            <a class="enlarge" href="assets/menu-backdrop.webp" title="Open larger image"><img src="assets/menu-backdrop.webp" alt="A sofa and a record sleeve on a low table in Room 302, with the chained door beyond." loading="lazy" decoding="async" width="632" height="352"></a>
-            
-          </figure>
-          <div class="feature-item" id="new-settings">
-            <h3 data-reaction="settings">New settings</h3>
-            <p>I want you, the player, to choose how you experience Silent Hill 4: The Room – Sacrament Edition. That’s why I’ve made so many of the settings customizable.</p>
-            <div class="discord-callout">
-              <p>Is there a setting you’d like to change while you play? Let me know on Discord.</p>
-              <a href="https://discord.gg/ubzuQQMsM7" target="_blank" rel="noopener"><img src="assets/discord.svg" alt="" width="22" height="22">Join Discord<span aria-hidden="true">→</span></a>
-            </div>
-          </div>
-        </div>
-        <div class="feature-entries">
-          <div class="feature-item" id="letterboxing">
-            <h3 data-reaction="letterboxing">Optional letterboxing</h3>
-            <p>I wanted to add letterboxing to make the game feel more immersive, like watching a movie. The black bars are on by default. You can turn them off if you prefer the full screen.</p>
-            <figure class="feature-quote">
-              <p>Team Silent tried putting the gauges and item icons in the black bars so the play area stayed clear. The producers dropped the bars because moving Henry around felt “cramped.”</p>
-              <figcaption>Imamura and Yamaoka on the original HUD · <a href="https://www.silenthillmemories.net/sh4/post_mortem_en.htm#:~:text=PLACEMENT%20OF%20GAUGES%20AND%20ICONS" target="_blank" rel="noopener">2005 postmortem</a></figcaption>
-            </figure>
-          </div>
-          <div class="lead-copy">
-            <div class="feature-item">
-              <h3 data-reaction="low-health">Low-health film effects</h3>
-              <p>When Henry takes damage, the screen starts to flicker. The lower his health gets, the stronger the film grain becomes. It’s another way to tell how badly he’s hurt.</p>
-            </div>
-            <div class="feature-item">
-              <h3 data-reaction="hd-inventory">HD inventory pictures</h3>
-              <p>Item pictures appear at higher resolution in the inventory.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="feature-chapter" id="restored-content" aria-labelledby="restored-content-heading">
-        <h2 id="restored-content-heading">Restored and Unused Content</h2>
-        <div class="feature-entries">
-          <div class="feature-item">
-            <h3 data-reaction="restored-mechanics">Restored mechanics</h3>
-            <p>Sacrament Edition builds on work left in the original game. A big one for me was the enemy AI. I restored unused moves and animations, then changed how each enemy uses them to give the fights a better flow and bring out what makes that enemy different.</p>
-          </div>
-          <div class="lead-copy">
-            <div class="feature-item">
-              <h3 data-reaction="unused-animations">Unused animations</h3>
-              <p>Animations left in the original game files now play in Sacrament Edition.</p>
-            </div>
-            <div class="feature-item">
-              <h3 data-reaction="unreleased-audio">Unreleased audio</h3>
-              <p>You can hear sound effects, ambience and music recorded for Silent Hill 4 that went unused in the original release.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="feature-chapter" id="quality-of-life" aria-labelledby="quality-of-life-heading">
-        <h2 id="quality-of-life-heading">Quality of Life</h2>
-        <div class="feature-entries">
-          <div class="feature-item" id="ghost-knockdowns">
-            <h3 data-reaction="downed-ghosts">Ghosts stay down longer</h3>
-            <p>Ordinary ghosts are easier to knock down and can stay down for up to 90 seconds. That gives you time to search a room before the ghost gets back on Henry’s trail.</p>
-            <figure class="feature-quote">
-              <p>Team Silent felt the ghosts got in the way of exploring. In the original game they got back up in 3–10 seconds. The producers suggested 15–60 seconds depending on difficulty to give players some “respite.”</p>
-              <figcaption>Imamura and Yamaoka on ghost knockdowns · <a href="https://www.silenthillmemories.net/sh4/post_mortem_en.htm#:~:text=GHOSTS%20WERE%20TOO%20OBTRUSIVE" target="_blank" rel="noopener">2005 postmortem</a></figcaption>
-            </figure>
-          </div>
-          <div class="lead-copy">
-            <div class="feature-item">
-              <h3 data-reaction="confirmations">Automatic confirmations</h3>
-              <p>Another frustrating part of the original game was every prompt defaulting to No. Now they all default to Yes, so you can button mash your way through the prompts and still get where you need to go.</p>
-            </div>
-            <div class="feature-item">
-              <h3 data-reaction="enemy-behavior">Annoying enemies, not so much</h3>
-              <p>I’ve drastically cut down the number of flyers and slugs. Pretty much all of them… I’ve also removed some of the Wall Men, especially during that godforsaken escalator sequence. Horrible.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="feature-chapter" id="upcoming" aria-labelledby="upcoming-heading">
-        <h2 id="upcoming-heading">Upcoming</h2>
-        <ul class="upcoming-list">
-          <li><strong>New weapons</strong> · The Uzi and the rifle.</li>
-          <li><strong>Special weapon abilities</strong> · Each upgraded weapon gets its own ability.</li>
-          <li id="weapon-synergies"><strong>Weapon synergies</strong> · I want to experiment with upgraded weapons that work well together. For example, bug spray might freeze an enemy long enough for an upgraded axe to one-shot it. I want you to be able to pick which weapons you upgrade and use them together to get more out of combat in Silent Hill 4: The Room.
-            <div class="discord-callout">
-              <p>Got suggestions?</p>
-              <a href="https://discord.gg/ubzuQQMsM7" target="_blank" rel="noopener"><img src="assets/discord.svg" alt="" width="22" height="22">Join Discord<span aria-hidden="true">→</span></a>
-            </div>
-          </li>
-        </ul>
-      </section>
-    </div>
-  </div>
+<body id="top" class="frost features-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+<a aria-label="Sacrament Edition home" class="brand" href="/"><span>SH4<b>SE</b></span></a>
+<nav aria-label="Main navigation" id="nav">
+<a href="/">Home</a>
+<a aria-current="page" href="/features">Features</a>
+<a href="/#trailers">Trailers</a>
+<a href="/about">About</a>
+</nav>
+<div class="social-links">
+<a aria-label="Join Discord" href="https://discord.gg/ubzuQQMsM7" rel="noopener" target="_blank" title="Join Discord">
+<img alt="" height="22" src="assets/discord.svg" width="22"/>
+</a>
+<a aria-label="Watch on YouTube" href="https://youtu.be/eQoLDne4vE8" rel="noopener" target="_blank" title="Watch on YouTube">
+<svg aria-hidden="true" height="22" viewBox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#d9dade" height="16" rx="4" width="22" x="1" y="4"></rect>
+<path d="M10 8.5v7l6-3.5z" fill="#101113"></path>
+</svg>
+</a>
+</div>
+<a class="download" href="/download">
+<svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-width="1.65" viewBox="0 0 24 24" width="20">
+<path d="M12 2v13m-5-5 5 5 5-5M4 15v6h16v-6"></path>
+</svg>Download</a>
+<button aria-controls="nav" aria-expanded="false" aria-label="Menu" class="toggle">
+<svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-width="1.65" viewBox="0 0 24 24" width="20">
+<path d="M1 6h22M1 12h22M1 18h22"></path>
+</svg>
+</button>
+</header>
+<main id="main">
+<div class="banner">
+<div aria-hidden="true" class="banner-photo"><img alt="" fetchpriority="high" height="1080" src="assets/door-source.webp" width="1920"/></div>
+<div class="feature-intro">
+<h1>New features</h1>
+<p>Some of the work Team Silent left behind is still in the game files. You can find traces of it deep in the code, along with unused animations, sounds, and music in the archives. Sacrament Edition puts that material back into the game and gives Henry new mechanics, encounters, and ways to play throughout his journey in Silent Hill 4: The Room.</p>
+</div></div>
+<div class="feature-layout">
+<aside><nav aria-label="Feature sections" class="chapter-nav">
+<div class="chapter-tools">
+<p class="menu-heading">On this page</p>
+<button aria-controls="chapter-links" aria-expanded="false" class="chapter-toggle" type="button">
+<svg aria-hidden="true" height="18" stroke="currentColor" stroke-width="1.5" viewBox="0 0 18 18" width="18"><path d="M1 4h16M1 9h12M1 14h16"></path></svg>
+<span>On this page</span>
+</button>
+<a aria-label="Back to top" class="chapter-top" href="#top" title="Back to top">
+<svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-width="1.5" viewBox="0 0 18 18" width="18"><path d="M3 9l6-6 6 6M9 3v13"></path></svg>
+</a>
+</div>
+<div class="chapter-links" id="chapter-links">
+<a data-number="01" href="#classic">Classic Silent Hill, Restored</a>
+<a data-number="02" href="#worlds">Worlds and Environments</a>
+<a data-number="03" href="#henry">Henry</a>
+<a data-number="04" href="#eileen">Eileen</a>
+<a data-number="05" href="#story">Story</a>
+<a data-number="06" href="#combat">Combat</a>
+<a data-number="07" href="#enemies">Enemies</a>
+<a data-number="08" href="#bosses">Bosses</a>
+<a data-number="09" href="#quality-of-life">Quality of Life</a>
+</div>
+</nav></aside>
+<div class="chapters">
+<section class="feature-chapter" id="classic" aria-labelledby="classic-heading">
+<h2 id="classic-heading" data-number="01">Classic Silent Hill, Restored</h2>
+<article class="feature-item illustrated" id="flashlight">
+<div class="prose">
+<h3 data-reaction="flashlight">Flashlight addition</h3>
+<p>I always imagined Silent Hill 4 would be one of the scariest games to play with a flashlight. I was sad to see it never got one. That was the starting point for my project. I wanted to add the flashlight and lighting the way I think Team Silent envisioned it.</p>
+</div>
+<div class="visual">
+<figure class="shot">
+<a class="enlarge" href="assets/flashlight-subway.webp" title="Open larger image"><img alt="Henry lights the passage beneath the South Ashfield sign with his flashlight." decoding="async" height="1080" src="assets/flashlight-subway.webp" width="2282"/></a>
+</figure>
+</div>
+</article>
+<article class="feature-item" id="radio">
+<div class="prose">
+<h3 data-reaction="radio">Radio</h3>
+<figure class="quotation"><blockquote>“Radio… What’s going on with that radio?”</blockquote><figcaption>— Harry goddamn Mason</figcaption></figure>
+<p>Silent Hill 4 never had a portable radio for some reason. I’m not sure if that was intentional or if they didn’t have time to put it in the game, but I still believe Team Silent wanted to include the radio in Silent Hill 4: The Room.</p>
+</div>
+</article>
+<div class="pair">
+<article class="feature-item" id="sh3-camera">
+<div class="prose">
+<h3 data-reaction="sh3-camera">Silent Hill 3 camera</h3>
+<p>Sacrament Edition uses the camera mechanics from Silent Hill 3. I studied, tested and recreated them to fit Silent Hill 4’s camera system, or lack thereof. I placed the new camera in every room in the game and matched it to fit each environment.</p>
+</div>
+</article>
+<article class="feature-item" id="cutscene-cameras">
+<div class="prose">
+<h3 data-reaction="cutscene-cameras" id="cutscene-cameras-heading">New cutscene camera angles</h3>
+<p>I reworked the camera angles in every in-game cutscene. I wanted the shots to catch your eye and pull you further into each scene. Even if you know The Room by heart, you’ll see familiar moments from angles you’ve never seen in the original game.</p>
+</div>
+</article>
+</div>
+<article class="feature-item" id="tank-controls">
+<div class="prose">
+<h3 data-reaction="tank-controls">Classic tank controls</h3>
+<p>Henry’s movement in the original felt unfinished and rushed. Using Heather’s movement and tank controls brings back that original Silent Hill vibe. I tuned the controls to fit Henry’s own animations.</p>
+</div>
+</article>
+<section class="feature-group" id="menus-and-hud" aria-labelledby="menus-and-hud-heading">
+<h3 id="menus-and-hud-heading">Menus and HUD</h3>
+<article class="feature-item illustrated reverse" id="main-menu">
+<div class="prose">
+<h4 data-reaction="main-menu">Overhauled main menu</h4>
+<p>The main menu now has a fully 3D-rendered view that changes with the world you last visited. Keep an eye out for the little details. I carefully crafted each scene the way I pictured it because I wanted even the menus to feel alive.</p>
+</div>
+<div class="visual">
+<figure class="shot">
+<a class="enlarge" href="assets/menu-backdrop.webp" title="Open larger image"><img alt="A sofa and a record sleeve on a low table in Room 302, with the chained door beyond." decoding="async" height="352" loading="lazy" src="assets/menu-backdrop.webp" width="632"/></a>
+</figure>
+</div>
+</article>
+<article class="feature-item" id="new-settings">
+<div class="prose">
+<h4 data-reaction="settings">New settings</h4>
+<p>I want you, the player, to choose how you experience Silent Hill 4: The Room – Sacrament Edition. That’s why I’ve made so many of the settings customizable.</p>
+<p>Is there a setting you’d like to change while you play? Let me know on Discord.</p>
+<p><a href="https://discord.gg/ubzuQQMsM7" target="_blank" rel="noopener">Join Discord</a></p>
+</div>
+</article>
+<article class="feature-item" id="letterboxing">
+<div class="prose">
+<h4 data-reaction="letterboxing">Optional letterboxing</h4>
+<p>I wanted to add letterboxing to make the game feel more immersive, like watching a movie. The black bars are on by default. You can turn them off if you prefer the full screen.</p>
+<figure class="quotation"><blockquote>Team Silent tried putting the gauges and item icons in the black bars so the play area stayed clear. The producers dropped the bars because moving Henry around felt “cramped.”</blockquote><figcaption>Imamura and Yamaoka on the original HUD · <a href="https://www.silenthillmemories.net/sh4/post_mortem_en.htm#:~:text=PLACEMENT%20OF%20GAUGES%20AND%20ICONS" target="_blank" rel="noopener">2005 postmortem</a></figcaption></figure>
+</div>
+</article>
+<div class="pair">
+<article class="feature-item" id="low-health">
+<div class="prose">
+<h4 data-reaction="low-health">Low-health film effects</h4>
+<p>When Henry takes damage, the screen starts to flicker. The lower his health gets, the stronger the film grain becomes. It’s another way to tell how badly he’s hurt.</p>
+</div>
+</article>
+<article class="feature-item" id="hd-inventory">
+<div class="prose">
+<h4 data-reaction="hd-inventory">HD inventory pictures</h4>
+<p>Item pictures appear at higher resolution in the inventory.</p>
+</div>
+</article>
+</div>
+</section>
+<section class="feature-group" id="restored-content" aria-labelledby="restored-content-heading">
+<h3 id="restored-content-heading">Restored and Unused Content</h3>
+<article class="feature-item" id="restored-mechanics">
+<div class="prose">
+<h4 data-reaction="restored-mechanics">Restored mechanics</h4>
+<p>Sacrament Edition builds on work left in the original game. A big one for me was the enemy AI. I restored unused moves and animations, then changed how each enemy uses them to give the fights a better flow and bring out what makes that enemy different.</p>
+</div>
+</article>
+<div class="pair">
+<article class="feature-item" id="unused-animations">
+<div class="prose">
+<h4 data-reaction="unused-animations">Unused animations</h4>
+<p>Animations left in the original game files now play in Sacrament Edition.</p>
+</div>
+</article>
+<article class="feature-item" id="unreleased-audio">
+<div class="prose">
+<h4 data-reaction="unreleased-audio">Unreleased audio</h4>
+<p>You can hear sound effects, ambience and music recorded for Silent Hill 4 that went unused in the original release.</p>
+</div>
+</article>
+</div>
+</section>
+</section>
+<section class="feature-chapter" id="worlds" aria-labelledby="worlds-heading">
+<h2 id="worlds-heading" data-number="02">Worlds and Environments</h2>
+<div class="lead"><p>Silent Hill 4 had a lot of tools and environmental effects that went unused. The Water Prison barely used fog, the water effects were barely there, and the Forest never got rain. I wanted to bring those effects to life with Team Silent’s vision in mind. I still think this could have been the best-looking Silent Hill game, maybe even the scariest, if the team had more time to decorate and flesh out these environments.</p></div>
+<article class="feature-item illustrated" id="subway-second-visit">
+<div class="prose">
+<h3 data-reaction="subway">Subway on the second visit</h3>
+<p>In the original game, Henry went back through the same Subway with barely any changes. Now he returns to a hellish version of the Subway, with a different atmosphere and that classic Silent Hill look.</p>
+</div>
+<div class="visual">
+<figure class="shot">
+<a class="enlarge" href="assets/subway-hell.webp" title="Open larger image"><img alt="Henry faces a creature in the red haze of the Subway on his second visit." decoding="async" height="1384" loading="lazy" src="assets/subway-hell.webp" width="2560"/></a>
+</figure>
+</div>
+</article>
+<article class="feature-item illustrated reverse" id="forest-world">
+<div class="prose">
+<h3 data-reaction="forest">The Forest World</h3>
+<p>On the first visit, rain falls through the trees and a thick fog covers the woods.</p>
+<p>On the second visit, things change. Jasper has burned down Wish House and set the forest around it on fire. I hope you enjoy exploring this new environment I created to give the second visit more atmosphere.</p>
+</div>
+<div class="visual">
+<figure class="shot">
+<a class="enlarge" href="assets/forest-fire.webp" title="Open larger image"><img alt="Henry follows a trail through the burning Forest." decoding="async" height="865" loading="lazy" src="assets/forest-fire.webp" width="1600"/></a>
+</figure>
+</div>
+</article>
+<article class="feature-item illustrated" id="hellish-water-prison">
+<div class="prose">
+<h3 data-reaction="water-prison">Hellish Water Prison</h3>
+<p>When Henry returns to the Water Prison, the lake is red with blood and the water has risen up the sides of the tower. Lightning flashes over the lake and thunder rolls in the distance. Inside, the walls are covered in blood and rust. I wanted to bring new life to that second visit.</p>
+</div>
+<div class="visual">
+<figure class="shot"><a class="enlarge" href="assets/hell-water-prison.webp" title="Open larger image"><img alt="Henry stands on the tower walkway above the blood-red lake." decoding="async" height="865" loading="lazy" src="assets/hell-water-prison.webp" width="1600"/></a></figure>
+</div>
+</article>
+<article class="feature-item illustrated reverse" id="building-world">
+<div class="prose">
+<h3 data-reaction="building-world">The Building World</h3>
+<p>Explore the new Building World. The place is freezing and covered in snow. The wind is heavy, and newspapers are flying by.</p>
+<p>On the second visit, ashes and smoke will fill the alleyways. I hope you love the addition of the snow and ash from previous installments and the movie!</p>
+</div>
+<div class="visual">
+<figure class="shot">
+<a class="enlarge" href="assets/building-world-snow.webp" title="Open larger image"><img alt="Henry stands in a snow-covered alley as flakes drift past him and a creature lurks to his left." decoding="async" height="1050" loading="lazy" src="assets/building-world-snow.webp" width="2478"/></a>
+</figure>
+</div>
+</article>
+</section>
+<section class="feature-chapter" id="henry" aria-labelledby="henry-heading">
+<h2 id="henry-heading" data-number="03">Henry</h2>
+<article class="feature-item" id="well-being">
+<div class="prose">
+<h3 data-reaction="well-being">Henry’s well-being</h3>
+<p>I added a new mechanic called <strong>Well-Being</strong> that can influence Henry’s ending. As you explore the worlds, Room 302 slowly gets dirtier and more corrupted. You might come back from a trip and notice stains on the counter or cabinets that weren’t there before. The state of the apartment reflects how Henry’s doing.</p>
+</div>
+</article>
+<article class="feature-item illustrated reverse" id="room-302-life">
+<div class="prose">
+<h4 data-reaction="room-302-life">Giving Room 302 more life</h4>
+<p>In the original game, I spent a lot of my time in Room 302 looking around and inspecting things. I wanted to give you more reasons to come back, check what’s changed, and actually do things around the apartment. I figured it was about time the washer and dryer had a purpose.</p>
+</div>
+<div class="visual">
+<figure class="shot">
+<a class="enlarge" href="assets/room-302-laundry-towels.webp" title="Open larger image"><img alt="Two towels hang above the washer and dryer in Room 302." decoding="async" height="1440" loading="lazy" src="assets/room-302-laundry-towels.webp" width="2560"/></a>
+</figure>
+</div>
+</article>
+<article class="feature-item" id="well-being-why">
+<div class="prose">
+<h4 data-reaction="well-being-why">Why I gave Henry well-being</h4>
+<p>I think Walter was counting on Henry to keep to himself and let things happen around him. I wanted to give Henry room to change over the course of the game, and I thought the kitchen in his apartment would be the best place to show it.</p>
+<p>Each time you come home, you can notice little changes around Room 302, from stains on the counter to what Henry says when you inspect things.</p>
+<p>Cleaning is optional. If you let things pile up, Henry starts to say less about the room. I wanted you to experience him slowly stop caring for the place and himself if you forget to keep things clean.</p>
+</div>
+</article>
+<article class="feature-item illustrated wide" id="room-302-care">
+<div class="prose">
+<h4 data-reaction="room-302-care">Taking care of Room 302</h4>
+<p>You’ll find towels in the laundry room that you can use to wipe down the kitchen. Once they’re dirty, toss them in the washer and go sit on the couch for a minute. When you hear the washer buzz, move the towels to the dryer. Once they’re dry, hang them up so they’re ready for next time. You can also toss dirty towels in the hamper and wash them later.</p>
+</div>
+<div class="visual">
+<div aria-label="Room 302 kitchen comparison" class="update-comparison" role="group">
+<figure class="shot">
+<a class="enlarge" href="assets/room-302-kitchen-clean.webp" title="Open larger image"><img alt="Room 302’s kitchen with clean cabinets and counters." decoding="async" height="1440" loading="lazy" src="assets/room-302-kitchen-clean.webp" width="2560"/></a>
+<figcaption class="comparison-label">Clean kitchen</figcaption>
+</figure>
+<figure class="shot">
+<details class="photo-spoiler">
+<summary>
+<span class="spoiler-control">
+<span aria-hidden="true" class="spoiler-eye"></span>
+<span class="spoiler-show">Show spoiler</span>
+<span class="spoiler-hide">Hide spoiler</span>
+</span>
+</summary>
+<a class="enlarge" href="assets/room-302-kitchen-stained.webp" title="Open larger image"><img alt="Stained kitchen, first sighting. Stains appear across the cabinets." decoding="async" height="1440" loading="lazy" src="assets/room-302-kitchen-stained.webp" width="2560"/></a>
+</details>
+<figcaption class="comparison-label">Stained kitchen — First sighting</figcaption>
+</figure>
+</div>
+</div>
+</article>
+<article class="feature-item illustrated" id="well-being-rest">
+<div class="prose">
+<h4 data-reaction="well-being-rest">Resting and healing</h4>
+<p>In the first half of the original game, Henry heals just by being in his apartment. It’s his safe space. I wanted to mix that up a little. In Sacrament Edition, he still heals while he’s there during the first half, but it happens much more slowly. He heals faster when he’s doing things around the apartment, like relaxing on the couch, sitting at his desk clipping newspaper articles, or lying on his bed thinking about life.</p>
+<p>If the apartment gets dirty, Henry heals more slowly even when he rests. How you take care of Henry and Room 302 can help shape the ending you get.</p>
+<details class="expand"><summary>Explain more about this mechanic</summary>
+<p>I’ve always liked the idea that Henry is the <strong>Receiver of Wisdom</strong> because he’s the kind of person who watches and listens. Joseph leaves him what he’s learned about Walter, and Henry pieces it together as he goes. I think Walter was counting on Henry to keep to himself and let things happen around him. To show Henry’s personal progress, I wanted to give him room to change over the course of the game, and I thought the kitchen in his apartment would be the best place to show it.</p>
+<p>Henry can take the time to look around his kitchen and notice things that change each time he returns home. A stain on the counter. A cabinet that looks a little worse than he remembers. Even what Henry says when you inspect things around the apartment can change from one visit to the next. The room is slowly slipping away from him, and you can sense a little of that in his own words.</p>
+<p>I wanted noticing those changes to be the beginning of Henry’s growth. He starts to see how much he’s been withdrawing into himself and what that means for the people around him, especially Eileen. As he learns to look after her, he starts to face some of his own anxiety and isolation and take better care of himself, too. Henry is still a quiet person. I wanted to show that he can be quiet and still reach out, let someone in, and begin to change.</p>
+<p>You can let Henry cave in, too. Cleaning the apartment is completely optional. If you let things pile up, you’ll notice that change in his dialogue over the course of the game. He starts to say less when you inspect things. The stuff he used to comment on barely gets a reaction out of him anymore. I wanted you to experience him slowly stop caring for the place and himself.</p>
+</details>
+</div>
+<div class="visual">
+<figure class="shot">
+<a class="enlarge" href="assets/henry-resting-sofa.webp" title="Open larger image"><img alt="Henry sits on the sofa in Room 302 to regain health." decoding="async" height="1440" loading="lazy" src="assets/henry-resting-sofa.webp" width="2560"/></a>
+</figure>
+</div>
+</article>
+<article class="feature-item" id="possession">
+<div class="prose">
+<h3 data-reaction="possession">Signs of possession</h3>
+<p>As Henry loses health, you can see the possession taking hold of his body. The more damage he takes, the more possessed he looks. That’s your cue to heal up. It’s also how I picture Walter’s world corrupting him. If Henry dies in Walter’s world, the possession takes him and he dies in the real world, too.</p>
+</div>
+</article>
+<article class="feature-item illustrated" id="movement">
+<div class="prose">
+<h3 data-reaction="movement">New movement and weapon animations</h3>
+<p>Henry has new animations for walking and turning, including the way he carries his weapons when he walks or runs. You’ll see them when he strafes, makes a quick turn, or swings his weapon while moving in combat.</p>
+</div>
+<div class="visual">
+<figure class="shot"><a class="enlarge" href="assets/henry-holding-pipe.webp" title="Open larger image"><img alt="Henry holds the steel pipe with his flashlight on." decoding="async" height="865" loading="lazy" src="assets/henry-holding-pipe.webp" width="1600"/></a></figure>
+</div>
+</article>
+</section>
+<section class="feature-chapter" id="eileen" aria-labelledby="eileen-heading">
+<span class="legacy-anchor" id="latest-update"></span><span class="legacy-anchor" id="latest-update-heading"></span>
+<h2 id="eileen-heading" data-number="04">Eileen</h2>
+<div class="pair">
+<article class="feature-item" id="eileen-escort">
+<div class="prose">
+<h3 data-reaction="eileen">Eileen escort mission</h3>
+<p>I heard your feedback. Eileen is a big part of <em>Silent Hill 4: The Room</em>, and I get why people wanted her to stay. So I went back and worked on the parts of the escort that frustrated me. I wanted you to be able to bring her along because you want her there, and have a way to send her back when things get rough.</p>
+</div>
+</article>
+<article class="feature-item" id="eileen-keeping-up">
+<div class="prose">
+<h4 data-reaction="eileen-keeping-up">Keeping up with Henry</h4>
+<p>Eileen moves faster now. When Henry tries to leave through a door, she books it over to him so you can get out together. I also made the area around the door where she counts as close enough a little bigger. It gives you some wiggle room when you’re trying to get out of there. I’ve updated her combat AI too, including how she attacks when she’s fighting alongside you.</p>
+</div>
+</article>
+</div>
+<article class="feature-item illustrated" id="eileen-portal">
+<div class="prose">
+<h4 data-reaction="eileen-portal">Sending her back</h4>
+<p>If you’re about to go somewhere you’d rather Eileen sit out, you can interact with her at a portal and send her back to her resting place. I added an animation for it, so you’ll see her go through the portal herself. This is my alternative to leaving Eileen all alone in a room while you go off and explore.</p>
+<p>The cutscene where Eileen says she can’t see the portal is still in the works. I want this to line up with what she says in the original game and stay lore-accurate, so stay tuned.</p>
+</div>
+<div class="visual">
+<figure class="shot">
+<a class="enlarge" href="assets/eileen-portal.webp" title="Open larger image"><img alt="Eileen climbs into the glowing red portal while Henry watches." decoding="async" height="1440" loading="lazy" src="assets/eileen-portal.webp" width="2560"/></a>
+</figure>
+</div>
+</article>
+<article class="feature-item illustrated reverse" id="eileen-check-in">
+<div class="prose">
+<h4 data-reaction="eileen-check-in">Checking on Eileen</h4>
+<p>Back in Room 302, you can look through the peephole to check on Eileen and see how far her possession has progressed. You can give her a Holy Candle while she’s resting, too. If you want her to come with you on your next visit, you can interact with her or call her from Henry’s phone.</p>
+</div>
+<div class="visual">
+<figure class="shot">
+<a class="enlarge" href="assets/eileen-resting-place.webp" title="Open larger image"><img alt="Eileen lies on her side on a bed in her resting place." decoding="async" height="1440" loading="lazy" src="assets/eileen-resting-place.webp" width="2560"/></a>
+</figure>
+</div>
+</article>
+<article class="feature-item" id="eileen-choice">
+<div class="prose">
+<h4 data-reaction="eileen-tradeoff">Do you bring her with you?</h4>
+<p>If you send Eileen back, she’s away from the enemies, but her possession can still get worse while she’s alone in her resting place. If you bring her with you, she can help fight, but taking hits can make her possession get worse faster. Maybe you want her with you most of the time and only send her back for one particularly nasty stretch (like the 10 Twin Victims... yikes).</p>
+<p>Either way, I wanted you to have a reason to go back to Room 302 and see how she’s doing.</p>
+</div>
+</article>
+</section>
+<section class="feature-chapter" id="story" aria-labelledby="story-heading">
+<h2 id="story-heading" data-number="05">Story</h2>
+<article class="feature-item illustrated wide" id="joseph">
+<div class="prose">
+<h3 data-reaction="joseph">Joseph’s opening</h3>
+<p>Fans have wondered for years if you’re playing as Joseph Schreiber in the original opening. I believe you are. It’s the way he reacts to the walls and the notes, and how confused he sounds in his own apartment. Joseph lived in Room 302 before Henry, and I wanted to show a little more of his life before he was locked in for good.</p>
+<p>In the new intro, you look around Joseph’s apartment and step into the hallway to get ink for his typewriter. Then you sit down and write notes for whoever comes after you, hoping they’ll understand what’s happening in this apartment and believe what you’ve found out about Silent Hill.</p>
+<p>That’s my personal take on how those red notes ended up scattered throughout the Apartment World. Joseph is one of the coolest characters in the game, and for someone who left Henry so much to go off of, he doesn’t get nearly enough love.</p>
+</div>
+<div class="visual">
+<figure class="shot">
+<a class="enlarge" href="assets/joseph-apartment-hallway.webp" title="Open larger image"><img alt="Dark handprints line the apartment hallway beneath a row of ceiling lights." decoding="async" height="1227" loading="lazy" src="assets/joseph-apartment-hallway.webp" width="2470"/></a>
+</figure>
+</div>
+</article>
+<article class="feature-item illustrated" id="tomb-inscriptions">
+<div class="prose">
+<h3 data-reaction="tomb-inscriptions">Tomb inscriptions</h3>
+<p>When Henry climbs into the hole beneath where Walter’s body once hung, he finds himself curled up in the fetal position, surrounded by tombs and figures. The game never really explains who they are. I think they represent Walter’s previous victims. When I counted them, the numbers lined up.</p>
+<p>I’ve expanded this area so you can stop and read the inscriptions. Each one tells you something about a victim whose story the game barely touched on. I wanted you to learn more about those people, about Walter himself, and how the ritual led everyone to these final moments.</p>
+</div>
+<div class="visual">
+<figure class="shot">
+<a class="enlarge" href="assets/tomb-chamber.webp" title="Open larger image"><img alt="Henry faces two illuminated tombs flanking a dark passage." decoding="async" height="1384" loading="lazy" src="assets/tomb-chamber.webp" width="2560"/></a>
+</figure>
+</div>
+</article>
+</section>
+<section class="feature-chapter" id="combat" aria-labelledby="combat-heading">
+<h2 id="combat-heading" data-number="06">Combat</h2>
+<article class="feature-item" id="attacking-on-the-move">
+<div class="prose">
+<h3 data-reaction="attacking-on-the-move">Attacking on the move</h3>
+<p>It seemed like Silent Hill 4 was leaning more into melee combat. Some of those mechanics never felt fully fleshed out, and I don’t think we got to experience them the way Team Silent wanted us to. I think the mechanics behind the melee weapons are pretty cool and fun to play with, but the clunkiness and time constraints got in the way.</p>
+<p>Now Henry can lock on to enemies and swing his weapons while moving.</p>
+</div>
+</article>
+<article class="feature-item illustrated" id="weapon-upgrades">
+<div class="prose">
+<h3 data-reaction="weapon-upgrades">Weapon upgrades</h3>
+<p>Look for Crimson Stones as you explore. Combine one with the Steel Pipe or any other melee weapon in your inventory. Normal weapons no longer have a charge attack. You need to upgrade them to get it back. Once you do, Henry gets a special animation and new sounds while he charges that weapon. Eventually, each upgraded weapon will have its own effect.</p>
+<details class="expand"><summary>Spoiler: Rusty Axe upgrade ability</summary>
+<p>The Rusty Axe unlocks a fully charged swing that can one-shot any normal enemy in the game. It’s a long wind-up, though, and a hit will interrupt Henry before he can finish the swing. Time it just right and you get that satisfying insta-kill.</p>
+</details>
+<figure class="quotation"><blockquote>Charged attacks go back to the original game. Team Silent wanted Henry to rely on pipes and clubs for most fights.</blockquote><figcaption>Imamura and Yamaoka on melee weapons · <a href="https://www.silenthillmemories.net/sh4/post_mortem_en.htm#:~:text=TOO%20MUCH%20DEPENDENCE%20ON%20MELEE%20WEAPONS" target="_blank" rel="noopener">2005 postmortem</a></figcaption></figure>
+</div>
+<div class="visual">
+<figure class="shot">
+<a class="enlarge" href="assets/charged-steel-pipe.webp" title="Open larger image"><img alt="Red sparks glow around Henry's upgraded steel pipe as he charges it in front of a Sniffer Dog." decoding="async" height="1384" loading="lazy" src="assets/charged-steel-pipe.webp" width="2560"/></a>
+</figure>
+</div>
+</article>
+<article class="feature-item" id="shotgun">
+<div class="prose">
+<h3 data-reaction="shotgun">Added shotgun</h3>
+<p>You can find the shotgun throughout the game, with shotgun shells scattered around the map. The gun models in that apartment room were the exact same ones from Silent Hill 3. They just never got used as weapons. Maybe you should revisit that room and take a closer look.</p>
+</div>
+</article>
+<article class="feature-item illustrated reverse" id="finishing-blows">
+<div class="prose">
+<h3 data-reaction="finishing-blows">Finishing blows</h3>
+<p>I wanted you to feel the impact when Henry lands the final hit on the last enemy in a fight, especially after you’ve upgraded your weapon. That ties in with <a href="https://www.silenthillmemories.net/sh4/post_mortem_en.htm#:~:text=TOO%20MUCH%20DEPENDENCE%20ON%20MELEE%20WEAPONS" target="_blank" rel="noopener">Team Silent’s focus on melee combat</a>. When Henry lands the final blow, you get some neat impact frames. They give it a nice punch, make the end of each fight feel satisfying, and give Henry a little bit of that anime vibe, which, he totally has…</p>
+</div>
+<div class="visual">
+<figure class="shot"><a class="enlarge" href="assets/impact-frame.webp" title="Open larger image"><img alt="An impact frame catches Henry landing the final blow." decoding="async" height="865" loading="lazy" src="assets/impact-frame.webp" width="1600"/></a></figure>
+</div>
+</article>
+</section>
+<section class="feature-chapter" id="enemies" aria-labelledby="enemies-heading">
+<h2 id="enemies-heading" data-number="07">Enemies</h2>
+<div class="pair">
+<article class="feature-item" id="sniffer-dogs">
+<div class="prose">
+<h3 data-reaction="sniffer-dogs">Sniffer Dogs</h3>
+<p>I completely overhauled the Sniffer Dogs’ AI. I found moves in the code that they never used and restored them. They no longer wait forever for you to drop your combat stance. Those moves give them more variety when they come at you.</p>
+<p>The horrible stock cougar sound effect is gone. Thank God.</p>
+</div>
+</article>
+<article class="feature-item" id="twin-victims">
+<div class="prose">
+<h3 data-reaction="twin-victims">Twin Victims</h3>
+<p>The Twin Victims now stalk you from farther away. They point at you, then charge with a baby squeal that went unused in the original game. I think it fits them perfectly. I’ve updated some of their other sounds and mechanics, too. I hope that makes fighting them more engaging.</p>
+</div>
+</article>
+</div>
+<article class="feature-item" id="ghosts">
+<div class="prose">
+<h3 data-reaction="ghosts">Ghosts</h3>
+<p>Ghosts have had a major overhaul. When Henry shines his flashlight on them, they fade in and out of reality. Knock one down and it can crawl and slither across the floor, get back up, and grab Henry. I want them to not only feel like ghosts, but look like them too.</p>
+</div>
+</article>
+<article class="feature-item" id="ghost-knockdowns">
+<div class="prose">
+<h4 data-reaction="downed-ghosts">Ghosts stay down longer</h4>
+<p>Ordinary ghosts are easier to knock down and can stay down for up to 90 seconds. That gives you time to search a room before the ghost gets back on Henry’s trail.</p>
+<figure class="quotation"><blockquote>Team Silent felt the ghosts got in the way of exploring. In the original game they got back up in 3–10 seconds. The producers suggested 15–60 seconds depending on difficulty to give players some “respite.”</blockquote><figcaption>Imamura and Yamaoka on ghost knockdowns · <a href="https://www.silenthillmemories.net/sh4/post_mortem_en.htm#:~:text=GHOSTS%20WERE%20TOO%20OBTRUSIVE" target="_blank" rel="noopener">2005 postmortem</a></figcaption></figure>
+</div>
+</article>
+<article class="feature-item" id="enemy-behavior">
+<div class="prose">
+<h3 data-reaction="enemy-behavior">Annoying enemies, not so much</h3>
+<p>I’ve drastically cut down the number of flyers and slugs. Pretty much all of them… I’ve also removed some of the Wall Men, especially during that godforsaken escalator sequence. Horrible.</p>
+</div>
+</article>
+</section>
+<section class="feature-chapter" id="bosses" aria-labelledby="bosses-heading">
+<span class="legacy-anchor" id="bosses-update"></span><span class="legacy-anchor" id="bosses-update-heading"></span>
+<h2 id="bosses-heading" data-number="08">Bosses</h2>
+<section class="feature-group" id="mini-bosses" aria-labelledby="mini-bosses-heading">
+<h3 id="mini-bosses-heading">Mini-bosses</h3>
+<article class="feature-item illustrated" id="cynthia-velasquez">
+<div class="prose">
+<h4 data-reaction="cynthia-velasquez">Cynthia Velasquez</h4>
+<p>Cynthia never got to do that special favor for you. During your return on the Subway, Cynthia has a fight of her own. She has all-new mechanics, special moves, and scary jump scares. Be careful of the slither...</p>
+</div>
+<div class="visual">
+<figure class="shot">
+<a class="enlarge" href="assets/cynthia-encounter.gif" title="Open larger GIF"><img alt="Gameplay preview of the Cynthia Velasquez mini-boss encounter." height="240" loading="lazy" src="assets/cynthia-encounter.gif" width="426"/></a>
+</figure>
+</div>
+</article>
+<article class="feature-item illustrated reverse" id="jasper">
+<div class="prose">
+<h4 data-reaction="jasper">Jasper Gein (ghost form)</h4>
+<p>Jasper finally met the Red Devil at Wish House, where he burned to death. I believe Team Silent had a vision for a ghost mini-boss at the end of every level, with each of these ghosts getting a fight of their own.</p>
+<p>Now Jasper has a fight of his own in the courtyard outside Wish House. He has new phases, abilities, and sound effects. I want each of Walter’s victims to fight in a way that feels like them, and Jasper is where I started.</p>
+<p><a href="https://sh4se.com/#wish-house-woods" target="_blank" rel="noopener">Watch the Wish House Reveal</a></p>
+<figure class="quotation"><blockquote>“…we weren’t able to budget the time for our programming staff to make even one mid-level boss.”</blockquote><figcaption>Akihiro Imamura and Akira Yamaoka · <a href="https://www.silenthillmemories.net/sh4/post_mortem_en.htm#:~:text=ABSENCE%20OF%20MID-LEVEL%20BOSSES" target="_blank" rel="noopener">2005 postmortem</a></figcaption></figure>
+</div>
+<div class="visual">
+<figure class="shot">
+<a class="enlarge" href="assets/wish-house-woods-jasper.webp"><img alt="Henry faces pillars of flame rising from red sigils on the floor at Wish House." height="899" loading="lazy" src="assets/wish-house-woods-jasper.webp" width="1800"/></a>
+</figure>
+</div>
+</article>
+<article class="feature-item illustrated" id="andrew-desalvo">
+<div class="prose">
+<h4 data-reaction="andrew-desalvo">Andrew DeSalvo</h4>
+<p>I’m working on updating Andrew DeSalvo’s fight in the Water Prison. He used to be a guard here, and he’s still keeping watch. His spotlight sweeps the room looking for intruders like Henry.</p>
+<p>Andrew controls the waterwheel, too. When you hear the water start rushing through the prison, try your best to keep your head above that murky water.</p>
+</div>
+<div class="visual">
+<figure class="shot">
+<a class="enlarge" href="assets/features/andrew-encounter.webp" title="Open larger image"><img alt="Henry faces Andrew beside the rusted waterwheel in the Water Prison." decoding="async" height="1440" loading="lazy" src="assets/features/andrew-encounter.webp" width="2560"/></a>
+</figure>
+<figure class="shot">
+<details class="boss-spoiler">
+<summary>
+<span aria-hidden="true" class="spoiler-eye"></span>
+<span class="spoiler-show">Show spoiler image</span>
+<span class="spoiler-hide">Hide spoiler image</span>
+</summary>
+<details class="photo-spoiler boss-spoiler-confirm">
+<summary>
+<span class="spoiler-control">
+<span class="spoiler-show">Are you sure you want to view this?</span>
+<span class="spoiler-hide">Hide spoiler</span>
+</span>
+</summary>
+<a class="enlarge" href="assets/features/andrew-spoiler.webp" title="Open larger image"><img alt="A bright spotlight cuts across the waterwheel and lands beside Henry." decoding="async" height="1440" loading="lazy" src="assets/features/andrew-spoiler.webp" width="2560"/></a>
+</details>
+</details>
+</figure>
+</div>
+</article>
+<article class="feature-item illustrated reverse" id="richard-braintree">
+<div class="prose">
+<h4 data-reaction="richard-braintree">Richard Braintree</h4>
+<p>Richard Braintree still haunts the Building World. When you run into him again, watch out for a shock. That current has a way of bringing the objects in the street around him to life.</p>
+<p>Watch out for the big red letters, and I hope you brought your car keys.</p>
+<p>Have any cool ideas for these boss fights? I’d love to hear them on Discord.</p>
+<p><a href="https://discord.gg/ubzuQQMsM7" target="_blank" rel="noopener">Join Discord</a></p>
+</div>
+<div class="visual">
+<figure class="shot">
+<a class="enlarge" href="assets/features/richard-encounter.webp" title="Open larger image"><img alt="Richard Braintree stands in front of the rooftop sign in the Building World." decoding="async" height="1440" loading="lazy" src="assets/features/richard-encounter.webp" width="2560"/></a>
+</figure>
+<figure class="shot">
+<details class="boss-spoiler">
+<summary>
+<span aria-hidden="true" class="spoiler-eye"></span>
+<span class="spoiler-show">Show spoiler image</span>
+<span class="spoiler-hide">Hide spoiler image</span>
+</summary>
+<details class="photo-spoiler boss-spoiler-confirm">
+<summary>
+<span class="spoiler-control">
+<span class="spoiler-show">Are you sure you want to view this?</span>
+<span class="spoiler-hide">Hide spoiler</span>
+</span>
+</summary>
+<a class="enlarge" href="assets/features/richard-spoiler.webp" title="Open larger image"><img alt="Henry looks up at Richard suspended between two cars with their headlights on." decoding="async" height="1440" loading="lazy" src="assets/features/richard-spoiler.webp" width="2560"/></a>
+</details>
+</details>
+</figure>
+</div>
+</article>
+</section>
+<section class="feature-group" id="main-bosses" aria-labelledby="main-bosses-heading">
+<h3 id="main-bosses-heading">Main bosses</h3>
+<article class="feature-item illustrated" id="one-truth">
+<div class="prose">
+<h4 data-reaction="one-truth">The One Truth</h4>
+<p>The One Truth can be one of the most frustrating fights in the game, especially after that long stretch just to get there.</p>
+<p>The Wall Men work together now. Something connects them. There’s an order to this.</p>
+<p>When the last Wall Man falls, you’ll finally come face to face with the Ultimate Truth.</p>
+<figure class="quotation"><blockquote>“a sense of achievement and exhilaration”</blockquote><figcaption>Imamura and Yamaoka on what beating a mid-level boss gives players · <a href="https://www.silenthillmemories.net/sh4/post_mortem_en.htm#:~:text=ABSENCE%20OF%20MID-LEVEL%20BOSSES" target="_blank" rel="noopener">2005 postmortem</a></figcaption></figure>
+</div>
+<div class="visual">
+<figure class="shot">
+<a class="enlarge" href="assets/features/one-truth-encounter.webp" title="Open larger image"><img alt="Henry faces a Wall Man beneath the chandeliers." decoding="async" height="1440" loading="lazy" src="assets/features/one-truth-encounter.webp" width="2560"/></a>
+</figure>
+<figure class="shot">
+<details class="boss-spoiler">
+<summary>
+<span aria-hidden="true" class="spoiler-eye"></span>
+<span class="spoiler-show">Show spoiler image</span>
+<span class="spoiler-hide">Hide spoiler image</span>
+</summary>
+<details class="photo-spoiler boss-spoiler-confirm">
+<summary>
+<span class="spoiler-control">
+<span class="spoiler-show">Are you sure you want to view this?</span>
+<span class="spoiler-hide">Hide spoiler</span>
+</span>
+</summary>
+<a class="enlarge" href="assets/features/one-truth-spoiler.webp" title="Open larger image"><img alt="A lone figure rises from a brightly lit panel in front of Henry." decoding="async" height="1440" loading="lazy" src="assets/features/one-truth-spoiler.webp" width="2560"/></a>
+</details>
+</details>
+</figure>
+</div>
+</article>
+<article class="feature-item illustrated wide" id="final-boss">
+<div class="prose">
+<h4 data-reaction="walter">The final fight with Walter Sullivan</h4>
+<p>There’s so much more going on behind the scenes during Walter’s final fight than the game tells you. The Crimson Tome tells Henry how to stop Walter from completing the 21 Sacraments, but in the middle of that fight it’s hard to tell what’s happening or why. With the new mechanics, I wanted you to feel the part each spirit plays as you follow the Tome and try to stop the ritual.</p>
+<p>I’ve ironed out Walter’s moves and given him some new ones, too. He can break into a headlong charge or open fire across the arena. I wanted enough variety that taking him down would take more than keeping him in a stunlock. I really hope you enjoy the atmosphere and the attention to detail that went into bringing the story behind this fight to life.</p>
+<p><a href="https://www.silenthillmemories.net/sh4/memos_en.htm#crimson_tome" target="_blank" rel="noopener">Read the Crimson Tome from the game.</a></p>
+</div>
+<div class="visual">
+<div class="arena-gallery"><figure class="shot"><a class="enlarge" href="assets/walter-confrontation.webp" title="Open larger image"><img alt="Walter and Henry face each other across the ritual pool." height="1384" loading="lazy" src="assets/walter-confrontation.webp" width="2560"/></a></figure><figure class="shot"><a class="enlarge" href="assets/ritual-chamber.webp" title="Open larger image"><img alt="A suspended figure hangs above the final arena." height="1384" loading="lazy" src="assets/ritual-chamber.webp" width="2560"/></a></figure><figure class="shot"><a class="enlarge" href="assets/ritual-pool.webp" title="Open larger image"><img alt="Henry stands beside the spiked rings at the edge of the pool." height="1384" loading="lazy" src="assets/ritual-pool.webp" width="2560"/></a></figure></div>
+</div>
+</article>
+</section>
+</section>
+<section class="feature-chapter" id="quality-of-life" aria-labelledby="quality-of-life-heading">
+<h2 id="quality-of-life-heading" data-number="09">Quality of Life</h2>
+<section class="feature-group" id="hole-inventory" aria-labelledby="hole-inventory-heading">
+<span class="legacy-anchor" id="hole-update-heading"></span>
+<h3 id="hole-inventory-heading">Inventory</h3>
+<p>— Added a “hole” new way to manage your inventory (pun intended).</p>
+<article class="feature-item" id="inventory">
+<div class="prose">
+<h4 data-reaction="inventory">Stacking items</h4>
+<p>Henry still has ten inventory slots, but ammo, Health Drinks, and Holy Candles now stack. You can carry a few Health Drinks in one slot and save the space for something else.</p>
+<p>If you try to pick something up and it won’t fit, Henry still tells you he can’t carry any more. This time, he’ll also say he needs to find a hole nearby.</p>
+</div>
+</article>
+<article class="feature-item illustrated" id="inventory-using-holes">
+<div class="prose">
+<h4 data-reaction="inventory-using-holes">Using the holes</h4>
+<p>At a hole, you can send items back to the chest in Room 302 or pull out something you left there. Low on health? If you’ve got Health Drinks in the chest, you can yoink a few through the hole and keep going. You can pull certain story items out, too, but you can’t send them back through a hole.</p>
+<p>You’ll still need to head back to your apartment for key items or certain story events. The rest of the time, it’s up to you. Do you climb through and sort out your chest at home, or just grab what you need and continue on?</p>
+</div>
+<div class="visual">
+<figure class="shot hole-inventory-shot">
+<a class="enlarge" href="assets/room-302-hole-inventory.webp" title="Open larger image"><img alt="A Health Drink floats inside the glowing red portal as Henry manages his inventory." decoding="async" height="1292" loading="lazy" src="assets/room-302-hole-inventory.webp" width="2300"/></a>
+</figure>
+</div>
+</article>
+</section>
+<article class="feature-item" id="confirmations">
+<div class="prose">
+<h3 data-reaction="confirmations">Automatic confirmations</h3>
+<p>Another frustrating part of the original game was every prompt defaulting to No. Now they all default to Yes, so you can button mash your way through the prompts and still get where you need to go.</p>
+</div>
+</article>
+</section>
+</div></div>
 </main>
-  <footer class="footer"><div class="wrap"><p>Silent Hill 4 Sacrament Edition</p><p>An unofficial dedicated fan project.</p><div class="footer-links"><a href="/about">About the project</a><a href="https://buymeacoffee.com/sh4se" target="_blank" rel="noopener">Gift me a Holy Candle</a><a href="https://www.patreon.com/cw/sh4se" target="_blank" rel="noopener">Support me on Patreon</a></div></div></footer>
-<dialog class="photo-viewer" aria-label="Enlarged screenshot">
-    <form method="dialog" class="photo-controls">
-      <button type="button" data-step="-1" aria-label="Previous screenshot" title="Previous screenshot (←)">
-        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M9 4l-6 6 6 6M3 10h14"/></svg>
-      </button>
-      <output aria-label="Screenshot number" aria-live="polite"></output>
-      <button type="button" data-step="1" aria-label="Next screenshot" title="Next screenshot (→)">
-        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M11 4l6 6-6 6M17 10H3"/></svg>
-      </button>
-      <button autofocus aria-label="Close image preview">Close &times;</button>
-    </form>
-    <img alt="">
-  </dialog>
-  <script src="photo-viewer.js?v=feature-gallery-20261211"></script>
-  <script src="reactions.js" defer></script>
-  <script src="feature-motion.js?v=scroll-reveals-20261211" defer></script>
+<footer class="footer"><div class="wrap"><p>Silent Hill 4 Sacrament Edition</p><p>An unofficial dedicated fan project.</p><div class="footer-links"><a href="/about">About the project</a><a href="https://buymeacoffee.com/sh4se" rel="noopener" target="_blank">Gift me a Holy Candle</a><a href="https://www.patreon.com/cw/sh4se" rel="noopener" target="_blank">Support me on Patreon</a></div></div></footer>
+<dialog aria-label="Enlarged screenshot" class="photo-viewer">
+<form class="photo-controls" method="dialog">
+<button aria-label="Previous screenshot" data-step="-1" title="Previous screenshot (←)" type="button">
+<svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-width="1.5" viewBox="0 0 20 20" width="20"><path d="M9 4l-6 6 6 6M3 10h14"></path></svg>
+</button>
+<output aria-label="Screenshot number" aria-live="polite"></output>
+<button aria-label="Next screenshot" data-step="1" title="Next screenshot (→)" type="button">
+<svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-width="1.5" viewBox="0 0 20 20" width="20"><path d="M11 4l6 6-6 6M17 10H3"></path></svg>
+</button>
+<button aria-label="Close image preview" autofocus="">Close ×</button>
+</form>
+<img alt=""/>
+</dialog>
+<script src="photo-viewer.js?v=feature-gallery-20261211"></script>
+<script src="reactions.js?v=frost-1216"></script>
+<script src="feature-motion.js?v=scroll-reveals-20261211"></script>
+<script src="banner.js"></script>
+<script src="frost-nav.js"></script>
 </body>
 </html>

@@ -50,7 +50,10 @@
   let pickerIndex = 0;
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   for (const heading of document.querySelectorAll("[data-reaction]")) {
-    const feature = heading.dataset.reaction;
+    // The combat entry was renamed. Read and write its original service key
+    // so existing selections and the per-visitor limit carry forward.
+    const key = heading.dataset.reaction;
+    const feature = key === "attacking-on-the-move" ? "blocking" : key;
     const name = heading.textContent.trim();
     const group = document.createElement("div");
     group.className = "reaction-strip";
