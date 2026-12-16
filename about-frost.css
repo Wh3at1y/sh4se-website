@@ -1,0 +1,88 @@
+.about-page .banner {
+  min-height: clamp(246px,22vw,385px);
+  padding: clamp(48px,5vw,80px) var(--gutter);
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+}
+.about-page .banner-photo { inset: 0 0 0 29%; height: auto; }
+.about-page .banner-photo img {
+  height: 100%;
+  top: 0;
+  object-position: 50% 47%;
+  filter: grayscale(.96) brightness(1.14) contrast(1.04);
+}
+.about-page .banner::before {
+  background: linear-gradient(90deg,#090a0c 30%,#090a0ce8 41%,#090a0c88 54%,transparent 72%),
+              linear-gradient(0deg,#090a0c88,transparent 38%),#31425c18;
+}
+.about-page h1 { font: 400 clamp(34px,3.65vw,62px)/1.16 var(--menu); letter-spacing: 0; }
+.about-intro { max-width: 59%; }
+.about-intro nav { display: flex; flex-wrap: wrap; gap: 12px 25px; margin-top: 24px; }
+.about-intro nav a { font: 400 17px/1.4 var(--serif); }
+.about-page main a:not(.enlarge) {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 5px;
+}
+.about-page main a:not(.enlarge):hover, .credits summary:hover { color: #ff6974; }
+.about-page .block { color: #c9ccd1; font-size: clamp(17px,1.31vw,20px); line-height: 1.58; text-wrap: pretty; }
+.about-page :is(h2,h3), .credits summary { color: var(--ink); }
+.about-page h2 { margin-bottom: 22px; }
+.about-page h3 { font-size: clamp(20px,1.7vw,28px); }
+.about-page p + p { margin-top: 1em; }
+.about-opening, .ai-note {
+  display: grid;
+  gap: clamp(36px,5vw,88px);
+  grid-template-columns: 1.12fr 1fr;
+  align-items: start;
+}
+.about-opening figure { position: sticky; top: 36px; margin: 0; }
+.enlarge { display: block; cursor: zoom-in; }
+.enlarge img { width: 100%; height: auto; transition: filter .25s; }
+.enlarge:hover img { filter: brightness(1.16); }
+.about-tools h2 { margin-bottom: 32px; }
+.tool-columns { display: grid; gap: 30px; }
+.tool-columns > div { display: grid; grid-template-columns: 32fr 43fr 23fr; gap: 3%; align-items: baseline; }
+.tool-columns h3 { display: flex; align-items: baseline; gap: .9em; }
+.tool-columns h3::before { content: attr(data-number); color: var(--accent); font-size: .72em; }
+.tool-read-more { justify-self: end; }
+.ai-note { grid-template-columns: 1fr 2fr; }
+.ai-note p, .credits p { max-width: 74ch; }
+#discord-heading { display: flex; align-items: center; gap: 14px; }
+.about-page .community p { font-size: inherit; }
+.about-page .community .link-status { display: inline-block; margin: 0 16px 8px 0; }
+.about-page .credits { padding-block: 25px; }
+.credits summary { cursor: pointer; }
+.credits summary::marker { color: var(--accent); }
+.credits p { margin-top: 18px; }
+.footer .wrap, .footer-links { display: flex; flex-wrap: wrap; gap: 10px 24px; }
+.footer .wrap { width: 100%; justify-content: space-between; }
+.photo-viewer { width: fit-content; max-width: 96vw; max-height: 98dvh; border: none; }
+.photo-viewer img { max-height: calc(98dvh - 60px); max-width: 96vw; object-fit: contain; }
+.photo-controls { text-align: right; padding: 10px 18px; }
+.photo-controls button { min-height: 36px; }
+@media(max-width: 1040px) {
+  .about-intro { max-width: 66%; }
+  .about-opening { grid-template-columns: 1.28fr 1fr; gap: 28px; }
+  .tool-columns > div { grid-template-columns: 1fr 1.55fr; gap: 6px 20px; }
+  .tool-read-more { grid-column: 2; justify-self: start; }
+}
+@media(max-width: 800px) {
+  .about-opening, .ai-note { grid-template-columns: minmax(0,1fr); gap: 0; }
+  .about-opening figure { margin-top: 24px; position: static; }
+}
+@media(max-width: 720px) {
+  .about-page .banner { padding-top: clamp(115px,35vw,190px); padding-bottom: 26px; }
+  .about-page .banner-photo { inset: 0 0 auto; height: clamp(210px,64vw,320px); }
+  .about-page .banner::before { background: linear-gradient(0deg,#090a0c 0%,transparent 90%) 0 0/100% clamp(210px,64vw,320px) no-repeat; }
+  .about-page h1 { font-size: clamp(24px,6.8vw,38px); text-wrap: balance; }
+  .about-intro { max-width: 100%; }
+  .about-intro nav { margin-top: 16px; gap: 10px 20px; }
+  .about-intro nav a { font-size: 16px; }
+  .about-page h2 { margin-bottom: 16px; }
+  .tool-columns > div { display: block; }
+  .tool-columns p { margin: 10px 0; }
+  .footer .wrap, .footer-links { flex-direction: column; gap: 10px; }
+}

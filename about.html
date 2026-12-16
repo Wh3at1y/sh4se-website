@@ -17,33 +17,53 @@
   <link rel="canonical" href="https://sh4se.com/about">
   <link rel="icon" href="assets/icon.png" type="image/png">
   <link rel="preload" href="assets/sh4-menu.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=tool-previews">
+  <link rel="stylesheet" href="frost.css?v=1216">
+  <link rel="stylesheet" href="about-frost.css">
 </head>
-<body class="inner-page">
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="mast">
-    <div class="banner"><div class="banner-photo" aria-hidden="true"><img src="assets/door-source.webp" alt="" width="1920" height="1080" fetchpriority="high"></div>
-      <div class="banner-links">
-        <a class="identity" href="/" aria-label="Silent Hill 4 Sacrament Edition home"><img class="title-logo" src="assets/title.webp" alt="Silent Hill 4 Sacrament Edition" width="1300" height="269"></a>
-        <a class="trailer-button" href="https://youtu.be/lB1ih4x9q1Q" target="_blank" rel="noopener">Watch the Trailer</a>
-      </div>
+<body id="top" class="frost about-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+<a aria-label="Sacrament Edition home" class="brand" href="/"><span>SH4<b>SE</b></span></a>
+<nav aria-label="Main navigation" id="nav">
+<a href="/">Home</a>
+<a href="/features">Features</a>
+<a href="/#trailers">Trailers</a>
+<a aria-current="page" href="/about">About</a>
+</nav>
+<div class="social-links">
+<a aria-label="Join Discord" href="https://discord.gg/ubzuQQMsM7" rel="noopener" target="_blank" title="Join Discord">
+<img alt="" height="22" src="assets/discord.svg" width="22"/>
+</a>
+<a aria-label="Watch on YouTube" href="https://youtu.be/eQoLDne4vE8" rel="noopener" target="_blank" title="Watch on YouTube">
+<svg aria-hidden="true" height="22" viewBox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#d9dade" height="16" rx="4" width="22" x="1" y="4"></rect>
+<path d="M10 8.5v7l6-3.5z" fill="#101113"></path>
+</svg>
+</a>
+</div>
+<a class="download" href="/download">
+<svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-width="1.65" viewBox="0 0 24 24" width="20">
+<path d="M12 2v13m-5-5 5 5 5-5M4 15v6h16v-6"></path>
+</svg>Download</a>
+<button aria-controls="nav" aria-expanded="false" aria-label="Menu" class="toggle">
+<svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-width="1.65" viewBox="0 0 24 24" width="20">
+<path d="M1 6h22M1 12h22M1 18h22"></path>
+</svg>
+</button>
+</header>
+<main id="main" tabindex="-1">
+  <header class="banner">
+    <div class="banner-photo" aria-hidden="true"><img src="assets/door-source.webp" alt="" width="1920" height="1080" fetchpriority="high"></div>
+    <div class="about-intro">
+      <h1>About the project</h1>
+      <nav aria-label="On this page">
+        <a href="#why">Why Silent Hill 4?</a>
+        <a href="#how-i-work">How I work on the game</a>
+        <a href="#how-i-used-ai">How I used AI</a>
+      </nav>
     </div>
-    <nav class="top-nav" aria-label="Main navigation"><div class="wrap menu">
-        <a href="/">Home</a>
-        <a href="/features">New features</a>
-        <a href="/about" aria-current="page">About<span class="optional">&nbsp;the project</span></a>
-        <a href="/download">Download</a>
-        <div class="social-links">
-          <a class="discord-shortcut" href="https://discord.gg/ubzuQQMsM7" aria-label="Join Discord" title="Join Discord" target="_blank" rel="noopener"><img src="assets/discord.svg" alt="" width="22" height="22"></a>
-          <a class="discord-shortcut" href="https://youtu.be/lB1ih4x9q1Q" aria-label="Watch on YouTube" title="Watch on YouTube" target="_blank" rel="noopener"><svg width="22" height="22" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><rect x="1" y="4" width="22" height="16" rx="4" fill="#d9dade"/><path d="M10 8.5v7l6-3.5z" fill="#101113"/></svg></a>
-          <a class="discord-shortcut" href="https://buymeacoffee.com/sh4se" aria-label="Gift me a Holy Candle" title="Gift me a Holy Candle" target="_blank" rel="noopener"><img src="assets/coffee.svg" alt="" width="22" height="22"></a>
-          <a class="discord-shortcut" href="https://www.patreon.com/cw/sh4se" aria-label="Support me on Patreon" title="Support me on Patreon" target="_blank" rel="noopener"><img src="assets/patreon.svg" alt="" width="22" height="22"></a>
-        </div>
-    </div></nav>
   </header>
-<main class="content wrap" id="main" tabindex="-1">
-  <header class="page-heading"><h1>About the project</h1></header>
-  <section class="about-opening">
+  <section class="block about-opening" id="why">
     <div><h2>Why Silent Hill 4?</h2>
       <p>Silent Hill 4 was a big part of my childhood, and there’s a lot of nostalgia there for me. It was one of those games I actually stayed home from school to finally beat on my birthday. It holds a special place in my memories, and it’s even become part of my personality. There’s no other game out there like The Room. It gives me this dreadful yet oddly comforting feeling that nothing else can replicate. When I think about this game and the potential it has, or when I talk with friends about the story, the background, and what it could have been, it drives my imagination crazy.</p>
       <p>This project originally started with me just wanting a darker environment in the Subway with a flashlight, just like in the previous installments. That would never have been possible for me when I first had the idea back in 2017, almost a decade ago. I have pages and pages in my notebook with ideas for levels, changes, and additions, and even a deep dive into the religious and cult side of the story. That’s what keeps my creativity going.</p>
@@ -51,39 +71,41 @@
       <p>I also want this to feel welcoming to newcomers. If you’re playing Silent Hill 4 for the first time today, I can see how fighting with Henry’s controls just to land a hit could leave a bad taste in your mouth. That’s a big part of why I feel like this one needs a little more love than the other three. I want it to be easier to pick up, for Henry to respond the way you expect, and for the fights to keep you engaged. My hope is that you’ll want to stick around and dig a little deeper with me into the stories the game never got to tell.</p>
       <p>If there’s something you’d like to see added, changed, or taken out, I’d love to hear it. That goes for any new mechanic you think would fit The Room, too. <a href="https://discord.gg/ubzuQQMsM7" target="_blank" rel="noopener">Join Discord</a> and tell me about it.</p>
     </div>
-    <figure><a class="enlarge" href="assets/interior.webp" title="Open larger image"><img src="assets/interior.webp" alt="A kitchen chair stands empty in Henry’s apartment." width="1280" height="720"></a></figure>
+    <figure><a class="enlarge" href="assets/interior.webp" title="Open larger image"><img decoding="async" src="assets/interior.webp" alt="A kitchen chair stands empty in Henry’s apartment." width="1280" height="720"></a></figure>
   </section>
-  <section class="about-tools" id="how-i-work"><h2>How I work on the game</h2>
+  <section class="block about-tools" id="how-i-work"><h2>How I work on the game</h2>
     <div class="tool-columns">
-      <div><h3>Monitoring tools</h3>
+      <div><h3 data-number="01">Monitoring tools</h3>
         <p>I use a plethora of tools to record camera positions, enemy behavior, animations…</p>
         <a class="tool-read-more" href="https://www.patreon.com/sh4se/posts/how-i-work-on-176979527#:~:text=Monitoring%20tools" aria-label="View the rest on Patreon — Monitoring tools">View the rest on Patreon</a>
       </div>
-      <div><h3>Level Studio</h3>
+      <div><h3 data-number="02">Level Studio</h3>
         <p>This is our main all-in-one tool for Silent Hill 4: The Room…</p>
         <a class="tool-read-more" href="https://www.patreon.com/sh4se/posts/how-i-work-on-176979527#:~:text=Level%20Studio" aria-label="View the rest on Patreon — Level Studio">View the rest on Patreon</a>
       </div>
-      <div><h3>Sequence editor</h3>
+      <div><h3 data-number="03">Sequence editor</h3>
         <p>This custom-built tool lets me create sequences that never played out in the original game…</p>
         <a class="tool-read-more" href="https://www.patreon.com/sh4se/posts/how-i-work-on-176979527#:~:text=Sequence%20editor" aria-label="View the rest on Patreon — Sequence editor">View the rest on Patreon</a>
       </div>
-      <div><h3>Cutscene editor</h3>
+      <div><h3 data-number="04">Cutscene editor</h3>
         <p>I can open an in-game cutscene and see where every character moves…</p>
         <a class="tool-read-more" href="https://www.patreon.com/sh4se/posts/how-i-work-on-176979527#:~:text=Cutscene%20editor" aria-label="View the rest on Patreon — Cutscene editor">View the rest on Patreon</a>
       </div>
-      <div><h3>Soundbank</h3>
+      <div><h3 data-number="05">Soundbank</h3>
         <p>The soundbank lets me listen to every sound in the game, including ones that went unused…</p>
         <a class="tool-read-more" href="https://www.patreon.com/sh4se/posts/how-i-work-on-176979527#:~:text=Soundbank" aria-label="View the rest on Patreon — Soundbank">View the rest on Patreon</a>
       </div>
     </div>
   </section>
-  <section class="ai-note" id="how-i-used-ai"><h2>How I used AI</h2>
+  <section class="block ai-note" id="how-i-used-ai"><h2>How I used AI</h2>
+    <div>
     <p>I’m going to be honest. This wouldn’t be possible without AI tools. I wouldn’t call this AI slop or a one-prompt shop. This took months and months of trial and error, experimenting, logging, playing over and over, testing, and ironing things out. You can’t just send one prompt and call it done.</p>
     <p>AI doesn’t know Silent Hill the way us Silent Hill fans do. It can’t come up with these ideas for me. The changes and additions I’m making still come from me and from all the time I’ve spent playing Silent Hill 4: The Room. They’re things I’ve wanted to see in the game and things I think could make the whole experience better.</p>
     <p>It may have helped build the car, but I’m the one behind the wheel. I know using AI is controversial. For me, it helps to be able to read through what’s actually happening behind the scenes of the game. That’s how we get a better understanding of the mechanics, what was cut, and what actually got used.</p>
     <p>If you’re interested in how I use AI here, message me personally. <a href="https://discord.gg/ubzuQQMsM7" target="_blank" rel="noopener">Join Discord</a> and we can chat about it.</p>
+    </div>
   </section>
-  <div class="community">
+  <div class="block community">
     <section id="discord" aria-labelledby="discord-heading" tabindex="-1">
       <h2 id="discord-heading"><img src="assets/discord.svg" alt="" width="26" height="26">Join Discord</h2>
       <p>Is there a room you wish you could return to, or a fight you’d change? Join Discord and tell me about it. A few lines are plenty.</p>
@@ -96,13 +118,15 @@
       <p class="link-status"><a href="https://www.patreon.com/sh4se/posts/welcome-to-hill-176767222" target="_blank" rel="noopener">Read the welcome post on Patreon</a></p>
     </section>
   </div>
-  <details class="credits"><summary>Image credits and further reading</summary><p>The photograph of Henry at the chained door and the keys used in the browser icon come from the <a href="https://www.silenthillmemories.net/sh4/walkthrough_01_room_302_en.htm" target="_blank" rel="noopener">Silent Hill Memories Room 302 archive</a> and its <a href="https://www.silenthillmemories.net/sh4/items_en.htm" target="_blank" rel="noopener">item collection</a>. The project supplied the title logo, menu lettering, gameplay captures, and development renders.</p><p>Akihiro Imamura and Akira Yamaoka discuss the missing mid-level bosses, the ghosts, melee combat and an early HUD layout in <a href="https://www.silenthillmemories.net/sh4/post_mortem_en.htm" target="_blank" rel="noopener">their March 2005 postmortem for Game Developer</a>.</p></details>
+  <details class="block credits"><summary>Image credits and further reading</summary><p>The photograph of Henry at the chained door and the keys used in the browser icon come from the <a href="https://www.silenthillmemories.net/sh4/walkthrough_01_room_302_en.htm" target="_blank" rel="noopener">Silent Hill Memories Room 302 archive</a> and its <a href="https://www.silenthillmemories.net/sh4/items_en.htm" target="_blank" rel="noopener">item collection</a>. The project supplied the title logo, menu lettering, gameplay captures, and development renders.</p><p>Akihiro Imamura and Akira Yamaoka discuss the missing mid-level bosses, the ghosts, melee combat and an early HUD layout in <a href="https://www.silenthillmemories.net/sh4/post_mortem_en.htm" target="_blank" rel="noopener">their March 2005 postmortem for Game Developer</a>.</p></details>
 </main>
-  <footer class="footer"><div class="wrap"><p>Silent Hill 4 Sacrament Edition</p><p>An unofficial dedicated fan project.</p><div class="footer-links"><a href="/about">About the project</a><a href="https://buymeacoffee.com/sh4se" target="_blank" rel="noopener">Gift me a Holy Candle</a><a href="https://www.patreon.com/cw/sh4se" target="_blank" rel="noopener">Support me on Patreon</a></div></div></footer>
+  <footer class="footer"><div class="wrap"><p>Silent Hill 4 Sacrament Edition</p><p>An unofficial dedicated fan project.</p><div class="footer-links"><a href="#top">Back to top ↑</a><a href="https://buymeacoffee.com/sh4se" target="_blank" rel="noopener">Gift me a Holy Candle</a><a href="https://www.patreon.com/cw/sh4se" target="_blank" rel="noopener">Support me on Patreon</a></div></div></footer>
 <dialog class="photo-viewer" aria-label="Enlarged screenshot">
-    <form method="dialog"><button autofocus aria-label="Close image preview">Close &times;</button></form>
+    <form class="photo-controls" method="dialog"><button autofocus aria-label="Close image preview">Close &times;</button></form>
     <img alt="">
   </dialog>
   <script src="photo-viewer.js"></script>
+  <script src="banner.js"></script>
+  <script src="frost-nav.js"></script>
 </body>
 </html>
