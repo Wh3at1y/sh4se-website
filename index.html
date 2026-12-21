@@ -12,12 +12,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#090a0c">
-  <meta name="description" content="Silent Hill 4: Sacrament Edition releases December 21, 2026 on PC. Watch the trailers and explore new bosses, reworked ghosts, and expanded worlds.">
+  <meta name="description" content="Download the Windows launcher for Silent Hill 4: Sacrament Edition. Version 1.0 is scheduled for December 21, 2026 at 9:21 PM MST.">
   <title>Silent Hill 4: The Room PC Mod | Sacrament Edition</title>
   <link rel="canonical" href="https://sh4se.com/">
   <link rel="icon" href="assets/icon.png" type="image/png">
   <link rel="preload" href="assets/sh4-menu.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="frost.css?v=1216">
+  <link rel="stylesheet" href="release.css?v=1221">
 </head>
 <body id="home" class="frost">
 <a class="skip" href="#main">Skip to content</a>
@@ -60,15 +61,21 @@
 <h1>
 <img src="assets/title.webp" width="1300" height="269" alt="Silent Hill 4 Sacrament Edition">
 </h1>
-<div class="action">
-<a class="trailer-button" href="https://youtu.be/eQoLDne4vE8" target="_blank" rel="noopener">Watch Release Trailer</a>
-<div class="dateblock">
-<span>Releases</span>
-<time class="release-date" datetime="2026-12-21" aria-label="Releases December 21, 2026">
-<span class="release-month">12</span><span class="release-slash">/</span><span class="release-day">21</span>
-</time>
+<div class="launch-time">
+  <span data-countdown hidden role="timer" aria-label="Time until version 1.0"><span>00</span><i>:</i><span>00</span><i>:</i><span>00</span></span>
+  <div class="launch-date">
+    <span>Version 1.0 release</span>
+    <time datetime="2026-12-22T04:21:00Z">December 21, 2026 at 9:21 PM MST</time>
+  </div>
 </div>
+<div class="action launch-actions">
+  <a class="launcher-link" href="https://sh4.sh4se.com/launcher/0.2.39/SacramentEdition-Launcher.exe" download aria-label="Download Launcher for Windows">
+    <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 15v6h16v-6"/></svg>
+    Download Launcher
+  </a>
+  <a class="trailer-button" href="https://youtu.be/eQoLDne4vE8" target="_blank" rel="noopener">Release Trailer</a>
 </div>
+<p class="launch-note">Windows · English GOG edition required <a href="/download#setup">Setup guide</a></p>
 </div>
 </section>
 <main id="main">
@@ -212,6 +219,7 @@
 </div>
 </dialog>
 <script src="banner.js"></script>
+<script src="release.js?v=1221"></script>
 <script src="frost-nav.js"></script>
 <script src="frost-player.js"></script>
 <script src="page-jumps.js"></script>

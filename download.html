@@ -12,13 +12,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#090a0c">
-  <meta name="description" content="The Silent Hill 4: Sacrament Edition PC mod releases on December 21, 2026. Find release updates and get the download and install guide when it launches.">
-  <title>Silent Hill 4 Mod Download | Sacrament Edition</title>
+  <meta name="description" content="Get the Windows launcher for Silent Hill 4: Sacrament Edition 1.0. Prepare your English GOG copy, back up your saves and install the mod through the launcher.">
+  <title>Download the Windows Launcher | Silent Hill 4 Sacrament Edition</title>
   <link rel="canonical" href="https://sh4se.com/download">
   <link rel="icon" href="assets/icon.png" type="image/png">
   <link rel="preload" href="assets/sh4-menu.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="frost.css?v=1216">
-  <link rel="stylesheet" href="download-frost.css">
+  <link rel="stylesheet" href="download-frost.css?v=1221">
+  <link rel="stylesheet" href="release.css?v=1221">
 </head>
 <body id="top" class="frost download-page">
 <a class="skip" href="#main">Skip to content</a>
@@ -57,33 +58,98 @@
       <img src="assets/door-local.webp" alt="" width="632" height="352" fetchpriority="high">
     </div>
     <div class="release-copy">
-      <h1>Download</h1>
-      <h2 class="release-line">Coming <time datetime="2026-12-21">December <span class="release-day">21</span>, 2026</time></h2>
-      <p>I’ll post the first build here with instructions for installing it.</p>
-      <div class="action">
-        <a class="trailer-button" href="https://youtu.be/eQoLDne4vE8" target="_blank" rel="noopener">Watch Release Trailer</a>
-        <a href="/features">See what’s in development</a>
+      <h1>Sacrament Edition</h1>
+      <p class="launch-intro" data-intro>Henry spent five days locked in Room 302. Open the Windows launcher to watch the countdown with me.</p>
+      <div class="launch-time">
+        <span data-countdown hidden role="timer" aria-label="Time until version 1.0"><span>00</span><i>:</i><span>00</span><i>:</i><span>00</span></span>
+        <div class="launch-date">
+          <span>Version 1.0 release</span>
+          <time datetime="2026-12-22T04:21:00Z">December 21, 2026 at 9:21 PM MST</time>
+        </div>
       </div>
+      <div class="action launch-actions">
+        <a class="launcher-link" href="https://sh4.sh4se.com/launcher/0.2.39/SacramentEdition-Launcher.exe" download aria-label="Download Launcher for Windows">
+          <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 15v6h16v-6"/></svg>
+          Download Launcher
+        </a>
+        <a class="trailer-button" href="https://youtu.be/eQoLDne4vE8" target="_blank" rel="noopener">Release Trailer</a>
+      </div>
+      <p class="launch-note">Windows · Launcher 0.2.39 · 14.3 MB</p>
     </div>
   </header>
+  <div class="block download-info" id="setup">
+    <section class="install-guide" aria-labelledby="setup-title">
+      <h2 id="setup-title">Before the door opens</h2>
+      <ol>
+        <li>Start with a clean English copy of <a href="https://www.gog.com/en/game/silent_hill_4_the_room" target="_blank" rel="noopener">Silent Hill 4: The Room from GOG</a>. Run it once to the title screen, then quit.</li>
+        <li><strong>Back up your saves.</strong> Your old saves move to Classic. Sacrament Edition starts fresh with its own.</li>
+        <li>Open the launcher, click <strong>Begin</strong> and confirm your game folder. Choose <strong>Sacrament Edition</strong> and follow the prompts. <span data-early>If you’re early, click <strong>Go to the launcher</strong> to see the countdown.</span></li>
+        <li>Once 1.0 is available, click <strong>Install</strong> or <strong>Update</strong>. You won’t need to download the launcher again.</li>
+      </ol>
+    </section>
+    <section class="release-help" aria-labelledby="waiting-title">
+      <h2 id="waiting-title">Waiting for version 1.0?</h2>
+      <p>If you see that message when the timer hits zero, I’m still taking the chains off the door.</p>
+      <p>Leave the launcher open. It checks every 30 seconds, or you can click <strong>Check for updates</strong> yourself.</p>
+      <a class="text-link" href="https://discord.gg/ubzuQQMsM7" target="_blank" rel="noopener">
+        <img src="assets/discord.svg" width="23" height="23" alt="">Join Discord for updates
+      </a>
+    </section>
+  </div>
   <div class="block download-info">
     <section class="faq" aria-labelledby="faq-title">
-      <h2 id="faq-title">Before you play</h2>
-      <details open><summary>Which version is this for?</summary><p>I’m using the Windows GOG edition of Silent Hill 4: The Room for development. Once I’ve finished testing, I’ll list the supported versions in the release notes.</p></details>
-      <details><summary>Do I need the original game?</summary><p>Yes. You’ll need a copy of Silent Hill 4 for PC. You can find the game on <a href="https://www.gog.com/en/game/silent_hill_4_the_room" target="_blank" rel="noopener">GOG</a>.</p></details>
-      <details><summary>When does Sacrament Edition come out?</summary><p><time datetime="2026-12-21">December 21, 2026</time>.</p></details>
+      <h2 id="faq-title">Using the launcher</h2>
+      <details>
+        <summary>How do I switch back to the original game?</summary>
+        <p>Under <strong>Play</strong>, click <strong>Change version</strong> and choose <strong>Classic</strong>. You can switch back whenever you like. Each version keeps its own saves and settings.</p>
+      </details>
+      <details>
+        <summary>What happens when I update?</summary>
+        <p>When I put out a fix, the launcher lets you know. Read <strong>Patch notes</strong> to see what changed, then click <strong>Update</strong>. Game updates keep your saves and reset your settings.</p>
+      </details>
+      <details>
+        <summary>Where are the control layouts?</summary>
+        <p>Open <strong>Controls</strong> for the keyboard, Xbox and PlayStation layouts. If your controller doesn’t work or the layout feels off, let me know on Discord.</p>
+      </details>
+      <details>
+        <summary>What gets sent if the game crashes?</summary>
+        <p>Crash reports go to me automatically by default. A report includes the game and Windows versions, graphics card, error details and, when available, that session’s game log and crash dump. The launcher doesn’t attach saves or personal files to crash reports.</p>
+        <p>You can see what was sent after a crash. In <strong>Settings</strong>, you can turn off crash reports and separately opt out of sharing play stats such as time played, in-game location and boss fights.</p>
+      </details>
+      <details>
+        <summary>How do I report a bug without a crash?</summary>
+        <p>Tell me on <a href="https://discord.gg/ubzuQQMsM7" target="_blank" rel="noopener">Discord</a> where you were and what happened. If you can make it happen again, include the steps.</p>
+        <p>Registered testers can also click <strong>Send logs</strong>. Describe the problem and review the files before clicking <strong>Send</strong>. These manual reports can include saves.</p>
+      </details>
     </section>
-    <section id="discord" aria-labelledby="discord-title">
-      <h2 id="discord-title">Release updates</h2>
-      <p>Join me on Discord for the latest Sacrament Edition updates. Got an idea for the game? Share it in the suggestions forum. I’d love to hear it.</p>
+    <section class="play-tips" aria-labelledby="tips-title">
+      <h2 id="tips-title">How I’d play it the first time</h2>
+      <p>It’s dark on purpose. Brightness and Contrast start at 3, so give your eyes a minute.</p>
+      <p>Please, please, please play on a controller. Try the default layout first. I’m still working on keyboard and mouse bindings, and Silent Hill is best on a pad anyway. *coughs in tank controls*</p>
+      <ul>
+        <li>Press <strong>R3</strong> for the cinematic camera, just for fun.</li>
+        <li>Hold <strong>R2</strong> to Search. It’s your friend!</li>
+        <li>Try using a Channeling Stone on a weapon.</li>
+        <li>Stand still for 30 seconds in a few different areas.</li>
+      </ul>
+      <p><strong>And finally, play as you normally would.</strong></p>
+    </section>
+  </div>
+  <section class="block release-thanks" id="discord" aria-labelledby="discord-title">
+    <div>
+      <h2 id="discord-title">Thank you</h2>
+      <p>To everyone who tested a build, reported a bug or cheered me on, thank you. I can’t wait for you to see what’s on the other side of Room 302.</p>
+    </div>
+    <div class="community-links">
+      <a class="text-link" href="/features">Explore the features</a>
       <a class="text-link" href="https://discord.gg/ubzuQQMsM7" target="_blank" rel="noopener">
         <img src="assets/discord.svg" width="23" height="23" alt="">Join Discord
         <svg width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" aria-hidden="true">
           <path d="M5 19 19 5M5 5h14v14"/>
         </svg>
       </a>
-    </section>
-  </div>
+    </div>
+  </section>
 </main>
   <footer class="footer"><div class="wrap"><p>Silent Hill 4 Sacrament Edition</p><p>An unofficial dedicated fan project.</p><div class="footer-links"><a href="/about">About the project</a><a href="https://buymeacoffee.com/sh4se" target="_blank" rel="noopener">Gift me a Holy Candle</a><a href="https://www.patreon.com/cw/sh4se" target="_blank" rel="noopener">Support me on Patreon</a></div></div></footer>
 <dialog aria-label="Trailer player">
@@ -95,6 +161,7 @@
 </div>
 </dialog>
 <script src="banner.js"></script>
+<script src="release.js?v=1221"></script>
 <script src="frost-nav.js"></script>
 <script src="frost-player.js"></script>
 <script src="page-jumps.js"></script>
